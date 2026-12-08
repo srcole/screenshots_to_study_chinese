@@ -10,3 +10,5 @@
 @media(max-width:1150px) and (min-width:901px){.screen-item strong{font-size:13px}}
 .review-filter{display:flex;align-items:center;justify-content:space-between;padding:0 20px 14px;color:var(--muted);font-size:12px;gap:10px}.review-filter label{display:flex;align-items:center;gap:8px}.review-filter select{border:1px solid var(--line);border-radius:7px;padding:8px;background:#fff;color:var(--green);font-size:13px;max-width:220px}.category-label{color:#718178!important;font-size:11px!important;letter-spacing:.15px}.category-app{color:#54718a!important}.category-detail{color:#94703c!important}.image-viewport{scroll-padding:20px}.settings-grid{grid-template-columns:1fr 1fr}
 @media(max-width:620px){.review-filter{padding:0 15px 12px;font-size:11px}.review-filter select{max-width:200px}.category-label{font-size:11px!important}}
+
+.mode-options{grid-template-columns:repeat(3,minmax(0,1fr))}

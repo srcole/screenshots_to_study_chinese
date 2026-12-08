@@ -19,6 +19,11 @@ export function makeSession(items: Item[], progress: Progress, filter: Filter, c
   // A weighted random order: unresolved mistakes are more likely to appear early.
   return [...unique.values()].map(item => ({item, rank: -Math.log(Math.max(Math.random(), .000001)) / ((progress[item.region.key]?.misses && progress[item.region.key].streak < 2) ? 3 : 1)})).sort((a,b) => a.rank - b.rank).slice(0, count).map(x => x.item);
 }
+export function makeOrderedSession(screen: Screen): Item[] {
+  return [...screen.regions]
+    .sort((a, b) => a.box[1] - b.box[1] || a.box[0] - b.box[0])
+    .map(region => ({screen, region}));
+}
 export function recordAnswer(progress: Progress, key: string, correct: boolean): Progress {
   const old = progress[key] ?? {seen:0, correct:0, misses:0, streak:0, last:0};
   return {...progress, [key]: {seen: old.seen+1, correct: old.correct+Number(correct), misses: old.misses+Number(!correct), streak: correct ? old.streak+1 : 0, last:Date.now()}};

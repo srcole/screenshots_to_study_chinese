@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import data from './data.json';
-import { choicesFor, eligible, makeSession, readProgress, recordAnswer } from './learning';
+import { choicesFor, eligible, makeOrderedSession, makeSession, readProgress, recordAnswer } from './learning';
 import type { Category, Filter, Item, Progress, Region, Screen } from './learning';
 import './style.css';
 
@@ -25,7 +25,7 @@ function App() {
   const [zoom,setZoom] = useState(false);
   const [progress,setProgress] = useState<Progress>(load);
   const [storageError,setStorageError] = useState(false);
-  const [mode,setMode] = useState<'meaning'|'find'>('meaning');
+  const [mode,setMode] = useState<'meaning'|'find'|'ordered'>('meaning');
   const [scope,setScope] = useState('all');
   const [filter,setFilter] = useState<Filter>('all');
   const [length,setLength] = useState(10);
@@ -47,8 +47,9 @@ function App() {
   const attempts = Object.values(progress).reduce((n,p)=>n+p.seen,0);
   const correct = Object.values(progress).reduce((n,p)=>n+p.correct,0);
   const pool = all.filter(i => scope === 'all' || i.screen.app === scope || i.screen.id === scope);
+  const orderedScreen = screens.find(s => s.id === scope) ?? screens[0];
   const practicePool = pool.filter(i => practiceCategory === 'all' || (practiceCategory === 'everyday' ? i.region.category !== 'detail' : i.region.category === practiceCategory));
-  const available = new Set(eligible(practicePool,progress,filter).map(i => i.region.key)).size;
+  const available = mode === 'ordered' ? orderedScreen.regions.length : new Set(eligible(practicePool,progress,filter).map(i => i.region.key)).size;
   const reviewRegions = screen.regions.filter(r => reviewCategory === 'all' || r.category === reviewCategory);
   const searchedReviewRegions = reviewRegions.filter(r => `${r.zh} ${r.pinyin} ${r.en}`.toLowerCase().includes(search.toLowerCase()));
   useEffect(() => { try { localStorage.setItem(STORAGE,JSON.stringify(progress)); setStorageError(false); } catch { setStorageError(true); } },[progress]);
@@ -61,7 +62,7 @@ function App() {
     }
   }
   useEffect(() => {
-    if (page==='practice' && current && mode==='meaning' && !finished) {
+    if (page==='practice' && current && mode!=='find' && !finished) {
       requestAnimationFrame(() => revealTarget('.hotspot.active'));
     }
   },[page,current,mode,finished]);
@@ -71,7 +72,7 @@ function App() {
     if (fromList) requestAnimationFrame(()=>revealTarget(`[data-region="${r.id}"]`));
   }
   function start(items?:Item[]) {
-    const next=items ?? makeSession(practicePool,progress,filter,length);
+    const next=items ?? (mode==='ordered' ? makeOrderedSession(orderedScreen) : makeSession(practicePool,progress,filter,length));
     if (!next.length) return;
     setSession(next); setIndex(0); setAnswers([]); setAnswered(false); setPicked(null); setFinished(false); answerLock.current=false;
     setChoices(choicesFor(next[0],all)); setZoom(false);
@@ -96,10 +97,10 @@ function App() {
           const active=game ? r.id===current?.region.id : r.id===selected.id;
           const show= !game || mode==='find' || active;
           if(!show) return null;
-          return <button key={r.id} data-region={r.id} className={`hotspot ${(!game || mode==='meaning' || answered) && active?'active':''} ${game&&mode==='find'&&!answered?'unrevealed':''} ${game&&answered&&r.id===picked&&!active?'wrong':''}`}
+          return <button key={r.id} data-region={r.id} className={`hotspot ${(!game || mode!=='find' || answered) && active?'active':''} ${game&&mode==='find'&&!answered?'unrevealed':''} ${game&&answered&&r.id===picked&&!active?'wrong':''}`}
             style={{left:`${r.box[0]}%`,top:`${r.box[1]}%`,width:`${r.box[2]}%`,height:`${r.box[3]}%`}}
             aria-label={game && !answered ? (mode==='find' ? `Select ${r.zh}` : 'Highlighted phrase') : `${r.zh}: ${r.en}`}
-            aria-pressed={!game ? active : undefined} disabled={game&&(mode==='meaning'||answered)}
+            aria-pressed={!game ? active : undefined} disabled={game&&(mode!=='find'||answered)}
             onClick={()=>game ? answer(r.key===current.region.key,r.id) : selectRegion(r)}/>
         })}
       </div>
@@ -132,20 +133,21 @@ function App() {
       <div className="page-heading"><div><p className="eyebrow">A SMALL PRACTICE, A USEFUL SKILL</p><h1>Make yourself at home.</h1><p>Build confidence with the interfaces you actually use.</p></div></div>
       <div className="setup-layout"><section className="panel setup"><h2>How would you like to practice?</h2><div className="mode-options">
         <button className={`mode-card ${mode==='meaning'?'selected':''}`} onClick={()=>setMode('meaning')} aria-pressed={mode==='meaning'}><span className="mode-icon">译</span><strong>Guess the meaning</strong><p>A highlighted phrase. Four possible meanings. Find the right one.</p><span className="mode-tag">RECOGNIZE & REMEMBER</span></button>
+        <button className={`mode-card ${mode==='ordered'?'selected':''}`} onClick={()=>{setMode('ordered');if(!screens.some(s=>s.id===scope))setScope(screens.find(s=>s.app===scope)?.id??screens[0].id);}} aria-pressed={mode==='ordered'}><span className="mode-icon">↘</span><strong>Study one screen in order</strong><p>Choose one screenshot and answer every question from top to bottom, left to right.</p><span className="mode-tag">ONE SCREEN · EVERY PHRASE</span></button>
         <button className={`mode-card ${mode==='find'?'selected':''}`} onClick={()=>setMode('find')} aria-pressed={mode==='find'}><span className="mode-icon">◎</span><strong>Find the button</strong><p>Read an English prompt, then tap the matching Chinese on the screen.</p><span className="mode-tag">PUT IT INTO PRACTICE</span></button></div>
-        <div className="settings-grid"><label>Practice from<select value={scope} onChange={e=>setScope(e.target.value)}><option value="all">All screenshots</option><optgroup label="Apps">{apps.map(app=><option key={app} value={app}>{appNames[app] ?? app} ({app})</option>)}</optgroup><optgroup label="Screenshots">{screens.map(s=><option key={s.id} value={s.id}>{s.app} · {s.title}</option>)}</optgroup></select></label>
-        <label>Phrase category<select value={practiceCategory} onChange={e=>setPracticeCategory(e.target.value as Category|'all'|'everyday')}><option value="everyday">Everyday & app phrases</option><option value="interface">Everyday interface phrases</option><option value="app">App-specific phrases</option><option value="detail">Names, numbers & details</option><option value="all">All catalogued text</option></select></label>
+        <div className="settings-grid"><label>{mode==='ordered'?'Choose screenshot':'Practice from'}<select value={scope} onChange={e=>setScope(e.target.value)}>{mode!=='ordered'&&<><option value="all">All screenshots</option><optgroup label="Apps">{apps.map(app=><option key={app} value={app}>{appNames[app] ?? app} ({app})</option>)}</optgroup></>}<optgroup label="Screenshots">{screens.map(s=><option key={s.id} value={s.id}>{s.app} · {s.title}</option>)}</optgroup></select></label>
+        {mode!=='ordered'&&<><label>Phrase category<select value={practiceCategory} onChange={e=>setPracticeCategory(e.target.value as Category|'all'|'everyday')}><option value="everyday">Everyday & app phrases</option><option value="interface">Everyday interface phrases</option><option value="app">App-specific phrases</option><option value="detail">Names, numbers & details</option><option value="all">All catalogued text</option></select></label>
         <label>Focus<select value={filter} onChange={e=>setFilter(e.target.value as Filter)}><option value="all">All phrases</option><option value="new">Unseen phrases</option><option value="mistakes">Previous mistakes</option></select></label>
-        <label>Session length<select value={length} onChange={e=>setLength(Number(e.target.value))}>{[5,10,20].map(n=><option key={n} value={n}>{n} questions</option>)}</select></label>
+        <label>Session length<select value={length} onChange={e=>setLength(Number(e.target.value))}>{[5,10,20].map(n=><option key={n} value={n}>{n} questions</option>)}</select></label></>}
         <label className="toggle settings-toggle"><input type="checkbox" checked={hints} onChange={e=>setHints(e.target.checked)}/> Pinyin hints</label></div>
-        <div className="start-row"><p>{available ? `${Math.min(length,available)} questions · Untimed · No pressure` : filter==='mistakes'?'No mistakes to revisit in this selection. Try all phrases.':'No unseen phrases in this selection. Try all phrases or another screen.'}</p><button className="primary" disabled={!available} onClick={()=>start()}>Start practice</button></div></section>
+        <div className="start-row"><p>{mode==='ordered'?`${available} questions · One screenshot · In reading order`:available ? `${Math.min(length,available)} questions · Untimed · No pressure` : filter==='mistakes'?'No mistakes to revisit in this selection. Try all phrases.':'No unseen phrases in this selection. Try all phrases or another screen.'}</p><button className="primary" disabled={!available} onClick={()=>start()}>Start practice</button></div></section>
         <aside className="practice-aside"><span className="big-hanzi">学以致用</span><p className="pinyin">xué yǐ zhì yòng</p><h2>Put what you learn<br/>into practice.</h2><p>A few phrases can make a whole app feel less unfamiliar.</p><div className="mini-stats"><strong>{uniqueCount}</strong><span>useful phrases</span><strong>{screens.length}</strong><span>real screenshots</span></div></aside></div>
     </>}
     {page==='practice'&&session.length>0&&!finished&&current&&<>
-      <div className="session-bar"><button className="quiet" onClick={()=>{setSession([]);setZoom(false);}}>End session</button><span>{mode==='meaning'?'Guess the meaning':'Find the button'}</span><strong>{index+1} / {session.length}</strong></div><progress value={index} max={session.length} aria-label="Session progress"/>
-      <div className="game-layout"><section className="viewer panel"><div className="viewer-heading"><div><span className="app-pill">{current.screen.app}</span><h2>{current.screen.title}</h2></div><button className="quiet" onClick={()=>setZoom(!zoom)}>{zoom?'Fit screen':'Zoom in'}</button></div>{renderImage(current.screen,true,mode==='find'?session.filter(i=>i.screen.id===current.screen.id).map(i=>i.region):[current.region])}<div className="viewer-footer">{mode==='meaning'?'Look for the green highlight.':'Tap the Chinese phrase that matches the prompt.'}</div></section>
-      <section className="question-panel"><p className="eyebrow">QUESTION {index+1}</p><h1>{mode==='meaning'?'What does this mean?':'Find this on the screen.'}</h1><div className="question-phrase"><h2 lang={mode==='meaning'?'zh-Hans':'en'}>{mode==='meaning'?current.region.zh:current.region.en}</h2>{hints&&<p className="pinyin">{current.region.pinyin}</p>}</div>
-        {mode==='meaning'?<div className="answers">{choices.map((choice,i)=><button key={choice} disabled={answered} className={`answer ${answered&&choice===current.region.en?'correct':''} ${answered&&picked===choice&&choice!==current.region.en?'incorrect':''}`} onClick={()=>answer(choice===current.region.en,choice)}><span>{String.fromCharCode(65+i)}</span>{choice}{answered&&choice===current.region.en&&<b>✓</b>}</button>)}</div>:<p className="find-help">The outlined areas are tappable. Scroll or zoom to see the whole screenshot.</p>}
+      <div className="session-bar"><button className="quiet" onClick={()=>{setSession([]);setZoom(false);}}>End session</button><span>{mode==='ordered'?'One screenshot · In order':mode==='meaning'?'Guess the meaning':'Find the button'}</span><strong>{index+1} / {session.length}</strong></div><progress value={index} max={session.length} aria-label="Session progress"/>
+      <div className="game-layout"><section className="viewer panel"><div className="viewer-heading"><div><span className="app-pill">{current.screen.app}</span><h2>{current.screen.title}</h2></div><button className="quiet" onClick={()=>setZoom(!zoom)}>{zoom?'Fit screen':'Zoom in'}</button></div>{renderImage(current.screen,true,mode==='find'?session.filter(i=>i.screen.id===current.screen.id).map(i=>i.region):[current.region])}<div className="viewer-footer">{mode==='find'?'Tap the Chinese phrase that matches the prompt.':'Look for the green highlight.'}</div></section>
+      <section className="question-panel"><p className="eyebrow">QUESTION {index+1}</p><h1>{mode==='find'?'Find this on the screen.':'What does this mean?'}</h1><div className="question-phrase"><h2 lang={mode==='find'?'en':'zh-Hans'}>{mode==='find'?current.region.en:current.region.zh}</h2>{hints&&<p className="pinyin">{current.region.pinyin}</p>}</div>
+        {mode!=='find'?<div className="answers">{choices.map((choice,i)=><button key={choice} disabled={answered} className={`answer ${answered&&choice===current.region.en?'correct':''} ${answered&&picked===choice&&choice!==current.region.en?'incorrect':''}`} onClick={()=>answer(choice===current.region.en,choice)}><span>{String.fromCharCode(65+i)}</span>{choice}{answered&&choice===current.region.en&&<b>✓</b>}</button>)}</div>:<p className="find-help">The outlined areas are tappable. Scroll or zoom to see the whole screenshot.</p>}
         {!answered&&<button className="quiet skip" onClick={()=>answer(false,'skip')}>I don’t know yet</button>}
         {answered&&<div className={`feedback ${answers[answers.length-1]?'success':''}`} role="status"><strong>{answers[answers.length-1]?'That’s right. Nicely done.':'A useful one to remember.'}</strong><h3 lang="zh-Hans">{current.region.zh}</h3><p className="pinyin">{current.region.pinyin}</p><p>{current.region.en}</p>{current.region.note&&<p className="phrase-note">{current.region.note}</p>}<button autoFocus className="primary" onClick={next}>{index+1===session.length?'See results':'Next question'}</button></div>}
       </section></div>
