@@ -4,6 +4,7 @@ import data from './data.json';
 import { choicesFor, eligible, makeOrderedSession, makeSession, readProgress, recordAnswer } from './learning';
 import type { Category, Filter, Item, Progress, Region, Screen } from './learning';
 import './style.css';
+import { usePronunciation } from './pronunciation';
 
 const screens = data as Screen[];
 const screenIds = new Set(screens.map(s => s.id));
@@ -23,6 +24,7 @@ function loadScreenReviews(): Record<string,string[]> {
   } catch { return {}; }
 }
 function App() {
+  const pronunciation = usePronunciation();
   const [page, setPage] = useState<'explore'|'practice'|'progress'>('explore');
   const [screenId, setScreenId] = useState('sort');
   const screen = screens.find(s => s.id === screenId)!;
@@ -86,21 +88,24 @@ function App() {
   function start(items?:Item[]) {
     const next=items ?? (mode==='ordered' ? makeOrderedSession(orderedScreen,orderedHighPriority) : makeSession(practicePool,progress,filter,length));
     if (!next.length) return;
+    pronunciation.stop();
     setSession(next); setIndex(0); setAnswers([]); setAnswered(false); setPicked(null); setFinished(false); answerLock.current=false;
     setChoices(choicesFor(next[0],all)); setZoom(false);
   }
   function answer(ok:boolean,value:string) {
     if(answerLock.current || !current || finished) return;
     answerLock.current=true; setPicked(value); setAnswered(true); setAnswers(a=>[...a,ok]);
+    if (pronunciation.enabled) pronunciation.speak(current.region.zh);
     setProgress(p=>recordAnswer(p,current.region.key,ok));
     if (ok) setScreenReviews(previous => ({...previous, [current.screen.id]: [...new Set([...(previous[current.screen.id] ?? []), current.region.key])]}));
   }
   function next() {
+    pronunciation.stop();
     if(index+1>=session.length) {setFinished(true);return;}
     const n=index+1; setIndex(n); setAnswered(false);setPicked(null);answerLock.current=false;setChoices(choicesFor(session[n],all));
     if(imageContainer.current) imageContainer.current.scrollTop=0;
   }
-  function navigate(nextPage: typeof page) { setPage(nextPage); setSession([]); setFinished(false);setZoom(false); }
+  function navigate(nextPage: typeof page) { pronunciation.stop(); setPage(nextPage); setSession([]); setFinished(false);setZoom(false); }
   function renderImage(s:Screen, game=false, gameRegions?:Region[]) {
     const regions = game ? (gameRegions ?? s.regions) : s.regions.filter(r => reviewCategory === 'all' || r.category === reviewCategory);
     return <div className={`image-viewport ${zoom?'zoomed':''}`} ref={imageContainer}>
@@ -153,17 +158,17 @@ function App() {
         {mode!=='ordered'&&<><label>Phrase category<select value={practiceCategory} onChange={e=>setPracticeCategory(e.target.value as Category|'all'|'everyday')}><option value="everyday">Everyday & app phrases</option><option value="interface">Everyday interface phrases</option><option value="app">App-specific phrases</option><option value="detail">Names, numbers & details</option><option value="all">All catalogued text</option></select></label>
         <label>Focus<select value={filter} onChange={e=>setFilter(e.target.value as Filter)}><option value="all">All phrases</option><option value="new">Unseen phrases</option><option value="mistakes">Previous mistakes</option></select></label>
         <label>Session length<select value={length} onChange={e=>setLength(Number(e.target.value))}>{[5,10,20].map(n=><option key={n} value={n}>{n} questions</option>)}</select></label></>}
-        <label className="toggle settings-toggle"><input type="checkbox" checked={hints} onChange={e=>setHints(e.target.checked)}/> Pinyin hints</label></div>
+        <label className="toggle settings-toggle"><input type="checkbox" checked={hints} onChange={e=>setHints(e.target.checked)}/> Pinyin hints</label><label className="toggle settings-toggle"><input type="checkbox" checked={pronunciation.enabled} disabled={!pronunciation.supported} onChange={e=>pronunciation.toggle(e.target.checked)}/> Read Chinese aloud after answering</label>{!pronunciation.supported&&<p className="phrase-note">Pronunciation is unavailable in this browser.</p>}</div>
         <div className="start-row"><p>{mode==='ordered'?`${available} questions · One screenshot · In reading order${orderedHighPriority?' · Higher priority':''}`:available ? `${Math.min(length,available)} questions · Untimed · No pressure` : filter==='mistakes'?'No mistakes to revisit in this selection. Try all phrases.':'No unseen phrases in this selection. Try all phrases or another screen.'}</p><button className="primary" disabled={!available} onClick={()=>start()}>Start practice</button></div></section>
         <aside className="practice-aside"><span className="big-hanzi">学以致用</span><p className="pinyin">xué yǐ zhì yòng</p><h2>Put what you learn<br/>into practice.</h2><p>A few phrases can make a whole app feel less unfamiliar.</p><div className="mini-stats"><strong>{uniqueCount}</strong><span>useful phrases</span><strong>{screens.length}</strong><span>real screenshots</span></div></aside></div>
     </>}
     {page==='practice'&&session.length>0&&!finished&&current&&<>
-      <div className="session-bar"><button className="quiet" onClick={()=>{setSession([]);setZoom(false);}}>End session</button><span>{mode==='ordered'?'One screenshot · In order':mode==='meaning'?'Guess the meaning':'Find the button'}</span><strong>{index+1} / {session.length}</strong></div><progress value={index} max={session.length} aria-label="Session progress"/>
+      <div className="session-bar"><button className="quiet" onClick={()=>{pronunciation.stop();setSession([]);setZoom(false);}}>End session</button><span>{mode==='ordered'?'One screenshot · In order':mode==='meaning'?'Guess the meaning':'Find the button'}</span><strong>{index+1} / {session.length}</strong></div><progress value={index} max={session.length} aria-label="Session progress"/>
       <div className="game-layout"><section className="viewer panel"><div className="viewer-heading"><div><span className="app-pill">{current.screen.app}</span><h2>{current.screen.title}</h2></div><button className="quiet" onClick={()=>setZoom(!zoom)}>{zoom?'Fit screen':'Zoom in'}</button></div>{renderImage(current.screen,true,mode==='find'?session.filter(i=>i.screen.id===current.screen.id).map(i=>i.region):[current.region])}<div className="viewer-footer">{mode==='find'?'Tap the Chinese phrase that matches the prompt.':'Look for the green highlight.'}</div></section>
       <section className="question-panel"><p className="eyebrow">QUESTION {index+1}</p><h1>{mode==='find'?'Find this on the screen.':'What does this mean?'}</h1><div className="question-phrase"><h2 lang={mode==='find'?'en':'zh-Hans'}>{mode==='find'?current.region.en:current.region.zh}</h2>{hints&&<p className="pinyin">{current.region.pinyin}</p>}</div>
         {mode!=='find'?<div className="answers">{choices.map((choice,i)=><button key={choice} disabled={answered} className={`answer ${answered&&choice===current.region.en?'correct':''} ${answered&&picked===choice&&choice!==current.region.en?'incorrect':''}`} onClick={()=>answer(choice===current.region.en,choice)}><span>{String.fromCharCode(65+i)}</span>{choice}{answered&&choice===current.region.en&&<b>✓</b>}</button>)}</div>:<p className="find-help">The outlined areas are tappable. Scroll or zoom to see the whole screenshot.</p>}
         {!answered&&<button className="quiet skip" onClick={()=>answer(false,'skip')}>I don’t know yet</button>}
-        {answered&&<div className={`feedback ${answers[answers.length-1]?'success':''}`} role="status"><strong>{answers[answers.length-1]?'That’s right. Nicely done.':'A useful one to remember.'}</strong><h3 lang="zh-Hans">{current.region.zh}</h3><p className="pinyin">{current.region.pinyin}</p><p>{current.region.en}</p>{current.region.note&&<p className="phrase-note">{current.region.note}</p>}<button autoFocus className="primary" onClick={next}>{index+1===session.length?'See results':'Next question'}</button></div>}
+        {answered&&<div className={`feedback ${answers[answers.length-1]?'success':''}`} role="status"><strong>{answers[answers.length-1]?'That’s right. Nicely done.':'A useful one to remember.'}</strong><h3 lang="zh-Hans">{current.region.zh}</h3><p className="pinyin">{current.region.pinyin}</p><p>{current.region.en}</p>{current.region.note&&<p className="phrase-note">{current.region.note}</p>}{pronunciation.supported&&<button className="quiet" onClick={()=>pronunciation.speak(current.region.zh)}>Listen again</button>}{pronunciation.error&&<p className="phrase-note">{pronunciation.error}</p>}<button autoFocus className="primary" onClick={next}>{index+1===session.length?'See results':'Next question'}</button></div>}
       </section></div>
     </>}
     {page==='practice'&&finished&&<section className="results panel"><span className="result-symbol">✓</span><p className="eyebrow">SESSION COMPLETE</p><h1>A little more familiar.</h1><p>You practiced {session.length} useful phrases in context.</p><div className="score">{answers.filter(Boolean).length}<span> / {session.length}</span></div><p>correct on the first try</p><div className="result-actions">{answers.some(a=>!a)&&<button className="primary" onClick={()=>start(session.filter((_,i)=>!answers[i]))}>Retry {answers.filter(a=>!a).length} missed</button>}<button className="secondary" onClick={()=>{setSession([]);setFinished(false);}}>New session</button></div>

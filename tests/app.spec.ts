@@ -92,3 +92,70 @@ test('Ordered screenshot review displays the unique count and never repeats a ph
   const priorityCount=new Set(screen.regions.filter(r=>r.category!=='detail').map(r=>r.key)).size;
   await expect(page.locator('.start-row')).toContainText(`${priorityCount} questions`);
 });
+
+for (const mode of ['meaning', 'find', 'ordered']) {
+  test(`Chinese pronunciation follows answers in ${mode} practice`, async ({page}) => {
+    await page.addInitScript(() => {
+      const calls: {text: string; lang: string; voice: string}[] = [];
+      Object.assign(window, {spokenPhrases: calls, speechCancels: 0});
+      Object.defineProperty(window, 'speechSynthesis', {value: {
+        getVoices: () => [{name: 'English', lang: 'en-US'}, {name: 'Mandarin', lang: 'zh-CN'}],
+        cancel: () => { (window as any).speechCancels++; },
+        speak: (utterance: SpeechSynthesisUtterance) => calls.push({text: utterance.text, lang: utterance.lang, voice: utterance.voice!.name}),
+      }});
+      Object.defineProperty(window, 'SpeechSynthesisUtterance', {value: class {
+        text: string;
+        constructor(text: string) { this.text = text; }
+      }});
+    });
+    await page.goto('./');
+    await page.getByRole('button', {name: 'Practice', exact: true}).click();
+    if (mode === 'find') await page.getByRole('button', {name: /Find the button Read/}).click();
+    if (mode === 'ordered') await page.getByRole('button', {name: /Study one screen in order/}).click();
+    await page.getByLabel(mode === 'ordered' ? 'Choose screenshot' : 'Practice from').selectOption('sort');
+    await page.getByRole('button', {name: 'Start practice'}).click();
+    expect(await page.evaluate(() => (window as any).spokenPhrases)).toEqual([]);
+    for (const response of ['correct', 'wrong', 'skip']) {
+      const prompt = await page.locator('.question-phrase h2').innerText();
+      const target = data.find(s => s.id === 'sort')!.regions.find(r => mode === 'find' ? r.en === prompt : r.zh === prompt)!;
+      if (response === 'skip') await page.getByRole('button', {name: 'I don’t know yet'}).click();
+      else if (mode === 'find') {
+        await (response === 'correct' ? page.locator(`[data-region="${target.id}"]`) : page.locator(`.hotspot:not([data-region="${target.id}"])`).first()).click();
+      } else {
+        const correct = page.locator('.answer').filter({hasText: target.en});
+        await (response === 'correct' ? correct : page.locator('.answer').filter({hasNotText: target.en}).first()).click();
+      }
+      await expect(page.locator('.feedback')).toBeVisible();
+      const before = await page.evaluate(() => (window as any).spokenPhrases);
+      expect(before.at(-1)).toEqual({text: target.zh, lang: 'zh-CN', voice: 'Mandarin'});
+      await page.getByRole('button', {name: 'Listen again'}).click();
+      const after = await page.evaluate(() => (window as any).spokenPhrases);
+      expect(after.length).toBe(before.length + 1);
+      expect(after.at(-1)).toEqual(before.at(-1));
+      const cancels = await page.evaluate(() => (window as any).speechCancels);
+      await page.getByRole('button', {name: 'Next question'}).click();
+      expect(await page.evaluate(() => (window as any).speechCancels)).toBeGreaterThan(cancels);
+    }
+    await page.getByRole('button', {name: 'End session'}).click();
+    await page.getByLabel('Read Chinese aloud after answering').uncheck();
+    await page.reload();
+    await page.getByRole('button', {name: 'Practice', exact: true}).click();
+    await expect(page.getByLabel('Read Chinese aloud after answering')).not.toBeChecked();
+    await page.getByRole('button', {name: 'Start practice'}).click();
+    await page.getByRole('button', {name: 'I don’t know yet'}).click();
+    expect(await page.evaluate(() => (window as any).spokenPhrases)).toEqual([]);
+    await page.getByRole('button', {name: 'Listen again'}).click();
+    expect(await page.evaluate(() => (window as any).spokenPhrases.length)).toBe(1);
+  });
+}
+
+test('Practice works when speech is unsupported', async ({page}) => {
+  await page.addInitScript(() => Object.defineProperty(window, 'speechSynthesis', {value: undefined}));
+  await page.goto('./');
+  await page.getByRole('button', {name: 'Practice', exact: true}).click();
+  await expect(page.getByLabel('Read Chinese aloud after answering')).toBeDisabled();
+  await page.getByRole('button', {name: 'Start practice'}).click();
+  await page.getByRole('button', {name: 'I don’t know yet'}).click();
+  await expect(page.locator('.feedback')).toBeVisible();
+  await expect(page.getByRole('button', {name: 'Listen again'})).toHaveCount(0);
+});

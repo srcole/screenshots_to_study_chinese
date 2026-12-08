@@ -29,7 +29,9 @@ npm run preview
 
 Practice sessions support app/screenshot selection, phrase-category selection, 5/10/20 questions, pinyin hints, and filters for unseen phrases or previous mistakes. Everyday interface and app phrases are the default; names and changing details are available by choice. Sessions contain unique phrases and may be shorter than requested if the selected pool is small. Mistakes are weighted more heavily in future sessions. Session results offer immediate retries.
 
-Progress is stored only in this browser under `screenwise-progress-v1`. It is not synced between devices. There are no accounts, API keys, or runtime external services. Clearing browser data removes progress. This is a curated starter collection; automatic screenshot import and OCR are not implemented.
+After each answer (including a skip), the target phrase is read aloud in Mandarin. Use **Listen again** to replay it, or disable **Read Chinese aloud after answering** in practice settings; this preference is saved on your device. Pronunciation uses browser speech synthesis and depends on the Mandarin voices available on your device.
+
+Progress is stored only in this browser under `screenwise-progress-v1`. It is not synced between devices. There are no accounts or API keys. Speech voices are provided by your browser or operating system and may require a network connection. Clearing browser data removes progress. This is a curated starter collection; automatic screenshot import and OCR are not implemented.
 
 ## GitHub Pages
 
