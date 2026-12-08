@@ -6,6 +6,7 @@ import type { Category, Filter, Item, Progress, Region, Screen } from './learnin
 import './style.css';
 
 const screens = data as Screen[];
+const screenIds = new Set(screens.map(s => s.id));
 const apps = [...new Set(screens.map(s => s.app))];
 const appNames: Record<string, string> = { Amap: '高德地图', Dianping: '大众点评', '12306': '铁路 12306', ColorOS: '手机设置', Phone: '联系人', Photos: '相册', Camera: '相机' };
 const all = screens.flatMap(screen => screen.regions.map(region => ({ screen, region })));
@@ -18,7 +19,7 @@ function loadScreenReviews(): Record<string,string[]> {
   try {
     const raw = JSON.parse(localStorage.getItem(SCREEN_REVIEW_STORAGE) ?? '{}');
     if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return {};
-    return Object.fromEntries(Object.entries(raw).filter((entry): entry is [string,string[]] => Array.isArray(entry[1]) && entry[1].every(key => typeof key === 'string')));
+    return Object.fromEntries(Object.entries(raw).filter((entry): entry is [string,string[]] => screenIds.has(entry[0]) && Array.isArray(entry[1]) && entry[1].every(key => typeof key === 'string')));
   } catch { return {}; }
 }
 function App() {
