@@ -51,3 +51,5 @@ To add a screen, place a JPG in `public/screenshots/` and add its metadata and r
 `npm test` checks annotation bounds and image availability, unique session selection, progress recovery, cross-screen mistake handling, and multiple-choice validity. `npm run build` checks TypeScript and creates the production bundle.
 
 Browser tests live in `tests/app.spec.ts`. With Playwright Chromium installed, run `npx playwright test`. To use an existing Chrome installation instead, set `PLAYWRIGHT_CHROME_PATH` to its executable path.
+
+To run browser checks against the deployed project path instead of starting a local server, set `SCREENWISE_URL=https://srcole.github.io/screenshots_to_study_chinese/` when running `npx playwright test`.

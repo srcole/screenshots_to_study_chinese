@@ -4,7 +4,7 @@ import type { Screen } from '../src/learning';
 const data:Screen[]=JSON.parse(readFileSync(new URL('../src/data.json',import.meta.url),'utf8'));
 test('Explore all screens, search phrases, select highlights, and zoom', async({page})=>{
   const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
-  await page.goto('/');
+  await page.goto('./');
   for(const s of data){
     await page.getByRole('button',{name:new RegExp(s.title+' .*phrases')}).click();
     await expect(page.locator('.screenshot img')).toHaveJSProperty('complete',true);
@@ -21,7 +21,7 @@ test('Explore all screens, search phrases, select highlights, and zoom', async({
   expect(errors).toEqual([]);
 });
 test('Meaning quiz records a mistake, supports retry, and persists progress',async({page})=>{
-  await page.goto('/');await page.getByRole('button',{name:'Practice',exact:true}).click();
+  await page.goto('./');await page.getByRole('button',{name:'Practice',exact:true}).click();
   await page.getByLabel('Practice from').selectOption('sort');await page.getByLabel('Session length').selectOption('5');
   await page.getByRole('button',{name:'Start practice'}).click();
   for(let i=0;i<5;i++){
@@ -43,7 +43,7 @@ test('Meaning quiz records a mistake, supports retry, and persists progress',asy
   await expect(page.locator('.collection-item')).toHaveCount(5);
 });
 test('Find game grades tapped regions and prevents duplicate answers',async({page})=>{
-  await page.goto('/');await page.getByRole('button',{name:'Practice',exact:true}).click();
+  await page.goto('./');await page.getByRole('button',{name:'Practice',exact:true}).click();
   await page.getByRole('button',{name:/Find the button Read/}).click();
   await page.getByLabel('Practice from').selectOption('sort');await page.getByRole('button',{name:'Start practice'}).click();
   const en=await page.locator('.question-phrase h2').innerText();
@@ -55,7 +55,7 @@ test('Find game grades tapped regions and prevents duplicate answers',async({pag
   expect(p[r.key].seen).toBe(1);
 });
 test('Mobile layout fits the viewport and review and practice remain usable',async({page})=>{
-  await page.setViewportSize({width:390,height:844});await page.goto('/');
+  await page.setViewportSize({width:390,height:844});await page.goto('./');
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
   await page.locator('.phrase-row').nth(1).click();await expect(page.locator('.phrase-detail')).toContainText('Nearest first');
   await page.getByRole('button',{name:'Practice this screen'}).click();await page.getByRole('button',{name:'Start practice'}).click();
@@ -63,7 +63,7 @@ test('Mobile layout fits the viewport and review and practice remain usable',asy
   await page.getByRole('button',{name:'I don’t know yet'}).click();await expect(page.getByRole('status')).toBeVisible();
 });
 test('Empty mistake pool and corrupt storage recover gracefully',async({page})=>{
-  await page.goto('/');await page.evaluate(()=>localStorage.setItem('screenwise-progress-v1','broken'));await page.reload();
+  await page.goto('./');await page.evaluate(()=>localStorage.setItem('screenwise-progress-v1','broken'));await page.reload();
   await page.getByRole('button',{name:'Practice',exact:true}).click();await page.getByLabel('Focus').selectOption('mistakes');
   await expect(page.getByRole('button',{name:'Start practice'})).toBeDisabled();
   await expect(page.locator('.start-row')).toContainText('No mistakes');
