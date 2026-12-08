@@ -12,7 +12,15 @@ const all = screens.flatMap(screen => screen.regions.map(region => ({ screen, re
 const uniqueCount = new Set(all.map(i => i.region.key)).size;
 const imageUrl = (s: Screen) => `${import.meta.env.BASE_URL}screenshots/${s.file}`;
 const STORAGE = 'screenwise-progress-v1';
+const SCREEN_REVIEW_STORAGE = 'screenwise-screen-review-v1';
 function load() { try { return readProgress(localStorage.getItem(STORAGE)); } catch { return {}; } }
+function loadScreenReviews(): Record<string,string[]> {
+  try {
+    const raw = JSON.parse(localStorage.getItem(SCREEN_REVIEW_STORAGE) ?? '{}');
+    if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return {};
+    return Object.fromEntries(Object.entries(raw).filter((entry): entry is [string,string[]] => Array.isArray(entry[1]) && entry[1].every(key => typeof key === 'string')));
+  } catch { return {}; }
+}
 function App() {
   const [page, setPage] = useState<'explore'|'practice'|'progress'>('explore');
   const [screenId, setScreenId] = useState('sort');
@@ -24,6 +32,7 @@ function App() {
   const [translations,setTranslations] = useState(true);
   const [zoom,setZoom] = useState(false);
   const [progress,setProgress] = useState<Progress>(load);
+  const [screenReviews,setScreenReviews] = useState<Record<string,string[]>>(loadScreenReviews);
   const [storageError,setStorageError] = useState(false);
   const [mode,setMode] = useState<'meaning'|'find'|'ordered'>('meaning');
   const [scope,setScope] = useState('all');
@@ -54,6 +63,7 @@ function App() {
   const reviewRegions = screen.regions.filter(r => reviewCategory === 'all' || r.category === reviewCategory);
   const searchedReviewRegions = reviewRegions.filter(r => `${r.zh} ${r.pinyin} ${r.en}`.toLowerCase().includes(search.toLowerCase()));
   useEffect(() => { try { localStorage.setItem(STORAGE,JSON.stringify(progress)); setStorageError(false); } catch { setStorageError(true); } },[progress]);
+  useEffect(() => { try { localStorage.setItem(SCREEN_REVIEW_STORAGE,JSON.stringify(screenReviews)); } catch { setStorageError(true); } },[screenReviews]);
   function revealTarget(selector:string) {
     const viewport=imageContainer.current;
     const target=viewport?.querySelector(selector);
@@ -82,6 +92,7 @@ function App() {
     if(answerLock.current || !current || finished) return;
     answerLock.current=true; setPicked(value); setAnswered(true); setAnswers(a=>[...a,ok]);
     setProgress(p=>recordAnswer(p,current.region.key,ok));
+    if (ok) setScreenReviews(previous => ({...previous, [current.screen.id]: [...new Set([...(previous[current.screen.id] ?? []), current.region.key])]}));
   }
   function next() {
     if(index+1>=session.length) {setFinished(true);return;}
@@ -136,7 +147,7 @@ function App() {
         <button className={`mode-card ${mode==='meaning'?'selected':''}`} onClick={()=>setMode('meaning')} aria-pressed={mode==='meaning'}><span className="mode-icon">译</span><strong>Guess the meaning</strong><p>A highlighted phrase. Four possible meanings. Find the right one.</p><span className="mode-tag">RECOGNIZE & REMEMBER</span></button>
         <button className={`mode-card ${mode==='ordered'?'selected':''}`} onClick={()=>{setMode('ordered');if(!screens.some(s=>s.id===scope))setScope(screens.find(s=>s.app===scope)?.id??screens[0].id);}} aria-pressed={mode==='ordered'}><span className="mode-icon">↘</span><strong>Study one screen in order</strong><p>Choose one screenshot and answer every question from top to bottom, left to right.</p><span className="mode-tag">ONE SCREEN · EVERY PHRASE</span></button>
         <button className={`mode-card ${mode==='find'?'selected':''}`} onClick={()=>setMode('find')} aria-pressed={mode==='find'}><span className="mode-icon">◎</span><strong>Find the button</strong><p>Read an English prompt, then tap the matching Chinese on the screen.</p><span className="mode-tag">PUT IT INTO PRACTICE</span></button></div>
-        <div className="settings-grid"><label>{mode==='ordered'?'Choose screenshot':'Practice from'}<select value={scope} onChange={e=>setScope(e.target.value)}>{mode!=='ordered'&&<><option value="all">All screenshots</option><optgroup label="Apps">{apps.map(app=><option key={app} value={app}>{appNames[app] ?? app} ({app})</option>)}</optgroup></>}<optgroup label="Screenshots">{screens.map(s=><option key={s.id} value={s.id}>{s.app} · {s.title}</option>)}</optgroup></select></label>
+        <div className="settings-grid"><label>{mode==='ordered'?'Choose screenshot':'Practice from'}<select value={scope} onChange={e=>setScope(e.target.value)}>{mode!=='ordered'&&<><option value="all">All screenshots</option><optgroup label="Apps">{apps.map(app=><option key={app} value={app}>{appNames[app] ?? app} ({app})</option>)}</optgroup></>}<optgroup label="Screenshots">{screens.map(s=>{const vocabularyCount=new Set(s.regions.map(r=>r.key)).size;const correctlyGuessed=new Set(s.regions.filter(r=>screenReviews[s.id]?.includes(r.key)).map(r=>r.key)).size;return <option key={s.id} value={s.id}>{s.app} · {s.title}{mode==='ordered'?` — ${correctlyGuessed}/${vocabularyCount} guessed correctly`:''}</option>;})}</optgroup></select></label>
         {mode==='ordered'&&<label className="toggle settings-toggle"><input type="checkbox" checked={orderedHighPriority} onChange={e=>setOrderedHighPriority(e.target.checked)}/> Higher priority phrases only</label>}
         {mode!=='ordered'&&<><label>Phrase category<select value={practiceCategory} onChange={e=>setPracticeCategory(e.target.value as Category|'all'|'everyday')}><option value="everyday">Everyday & app phrases</option><option value="interface">Everyday interface phrases</option><option value="app">App-specific phrases</option><option value="detail">Names, numbers & details</option><option value="all">All catalogued text</option></select></label>
         <label>Focus<select value={filter} onChange={e=>setFilter(e.target.value as Filter)}><option value="all">All phrases</option><option value="new">Unseen phrases</option><option value="mistakes">Previous mistakes</option></select></label>
@@ -160,7 +171,7 @@ function App() {
       <div className="page-heading"><div><p className="eyebrow">SMALL STEPS ADD UP</p><h1>Your growing vocabulary.</h1><p>Progress follows each phrase across all your screenshots.</p></div><button className="primary" onClick={()=>{setFilter(mistakes?'mistakes':'all');setScope('all');navigate('practice');}}>{mistakes?'Practice mistakes':'Start practicing'}</button></div>
       <div className="stats-grid">{[[studied,'Phrases practiced'],[mastered,'Familiar phrases'],[mistakes,'To revisit'],[attempts?`${Math.round(correct/attempts*100)}%`:'—','Answer accuracy']].map(([value,label])=><div className="panel stat" key={label}><strong>{value}</strong><span>{label}</span></div>)}</div>
       <section className="panel progress-panel"><div className="panel-heading"><h2>Your phrase collection</h2><span>{studied} / {uniqueCount}</span></div><p className="phrase-note">Two correct answers in a row mark a phrase as familiar. Missed phrases return more often during practice.</p>{!studied?<div className="empty-state"><span>知</span><h2>Your first phrase is waiting.</h2><p>Finish a practice question to start your collection.</p></div>:<div className="collection">{[...new Map(all.map(i=>[i.region.key,i])).values()].filter(i=>progress[i.region.key]?.seen).sort((a,b)=>(progress[a.region.key].streak>=2?1:0)-(progress[b.region.key].streak>=2?1:0)).map(({region:r,screen:s})=><button className="collection-item" key={r.key} onClick={()=>{chooseScreen(s.id);setSelected(r);navigate('explore');}}><span><strong lang="zh-Hans">{r.zh}</strong><small className="pinyin">{r.pinyin}</small><small>{r.en}</small></span><span className={`status-pill ${progress[r.key].streak>=2?'familiar':''}`}>{progress[r.key].streak>=2?'Familiar':progress[r.key].misses?'Revisit':'Learning'}</span></button>)}</div>}</section>
-      <div className="reset-area"><p>Progress is stored in this browser. Clearing browser data removes it.</p>{!confirmReset?<button className="quiet" onClick={()=>setConfirmReset(true)}>Reset progress</button>:<div><span>Erase all saved practice history? </span><button className="danger" onClick={()=>{setProgress({});setConfirmReset(false);}}>Erase progress</button><button className="quiet" onClick={()=>setConfirmReset(false)}>Cancel</button></div>}</div>
+      <div className="reset-area"><p>Progress is stored in this browser. Clearing browser data removes it.</p>{!confirmReset?<button className="quiet" onClick={()=>setConfirmReset(true)}>Reset progress</button>:<div><span>Erase all saved practice history? </span><button className="danger" onClick={()=>{setProgress({});setScreenReviews({});setConfirmReset(false);}}>Erase progress</button><button className="quiet" onClick={()=>setConfirmReset(false)}>Cancel</button></div>}</div>
     </>}
     </main><footer className="footer"><span>screenwise <span className="footer-dot">·</span> Learn it where you use it.</span><span>{screens.length} screens · {apps.length} apps · Your own pace</span></footer>
   </>;
