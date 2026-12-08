@@ -30,6 +30,7 @@ function App() {
   const [filter,setFilter] = useState<Filter>('all');
   const [length,setLength] = useState(10);
   const [hints,setHints] = useState(false);
+  const [orderedHighPriority,setOrderedHighPriority] = useState(false);
   const [session,setSession] = useState<Item[]>([]);
   const [index,setIndex] = useState(0);
   const [answers,setAnswers] = useState<boolean[]>([]);
@@ -49,7 +50,7 @@ function App() {
   const pool = all.filter(i => scope === 'all' || i.screen.app === scope || i.screen.id === scope);
   const orderedScreen = screens.find(s => s.id === scope) ?? screens[0];
   const practicePool = pool.filter(i => practiceCategory === 'all' || (practiceCategory === 'everyday' ? i.region.category !== 'detail' : i.region.category === practiceCategory));
-  const available = mode === 'ordered' ? orderedScreen.regions.length : new Set(eligible(practicePool,progress,filter).map(i => i.region.key)).size;
+  const available = mode === 'ordered' ? orderedScreen.regions.filter(r => !orderedHighPriority || r.category !== 'detail').length : new Set(eligible(practicePool,progress,filter).map(i => i.region.key)).size;
   const reviewRegions = screen.regions.filter(r => reviewCategory === 'all' || r.category === reviewCategory);
   const searchedReviewRegions = reviewRegions.filter(r => `${r.zh} ${r.pinyin} ${r.en}`.toLowerCase().includes(search.toLowerCase()));
   useEffect(() => { try { localStorage.setItem(STORAGE,JSON.stringify(progress)); setStorageError(false); } catch { setStorageError(true); } },[progress]);
@@ -72,7 +73,7 @@ function App() {
     if (fromList) requestAnimationFrame(()=>revealTarget(`[data-region="${r.id}"]`));
   }
   function start(items?:Item[]) {
-    const next=items ?? (mode==='ordered' ? makeOrderedSession(orderedScreen) : makeSession(practicePool,progress,filter,length));
+    const next=items ?? (mode==='ordered' ? makeOrderedSession(orderedScreen,orderedHighPriority) : makeSession(practicePool,progress,filter,length));
     if (!next.length) return;
     setSession(next); setIndex(0); setAnswers([]); setAnswered(false); setPicked(null); setFinished(false); answerLock.current=false;
     setChoices(choicesFor(next[0],all)); setZoom(false);
@@ -136,11 +137,12 @@ function App() {
         <button className={`mode-card ${mode==='ordered'?'selected':''}`} onClick={()=>{setMode('ordered');if(!screens.some(s=>s.id===scope))setScope(screens.find(s=>s.app===scope)?.id??screens[0].id);}} aria-pressed={mode==='ordered'}><span className="mode-icon">↘</span><strong>Study one screen in order</strong><p>Choose one screenshot and answer every question from top to bottom, left to right.</p><span className="mode-tag">ONE SCREEN · EVERY PHRASE</span></button>
         <button className={`mode-card ${mode==='find'?'selected':''}`} onClick={()=>setMode('find')} aria-pressed={mode==='find'}><span className="mode-icon">◎</span><strong>Find the button</strong><p>Read an English prompt, then tap the matching Chinese on the screen.</p><span className="mode-tag">PUT IT INTO PRACTICE</span></button></div>
         <div className="settings-grid"><label>{mode==='ordered'?'Choose screenshot':'Practice from'}<select value={scope} onChange={e=>setScope(e.target.value)}>{mode!=='ordered'&&<><option value="all">All screenshots</option><optgroup label="Apps">{apps.map(app=><option key={app} value={app}>{appNames[app] ?? app} ({app})</option>)}</optgroup></>}<optgroup label="Screenshots">{screens.map(s=><option key={s.id} value={s.id}>{s.app} · {s.title}</option>)}</optgroup></select></label>
+        {mode==='ordered'&&<label className="toggle settings-toggle"><input type="checkbox" checked={orderedHighPriority} onChange={e=>setOrderedHighPriority(e.target.checked)}/> Higher priority phrases only</label>}
         {mode!=='ordered'&&<><label>Phrase category<select value={practiceCategory} onChange={e=>setPracticeCategory(e.target.value as Category|'all'|'everyday')}><option value="everyday">Everyday & app phrases</option><option value="interface">Everyday interface phrases</option><option value="app">App-specific phrases</option><option value="detail">Names, numbers & details</option><option value="all">All catalogued text</option></select></label>
         <label>Focus<select value={filter} onChange={e=>setFilter(e.target.value as Filter)}><option value="all">All phrases</option><option value="new">Unseen phrases</option><option value="mistakes">Previous mistakes</option></select></label>
         <label>Session length<select value={length} onChange={e=>setLength(Number(e.target.value))}>{[5,10,20].map(n=><option key={n} value={n}>{n} questions</option>)}</select></label></>}
         <label className="toggle settings-toggle"><input type="checkbox" checked={hints} onChange={e=>setHints(e.target.checked)}/> Pinyin hints</label></div>
-        <div className="start-row"><p>{mode==='ordered'?`${available} questions · One screenshot · In reading order`:available ? `${Math.min(length,available)} questions · Untimed · No pressure` : filter==='mistakes'?'No mistakes to revisit in this selection. Try all phrases.':'No unseen phrases in this selection. Try all phrases or another screen.'}</p><button className="primary" disabled={!available} onClick={()=>start()}>Start practice</button></div></section>
+        <div className="start-row"><p>{mode==='ordered'?`${available} questions · One screenshot · In reading order${orderedHighPriority?' · Higher priority':''}`:available ? `${Math.min(length,available)} questions · Untimed · No pressure` : filter==='mistakes'?'No mistakes to revisit in this selection. Try all phrases.':'No unseen phrases in this selection. Try all phrases or another screen.'}</p><button className="primary" disabled={!available} onClick={()=>start()}>Start practice</button></div></section>
         <aside className="practice-aside"><span className="big-hanzi">学以致用</span><p className="pinyin">xué yǐ zhì yòng</p><h2>Put what you learn<br/>into practice.</h2><p>A few phrases can make a whole app feel less unfamiliar.</p><div className="mini-stats"><strong>{uniqueCount}</strong><span>useful phrases</span><strong>{screens.length}</strong><span>real screenshots</span></div></aside></div>
     </>}
     {page==='practice'&&session.length>0&&!finished&&current&&<>
