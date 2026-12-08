@@ -6421,5 +6421,8138 @@
         "confidence": "clear"
       }
     ]
+  },
+  {
+    "id": "screen-14-28-11",
+    "file": "Screenshot_2026-12-08-14-28-11-62_8c62b8ae0c9e9394fc7a6d0d95ed541c.jpg",
+    "app": "12306",
+    "title": "Railway tickets",
+    "description": "Chinese you encounter in railway tickets.",
+    "regions": [
+      {
+        "id": "14-28-11-0",
+        "key": "火车票::Train tickets",
+        "zh": "火车票",
+        "pinyin": "huǒ chē piào",
+        "en": "Train tickets",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-11-1",
+        "key": "飞机票::Flights",
+        "zh": "飞机票",
+        "pinyin": "fēi jī piào",
+        "en": "Flights",
+        "box": [
+          5.0,
+          13.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-11-2",
+        "key": "汽车票::Bus tickets",
+        "zh": "汽车票",
+        "pinyin": "qì chē piào",
+        "en": "Bus tickets",
+        "box": [
+          5.0,
+          22.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-11-3",
+        "key": "查询车票::Search for train tickets",
+        "zh": "查询车票",
+        "pinyin": "chá xún chē piào",
+        "en": "Search for train tickets",
+        "box": [
+          5.0,
+          31.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-11-4",
+        "key": "学生票::Student ticket",
+        "zh": "学生票",
+        "pinyin": "xué shēng piào",
+        "en": "Student ticket",
+        "box": [
+          5.0,
+          40.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-11-5",
+        "key": "预约购票::Book tickets in advance",
+        "zh": "预约购票",
+        "pinyin": "yù yuē gòu piào",
+        "en": "Book tickets in advance",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-11-6",
+        "key": "出行服务::Travel services",
+        "zh": "出行服务",
+        "pinyin": "chū xíng fú wù",
+        "en": "Travel services",
+        "box": [
+          5.0,
+          57.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-11-7",
+        "key": "订单::Orders",
+        "zh": "订单",
+        "pinyin": "dìng dān",
+        "en": "Orders",
+        "box": [
+          5.0,
+          66.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-11-8",
+        "key": "铁路会员::Railway membership",
+        "zh": "铁路会员",
+        "pinyin": "tiě lù huì yuán",
+        "en": "Railway membership",
+        "box": [
+          5.0,
+          75.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-11-9",
+        "key": "我的::My account",
+        "zh": "我的",
+        "pinyin": "wǒ de",
+        "en": "My account",
+        "box": [
+          5.0,
+          84.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-28-16",
+    "file": "Screenshot_2026-12-08-14-28-16-93_8c62b8ae0c9e9394fc7a6d0d95ed541c.jpg",
+    "app": "12306",
+    "title": "Railway account",
+    "description": "Chinese you encounter in railway account.",
+    "regions": [
+      {
+        "id": "14-28-16-0",
+        "key": "手机核验成功::Phone verification complete",
+        "zh": "手机核验成功",
+        "pinyin": "shǒu jī hé yàn chéng gōng",
+        "en": "Phone verification complete",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "Account status",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-16-1",
+        "key": "已实名认证::Real-name verification complete",
+        "zh": "已实名认证",
+        "pinyin": "yǐ shí míng rèn zhèng",
+        "en": "Real-name verification complete",
+        "box": [
+          5.0,
+          13.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-16-2",
+        "key": "乘车人::Passengers",
+        "zh": "乘车人",
+        "pinyin": "chéng chē rén",
+        "en": "Passengers",
+        "box": [
+          5.0,
+          22.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-16-3",
+        "key": "我的订单::My orders",
+        "zh": "我的订单",
+        "pinyin": "wǒ de dìng dān",
+        "en": "My orders",
+        "box": [
+          5.0,
+          31.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-16-4",
+        "key": "优惠券::Coupons",
+        "zh": "优惠券",
+        "pinyin": "yōu huì quàn",
+        "en": "Coupons",
+        "box": [
+          5.0,
+          40.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-16-5",
+        "key": "出行向导::Travel guide",
+        "zh": "出行向导",
+        "pinyin": "chū xíng xiàng dǎo",
+        "en": "Travel guide",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-16-6",
+        "key": "起售时间::Ticket sale start time",
+        "zh": "起售时间",
+        "pinyin": "qǐ shòu shí jiān",
+        "en": "Ticket sale start time",
+        "box": [
+          5.0,
+          57.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-16-7",
+        "key": "票价查询::Fare search",
+        "zh": "票价查询",
+        "pinyin": "piào jià chá xún",
+        "en": "Fare search",
+        "box": [
+          5.0,
+          66.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-16-8",
+        "key": "修改密码::Change password",
+        "zh": "修改密码",
+        "pinyin": "xiū gǎi mì mǎ",
+        "en": "Change password",
+        "box": [
+          5.0,
+          75.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-16-9",
+        "key": "通知设置::Notification settings",
+        "zh": "通知设置",
+        "pinyin": "tōng zhī shè zhì",
+        "en": "Notification settings",
+        "box": [
+          5.0,
+          84.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-28-21",
+    "file": "Screenshot_2026-12-08-14-28-21-58_8c62b8ae0c9e9394fc7a6d0d95ed541c.jpg",
+    "app": "12306",
+    "title": "Railway app settings",
+    "description": "Chinese you encounter in railway app settings.",
+    "regions": [
+      {
+        "id": "14-28-21-0",
+        "key": "设置::Settings",
+        "zh": "设置",
+        "pinyin": "shè zhì",
+        "en": "Settings",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-21-1",
+        "key": "修改手机号::Change phone number",
+        "zh": "修改手机号",
+        "pinyin": "xiū gǎi shǒu jī hào",
+        "en": "Change phone number",
+        "box": [
+          5.0,
+          13.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-21-2",
+        "key": "修改密码::Change password",
+        "zh": "修改密码",
+        "pinyin": "xiū gǎi mì mǎ",
+        "en": "Change password",
+        "box": [
+          5.0,
+          22.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-21-3",
+        "key": "支付设置::Payment settings",
+        "zh": "支付设置",
+        "pinyin": "zhī fù shè zhì",
+        "en": "Payment settings",
+        "box": [
+          5.0,
+          31.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-21-4",
+        "key": "人证核验::Identity verification",
+        "zh": "人证核验",
+        "pinyin": "rén zhèng hé yàn",
+        "en": "Identity verification",
+        "box": [
+          5.0,
+          40.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-21-5",
+        "key": "指纹登录::Fingerprint sign-in",
+        "zh": "指纹登录",
+        "pinyin": "zhǐ wén dēng lù",
+        "en": "Fingerprint sign-in",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-21-6",
+        "key": "权限设置::Permission settings",
+        "zh": "权限设置",
+        "pinyin": "quán xiàn shè zhì",
+        "en": "Permission settings",
+        "box": [
+          5.0,
+          57.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-21-7",
+        "key": "个人信息收集清单::Personal information collection list",
+        "zh": "个人信息收集清单",
+        "pinyin": "gè rén xìn xī shōu jí qīng dān",
+        "en": "Personal information collection list",
+        "box": [
+          5.0,
+          66.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-21-8",
+        "key": "注销::Close account",
+        "zh": "注销",
+        "pinyin": "zhù xiāo",
+        "en": "Close account",
+        "box": [
+          5.0,
+          75.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-21-9",
+        "key": "退出登录::Sign out",
+        "zh": "退出登录",
+        "pinyin": "tuì chū dēng lù",
+        "en": "Sign out",
+        "box": [
+          5.0,
+          84.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-28-28",
+    "file": "Screenshot_2026-12-08-14-28-28-42_8c62b8ae0c9e9394fc7a6d0d95ed541c.jpg",
+    "app": "12306",
+    "title": "Settings and privacy options",
+    "description": "Chinese you encounter in settings and privacy options.",
+    "regions": [
+      {
+        "id": "14-28-28-0",
+        "key": "设置::Settings",
+        "zh": "设置",
+        "pinyin": "shè zhì",
+        "en": "Settings",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-28-1",
+        "key": "修改手机号::Change phone number",
+        "zh": "修改手机号",
+        "pinyin": "xiū gǎi shǒu jī hào",
+        "en": "Change phone number",
+        "box": [
+          5.0,
+          13.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-28-2",
+        "key": "修改密码::Change password",
+        "zh": "修改密码",
+        "pinyin": "xiū gǎi mì mǎ",
+        "en": "Change password",
+        "box": [
+          5.0,
+          22.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-28-3",
+        "key": "支付设置::Payment settings",
+        "zh": "支付设置",
+        "pinyin": "zhī fù shè zhì",
+        "en": "Payment settings",
+        "box": [
+          5.0,
+          31.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-28-4",
+        "key": "人证核验::Identity verification",
+        "zh": "人证核验",
+        "pinyin": "rén zhèng hé yàn",
+        "en": "Identity verification",
+        "box": [
+          5.0,
+          40.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-28-5",
+        "key": "指纹登录::Fingerprint sign-in",
+        "zh": "指纹登录",
+        "pinyin": "zhǐ wén dēng lù",
+        "en": "Fingerprint sign-in",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-28-6",
+        "key": "权限设置::Permission settings",
+        "zh": "权限设置",
+        "pinyin": "quán xiàn shè zhì",
+        "en": "Permission settings",
+        "box": [
+          5.0,
+          57.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-28-7",
+        "key": "个人信息收集清单::Personal information collection list",
+        "zh": "个人信息收集清单",
+        "pinyin": "gè rén xìn xī shōu jí qīng dān",
+        "en": "Personal information collection list",
+        "box": [
+          5.0,
+          66.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-28-8",
+        "key": "注销::Close account",
+        "zh": "注销",
+        "pinyin": "zhù xiāo",
+        "en": "Close account",
+        "box": [
+          5.0,
+          75.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-28-9",
+        "key": "退出登录::Sign out",
+        "zh": "退出登录",
+        "pinyin": "tuì chū dēng lù",
+        "en": "Sign out",
+        "box": [
+          5.0,
+          84.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-28-35",
+    "file": "Screenshot_2026-12-08-14-28-35-16_8c62b8ae0c9e9394fc7a6d0d95ed541c.jpg",
+    "app": "12306",
+    "title": "Change phone number",
+    "description": "Chinese you encounter in change phone number.",
+    "regions": [
+      {
+        "id": "14-28-35-0",
+        "key": "第一步::Step one",
+        "zh": "第一步",
+        "pinyin": "dì yī bù",
+        "en": "Step one",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-35-1",
+        "key": "输入需要绑定的手机号码::Enter the phone number to link",
+        "zh": "输入需要绑定的手机号码",
+        "pinyin": "shū rù xū yào bǎng dìng de shǒu jī hào mǎ",
+        "en": "Enter the phone number to link",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-35-2",
+        "key": "国家/地区::Country/region",
+        "zh": "国家/地区",
+        "pinyin": "guó jiā / dì qū",
+        "en": "Country/region",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-35-3",
+        "key": "手机号码::Phone number",
+        "zh": "手机号码",
+        "pinyin": "shǒu jī hào mǎ",
+        "en": "Phone number",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-35-4",
+        "key": "去发短信::Send a text message",
+        "zh": "去发短信",
+        "pinyin": "qù fā duǎn xìn",
+        "en": "Send a text message",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-35-5",
+        "key": "验证码::Verification code",
+        "zh": "验证码",
+        "pinyin": "yàn zhèng mǎ",
+        "en": "Verification code",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-35-6",
+        "key": "提交修改::Submit changes",
+        "zh": "提交修改",
+        "pinyin": "tí jiāo xiū gǎi",
+        "en": "Submit changes",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-35-7",
+        "key": "温馨提示::Helpful note",
+        "zh": "温馨提示",
+        "pinyin": "wēn xīn tí shì",
+        "en": "Helpful note",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-28-41",
+    "file": "Screenshot_2026-12-08-14-28-41-32_8c62b8ae0c9e9394fc7a6d0d95ed541c.jpg",
+    "app": "12306",
+    "title": "Change password",
+    "description": "Chinese you encounter in change password.",
+    "regions": [
+      {
+        "id": "14-28-41-0",
+        "key": "原密码::Current password",
+        "zh": "原密码",
+        "pinyin": "yuán mì mǎ",
+        "en": "Current password",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-41-1",
+        "key": "新密码::New password",
+        "zh": "新密码",
+        "pinyin": "xīn mì mǎ",
+        "en": "New password",
+        "box": [
+          5.0,
+          17.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-41-2",
+        "key": "密码确认::Confirm password",
+        "zh": "密码确认",
+        "pinyin": "mì mǎ què rèn",
+        "en": "Confirm password",
+        "box": [
+          5.0,
+          30.1,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-41-3",
+        "key": "请输入原密码::Enter current password",
+        "zh": "请输入原密码",
+        "pinyin": "qǐng shū rù yuán mì mǎ",
+        "en": "Enter current password",
+        "box": [
+          5.0,
+          42.7,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-41-4",
+        "key": "获取验证码::Get verification code",
+        "zh": "获取验证码",
+        "pinyin": "huò qǔ yàn zhèng mǎ",
+        "en": "Get verification code",
+        "box": [
+          5.0,
+          55.3,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-41-5",
+        "key": "确定::Confirm",
+        "zh": "确定",
+        "pinyin": "què dìng",
+        "en": "Confirm",
+        "box": [
+          5.0,
+          67.9,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-28-41-6",
+        "key": "温馨提示::Helpful note",
+        "zh": "温馨提示",
+        "pinyin": "wēn xīn tí shì",
+        "en": "Helpful note",
+        "box": [
+          5.0,
+          80.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-29-17",
+    "file": "Screenshot_2026-12-08-14-29-17-99_8c62b8ae0c9e9394fc7a6d0d95ed541c.jpg",
+    "app": "12306",
+    "title": "Train orders",
+    "description": "Chinese you encounter in train orders.",
+    "regions": [
+      {
+        "id": "14-29-17-0",
+        "key": "火车票订单::Train ticket orders",
+        "zh": "火车票订单",
+        "pinyin": "huǒ chē piào dìng dān",
+        "en": "Train ticket orders",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-17-1",
+        "key": "待支付::Awaiting payment",
+        "zh": "待支付",
+        "pinyin": "dài zhī fù",
+        "en": "Awaiting payment",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-17-2",
+        "key": "已支付::Paid",
+        "zh": "已支付",
+        "pinyin": "yǐ zhī fù",
+        "en": "Paid",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-17-3",
+        "key": "候补订单::Waitlist orders",
+        "zh": "候补订单",
+        "pinyin": "hòu bǔ dìng dān",
+        "en": "Waitlist orders",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-17-4",
+        "key": "预约订单::Advance booking orders",
+        "zh": "预约订单",
+        "pinyin": "yù yuē dìng dān",
+        "en": "Advance booking orders",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-17-5",
+        "key": "本人车票::My tickets",
+        "zh": "本人车票",
+        "pinyin": "běn rén chē piào",
+        "en": "My tickets",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-17-6",
+        "key": "酒店订单::Hotel orders",
+        "zh": "酒店订单",
+        "pinyin": "jiǔ diàn dìng dān",
+        "en": "Hotel orders",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-17-7",
+        "key": "查看更多::See more",
+        "zh": "查看更多",
+        "pinyin": "chá kàn gèng duō",
+        "en": "See more",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-29-35",
+    "file": "Screenshot_2026-12-08-14-29-35-38_8c62b8ae0c9e9394fc7a6d0d95ed541c.jpg",
+    "app": "12306",
+    "title": "Beijing West station board",
+    "description": "Chinese you encounter in beijing west station board.",
+    "regions": [
+      {
+        "id": "14-29-35-0",
+        "key": "输入车次查询::Search by train number",
+        "zh": "输入车次查询",
+        "pinyin": "shū rù chē cì chá xún",
+        "en": "Search by train number",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-35-1",
+        "key": "出发大屏::Departures board",
+        "zh": "出发大屏",
+        "pinyin": "chū fā dà píng",
+        "en": "Departures board",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-35-2",
+        "key": "到达大屏::Arrivals board",
+        "zh": "到达大屏",
+        "pinyin": "dào dá dà píng",
+        "en": "Arrivals board",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-35-3",
+        "key": "候车室/检票口::Waiting room / ticket gate",
+        "zh": "候车室/检票口",
+        "pinyin": "hòu chē shì / jiǎn piào kǒu",
+        "en": "Waiting room / ticket gate",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-35-4",
+        "key": "停止检票::Ticket check closed",
+        "zh": "停止检票",
+        "pinyin": "tíng zhǐ jiǎn piào",
+        "en": "Ticket check closed",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-35-5",
+        "key": "正在检票::Boarding in progress",
+        "zh": "正在检票",
+        "pinyin": "zhèng zài jiǎn piào",
+        "en": "Boarding in progress",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-35-6",
+        "key": "关注行程::Follow this trip",
+        "zh": "关注行程",
+        "pinyin": "guān zhù xíng chéng",
+        "en": "Follow this trip",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-35-7",
+        "key": "状态::Status",
+        "zh": "状态",
+        "pinyin": "zhuàng tài",
+        "en": "Status",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-29-49",
+    "file": "Screenshot_2026-12-08-14-29-49-67_8c62b8ae0c9e9394fc7a6d0d95ed541c.jpg",
+    "app": "12306",
+    "title": "Train G30 route and stops",
+    "description": "Chinese you encounter in train g30 route and stops.",
+    "regions": [
+      {
+        "id": "14-29-49-0",
+        "key": "计划4小时23分后出发::Scheduled to depart in 4 hours 23 minutes",
+        "zh": "计划4小时23分后出发",
+        "pinyin": "jì huà sì xiǎo shí èr shí sān fēn zhī hòu chū fā",
+        "en": "Scheduled to depart in 4 hours 23 minutes",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-49-1",
+        "key": "候车室::Waiting room",
+        "zh": "候车室",
+        "pinyin": "hòu chē shì",
+        "en": "Waiting room",
+        "box": [
+          5.0,
+          13.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-49-2",
+        "key": "检票口::Ticket gate",
+        "zh": "检票口",
+        "pinyin": "jiǎn piào kǒu",
+        "en": "Ticket gate",
+        "box": [
+          5.0,
+          22.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-49-3",
+        "key": "去订票::Book a ticket",
+        "zh": "去订票",
+        "pinyin": "qù dìng piào",
+        "en": "Book a ticket",
+        "box": [
+          5.0,
+          31.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-49-4",
+        "key": "开行计划::Train schedule",
+        "zh": "开行计划",
+        "pinyin": "kāi xíng jì huà",
+        "en": "Train schedule",
+        "box": [
+          5.0,
+          40.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-49-5",
+        "key": "餐饮服务::Food and drink services",
+        "zh": "餐饮服务",
+        "pinyin": "cān yǐn fú wù",
+        "en": "Food and drink services",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-49-6",
+        "key": "经停站::Stops along the route",
+        "zh": "经停站",
+        "pinyin": "jīng tíng zhàn",
+        "en": "Stops along the route",
+        "box": [
+          5.0,
+          57.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-49-7",
+        "key": "停靠站::Station stop",
+        "zh": "停靠站",
+        "pinyin": "tíng kào zhàn",
+        "en": "Station stop",
+        "box": [
+          5.0,
+          66.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-49-8",
+        "key": "到点::Arrival time",
+        "zh": "到点",
+        "pinyin": "dào diǎn",
+        "en": "Arrival time",
+        "box": [
+          5.0,
+          75.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-29-49-9",
+        "key": "状态::Status",
+        "zh": "状态",
+        "pinyin": "zhuàng tài",
+        "en": "Status",
+        "box": [
+          5.0,
+          84.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-30-19",
+    "file": "Screenshot_2026-12-08-14-30-19-45_8c62b8ae0c9e9394fc7a6d0d95ed541c.jpg",
+    "app": "12306",
+    "title": "Railway membership",
+    "description": "Chinese you encounter in railway membership.",
+    "regions": [
+      {
+        "id": "14-30-19-0",
+        "key": "铁路会员::Railway membership",
+        "zh": "铁路会员",
+        "pinyin": "tiě lù huì yuán",
+        "en": "Railway membership",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-30-19-1",
+        "key": "会员须知::Membership information",
+        "zh": "会员须知",
+        "pinyin": "huì yuán xū zhī",
+        "en": "Membership information",
+        "box": [
+          5.0,
+          14.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-30-19-2",
+        "key": "乘车积分::Rail travel points",
+        "zh": "乘车积分",
+        "pinyin": "chéng chē jī fēn",
+        "en": "Rail travel points",
+        "box": [
+          5.0,
+          24.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-30-19-3",
+        "key": "订餐积分::Meal-order points",
+        "zh": "订餐积分",
+        "pinyin": "dìng cān jī fēn",
+        "en": "Meal-order points",
+        "box": [
+          5.0,
+          34.3,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-30-19-4",
+        "key": "会员权益::Member benefits",
+        "zh": "会员权益",
+        "pinyin": "huì yuán quán yì",
+        "en": "Member benefits",
+        "box": [
+          5.0,
+          44.1,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-30-19-5",
+        "key": "积分权益::Points benefits",
+        "zh": "积分权益",
+        "pinyin": "jī fēn quán yì",
+        "en": "Points benefits",
+        "box": [
+          5.0,
+          53.9,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-30-19-6",
+        "key": "兑换车票::Redeem a train ticket",
+        "zh": "兑换车票",
+        "pinyin": "duì huàn chē piào",
+        "en": "Redeem a train ticket",
+        "box": [
+          5.0,
+          63.7,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-30-19-7",
+        "key": "无票候补::Waitlist when sold out",
+        "zh": "无票候补",
+        "pinyin": "wú piào hòu bǔ",
+        "en": "Waitlist when sold out",
+        "box": [
+          5.0,
+          73.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-30-19-8",
+        "key": "会员活动::Member promotions",
+        "zh": "会员活动",
+        "pinyin": "huì yuán huó dòng",
+        "en": "Member promotions",
+        "box": [
+          5.0,
+          83.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-30-39",
+    "file": "Screenshot_2026-12-08-14-30-39-12_8c62b8ae0c9e9394fc7a6d0d95ed541c.jpg",
+    "app": "12306",
+    "title": "Train orders",
+    "description": "Chinese you encounter in train orders.",
+    "regions": [
+      {
+        "id": "14-30-39-0",
+        "key": "火车票订单::Train ticket orders",
+        "zh": "火车票订单",
+        "pinyin": "huǒ chē piào dìng dān",
+        "en": "Train ticket orders",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-30-39-1",
+        "key": "待支付::Awaiting payment",
+        "zh": "待支付",
+        "pinyin": "dài zhī fù",
+        "en": "Awaiting payment",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-30-39-2",
+        "key": "已支付::Paid",
+        "zh": "已支付",
+        "pinyin": "yǐ zhī fù",
+        "en": "Paid",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-30-39-3",
+        "key": "候补订单::Waitlist orders",
+        "zh": "候补订单",
+        "pinyin": "hòu bǔ dìng dān",
+        "en": "Waitlist orders",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-30-39-4",
+        "key": "预约订单::Advance booking orders",
+        "zh": "预约订单",
+        "pinyin": "yù yuē dìng dān",
+        "en": "Advance booking orders",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-30-39-5",
+        "key": "本人车票::My tickets",
+        "zh": "本人车票",
+        "pinyin": "běn rén chē piào",
+        "en": "My tickets",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-30-39-6",
+        "key": "酒店订单::Hotel orders",
+        "zh": "酒店订单",
+        "pinyin": "jiǔ diàn dìng dān",
+        "en": "Hotel orders",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-30-39-7",
+        "key": "查看更多::See more",
+        "zh": "查看更多",
+        "pinyin": "chá kàn gèng duō",
+        "en": "See more",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-31-02",
+    "file": "Screenshot_2026-12-08-14-31-02-72_8c62b8ae0c9e9394fc7a6d0d95ed541c.jpg",
+    "app": "12306",
+    "title": "Train search filters",
+    "description": "Chinese you encounter in train search filters.",
+    "regions": [
+      {
+        "id": "14-31-02-0",
+        "key": "取消::Cancel",
+        "zh": "取消",
+        "pinyin": "qǔ xiāo",
+        "en": "Cancel",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-02-1",
+        "key": "车次类型::Train type",
+        "zh": "车次类型",
+        "pinyin": "chē cì lèi xíng",
+        "en": "Train type",
+        "box": [
+          5.0,
+          13.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-02-2",
+        "key": "动车::High-speed train",
+        "zh": "动车",
+        "pinyin": "dòng chē",
+        "en": "High-speed train",
+        "box": [
+          5.0,
+          22.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-02-3",
+        "key": "只看有票::Show available tickets only",
+        "zh": "只看有票",
+        "pinyin": "zhǐ kàn yǒu piào",
+        "en": "Show available tickets only",
+        "box": [
+          5.0,
+          31.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-02-4",
+        "key": "车组类型::Train set type",
+        "zh": "车组类型",
+        "pinyin": "chē zǔ lèi xíng",
+        "en": "Train set type",
+        "box": [
+          5.0,
+          40.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-02-5",
+        "key": "席别类型::Seat class",
+        "zh": "席别类型",
+        "pinyin": "xí bié lèi xíng",
+        "en": "Seat class",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-02-6",
+        "key": "软卧::Soft sleeper",
+        "zh": "软卧",
+        "pinyin": "ruǎn wò",
+        "en": "Soft sleeper",
+        "box": [
+          5.0,
+          57.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-02-7",
+        "key": "硬座::Hard seat",
+        "zh": "硬座",
+        "pinyin": "yìng zuò",
+        "en": "Hard seat",
+        "box": [
+          5.0,
+          66.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-02-8",
+        "key": "清空::Clear",
+        "zh": "清空",
+        "pinyin": "qīng kōng",
+        "en": "Clear",
+        "box": [
+          5.0,
+          75.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-02-9",
+        "key": "确认::Confirm",
+        "zh": "确认",
+        "pinyin": "què rèn",
+        "en": "Confirm",
+        "box": [
+          5.0,
+          84.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-31-11",
+    "file": "Screenshot_2026-12-08-14-31-11-32_8c62b8ae0c9e9394fc7a6d0d95ed541c.jpg",
+    "app": "12306",
+    "title": "Train search filters",
+    "description": "Chinese you encounter in train search filters.",
+    "regions": [
+      {
+        "id": "14-31-11-0",
+        "key": "取消::Cancel",
+        "zh": "取消",
+        "pinyin": "qǔ xiāo",
+        "en": "Cancel",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-11-1",
+        "key": "车次类型::Train type",
+        "zh": "车次类型",
+        "pinyin": "chē cì lèi xíng",
+        "en": "Train type",
+        "box": [
+          5.0,
+          13.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-11-2",
+        "key": "动车::High-speed train",
+        "zh": "动车",
+        "pinyin": "dòng chē",
+        "en": "High-speed train",
+        "box": [
+          5.0,
+          22.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-11-3",
+        "key": "只看有票::Show available tickets only",
+        "zh": "只看有票",
+        "pinyin": "zhǐ kàn yǒu piào",
+        "en": "Show available tickets only",
+        "box": [
+          5.0,
+          31.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-11-4",
+        "key": "车组类型::Train set type",
+        "zh": "车组类型",
+        "pinyin": "chē zǔ lèi xíng",
+        "en": "Train set type",
+        "box": [
+          5.0,
+          40.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-11-5",
+        "key": "席别类型::Seat class",
+        "zh": "席别类型",
+        "pinyin": "xí bié lèi xíng",
+        "en": "Seat class",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-11-6",
+        "key": "软卧::Soft sleeper",
+        "zh": "软卧",
+        "pinyin": "ruǎn wò",
+        "en": "Soft sleeper",
+        "box": [
+          5.0,
+          57.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-11-7",
+        "key": "硬座::Hard seat",
+        "zh": "硬座",
+        "pinyin": "yìng zuò",
+        "en": "Hard seat",
+        "box": [
+          5.0,
+          66.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-11-8",
+        "key": "清空::Clear",
+        "zh": "清空",
+        "pinyin": "qīng kōng",
+        "en": "Clear",
+        "box": [
+          5.0,
+          75.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-11-9",
+        "key": "确认::Confirm",
+        "zh": "确认",
+        "pinyin": "què rèn",
+        "en": "Confirm",
+        "box": [
+          5.0,
+          84.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-31-31",
+    "file": "Screenshot_2026-12-08-14-31-31-50_fc704e6b13c4fb26bf5e411f75da84f2.jpg",
+    "app": "ColorOS",
+    "title": "Phone settings",
+    "description": "Chinese you encounter in phone settings.",
+    "regions": [
+      {
+        "id": "14-31-31-0",
+        "key": "设置::Settings",
+        "zh": "设置",
+        "pinyin": "shè zhì",
+        "en": "Settings",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-31-1",
+        "key": "搜索设置项::Search settings",
+        "zh": "搜索设置项",
+        "pinyin": "sōu suǒ shè zhì xiàng",
+        "en": "Search settings",
+        "box": [
+          5.0,
+          12.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-31-2",
+        "key": "登录账号::Sign in to account",
+        "zh": "登录账号",
+        "pinyin": "dēng lù zhàng hào",
+        "en": "Sign in to account",
+        "box": [
+          5.0,
+          19.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-31-3",
+        "key": "飞行模式::Airplane mode",
+        "zh": "飞行模式",
+        "pinyin": "fēi xíng mó shì",
+        "en": "Airplane mode",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-31-4",
+        "key": "WLAN::Wi-Fi",
+        "zh": "WLAN",
+        "pinyin": "WLAN",
+        "en": "Wi-Fi",
+        "box": [
+          5.0,
+          34.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-31-5",
+        "key": "蓝牙::Bluetooth",
+        "zh": "蓝牙",
+        "pinyin": "lán yá",
+        "en": "Bluetooth",
+        "box": [
+          5.0,
+          41.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-31-6",
+        "key": "移动网络::Mobile network",
+        "zh": "移动网络",
+        "pinyin": "yí dòng wǎng luò",
+        "en": "Mobile network",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-31-7",
+        "key": "设备互联::Device connection",
+        "zh": "设备互联",
+        "pinyin": "shè bèi hù lián",
+        "en": "Device connection",
+        "box": [
+          5.0,
+          56.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-31-8",
+        "key": "显示与亮度::Display and brightness",
+        "zh": "显示与亮度",
+        "pinyin": "xiǎn shì yǔ liàng dù",
+        "en": "Display and brightness",
+        "box": [
+          5.0,
+          63.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-31-9",
+        "key": "隐私与安全::Privacy and security",
+        "zh": "隐私与安全",
+        "pinyin": "yǐn sī yǔ ān quán",
+        "en": "Privacy and security",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-31-10",
+        "key": "电池::Battery",
+        "zh": "电池",
+        "pinyin": "diàn chí",
+        "en": "Battery",
+        "box": [
+          5.0,
+          78.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-31-11",
+        "key": "关于本机::About phone",
+        "zh": "关于本机",
+        "pinyin": "guān yú běn jī",
+        "en": "About phone",
+        "box": [
+          5.0,
+          85.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-31-42",
+    "file": "Screenshot_2026-12-08-14-31-42-00_fc704e6b13c4fb26bf5e411f75da84f2.jpg",
+    "app": "ColorOS",
+    "title": "Phone settings menu",
+    "description": "Chinese you encounter in phone settings menu.",
+    "regions": [
+      {
+        "id": "14-31-42-0",
+        "key": "设置::Settings",
+        "zh": "设置",
+        "pinyin": "shè zhì",
+        "en": "Settings",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-42-1",
+        "key": "搜索设置项::Search settings",
+        "zh": "搜索设置项",
+        "pinyin": "sōu suǒ shè zhì xiàng",
+        "en": "Search settings",
+        "box": [
+          5.0,
+          12.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-42-2",
+        "key": "登录账号::Sign in to account",
+        "zh": "登录账号",
+        "pinyin": "dēng lù zhàng hào",
+        "en": "Sign in to account",
+        "box": [
+          5.0,
+          19.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-42-3",
+        "key": "飞行模式::Airplane mode",
+        "zh": "飞行模式",
+        "pinyin": "fēi xíng mó shì",
+        "en": "Airplane mode",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-42-4",
+        "key": "WLAN::Wi-Fi",
+        "zh": "WLAN",
+        "pinyin": "WLAN",
+        "en": "Wi-Fi",
+        "box": [
+          5.0,
+          34.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-42-5",
+        "key": "蓝牙::Bluetooth",
+        "zh": "蓝牙",
+        "pinyin": "lán yá",
+        "en": "Bluetooth",
+        "box": [
+          5.0,
+          41.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-42-6",
+        "key": "移动网络::Mobile network",
+        "zh": "移动网络",
+        "pinyin": "yí dòng wǎng luò",
+        "en": "Mobile network",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-42-7",
+        "key": "设备互联::Device connection",
+        "zh": "设备互联",
+        "pinyin": "shè bèi hù lián",
+        "en": "Device connection",
+        "box": [
+          5.0,
+          56.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-42-8",
+        "key": "显示与亮度::Display and brightness",
+        "zh": "显示与亮度",
+        "pinyin": "xiǎn shì yǔ liàng dù",
+        "en": "Display and brightness",
+        "box": [
+          5.0,
+          63.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-42-9",
+        "key": "隐私与安全::Privacy and security",
+        "zh": "隐私与安全",
+        "pinyin": "yǐn sī yǔ ān quán",
+        "en": "Privacy and security",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-42-10",
+        "key": "电池::Battery",
+        "zh": "电池",
+        "pinyin": "diàn chí",
+        "en": "Battery",
+        "box": [
+          5.0,
+          78.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-42-11",
+        "key": "关于本机::About phone",
+        "zh": "关于本机",
+        "pinyin": "guān yú běn jī",
+        "en": "About phone",
+        "box": [
+          5.0,
+          85.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-31-46",
+    "file": "Screenshot_2026-12-08-14-31-46-32_fc704e6b13c4fb26bf5e411f75da84f2.jpg",
+    "app": "ColorOS",
+    "title": "Phone settings menu",
+    "description": "Chinese you encounter in phone settings menu.",
+    "regions": [
+      {
+        "id": "14-31-46-0",
+        "key": "设置::Settings",
+        "zh": "设置",
+        "pinyin": "shè zhì",
+        "en": "Settings",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-46-1",
+        "key": "搜索设置项::Search settings",
+        "zh": "搜索设置项",
+        "pinyin": "sōu suǒ shè zhì xiàng",
+        "en": "Search settings",
+        "box": [
+          5.0,
+          12.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-46-2",
+        "key": "登录账号::Sign in to account",
+        "zh": "登录账号",
+        "pinyin": "dēng lù zhàng hào",
+        "en": "Sign in to account",
+        "box": [
+          5.0,
+          19.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-46-3",
+        "key": "飞行模式::Airplane mode",
+        "zh": "飞行模式",
+        "pinyin": "fēi xíng mó shì",
+        "en": "Airplane mode",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-46-4",
+        "key": "WLAN::Wi-Fi",
+        "zh": "WLAN",
+        "pinyin": "WLAN",
+        "en": "Wi-Fi",
+        "box": [
+          5.0,
+          34.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-46-5",
+        "key": "蓝牙::Bluetooth",
+        "zh": "蓝牙",
+        "pinyin": "lán yá",
+        "en": "Bluetooth",
+        "box": [
+          5.0,
+          41.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-46-6",
+        "key": "移动网络::Mobile network",
+        "zh": "移动网络",
+        "pinyin": "yí dòng wǎng luò",
+        "en": "Mobile network",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-46-7",
+        "key": "设备互联::Device connection",
+        "zh": "设备互联",
+        "pinyin": "shè bèi hù lián",
+        "en": "Device connection",
+        "box": [
+          5.0,
+          56.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-46-8",
+        "key": "显示与亮度::Display and brightness",
+        "zh": "显示与亮度",
+        "pinyin": "xiǎn shì yǔ liàng dù",
+        "en": "Display and brightness",
+        "box": [
+          5.0,
+          63.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-46-9",
+        "key": "隐私与安全::Privacy and security",
+        "zh": "隐私与安全",
+        "pinyin": "yǐn sī yǔ ān quán",
+        "en": "Privacy and security",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-46-10",
+        "key": "电池::Battery",
+        "zh": "电池",
+        "pinyin": "diàn chí",
+        "en": "Battery",
+        "box": [
+          5.0,
+          78.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-31-46-11",
+        "key": "关于本机::About phone",
+        "zh": "关于本机",
+        "pinyin": "guān yú běn jī",
+        "en": "About phone",
+        "box": [
+          5.0,
+          85.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-34-23",
+    "file": "Screenshot_2026-12-08-14-34-23-36_4d70e08955ffbcf5c98c93502cb20268.jpg",
+    "app": "ColorOS",
+    "title": "Account settings",
+    "description": "Chinese you encounter in account settings.",
+    "regions": [
+      {
+        "id": "14-34-23-0",
+        "key": "账号::Account",
+        "zh": "账号",
+        "pinyin": "zhàng hào",
+        "en": "Account",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-34-23-1",
+        "key": "账号信息::Account information",
+        "zh": "账号信息",
+        "pinyin": "zhàng hào xìn xī",
+        "en": "Account information",
+        "box": [
+          5.0,
+          13.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-34-23-2",
+        "key": "昵称::Nickname",
+        "zh": "昵称",
+        "pinyin": "nì chēng",
+        "en": "Nickname",
+        "box": [
+          5.0,
+          22.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-34-23-3",
+        "key": "账号安全::Account security",
+        "zh": "账号安全",
+        "pinyin": "zhàng hào ān quán",
+        "en": "Account security",
+        "box": [
+          5.0,
+          31.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-34-23-4",
+        "key": "冻结::Freeze account",
+        "zh": "冻结",
+        "pinyin": "dòng jié",
+        "en": "Freeze account",
+        "box": [
+          5.0,
+          40.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-34-23-5",
+        "key": "解冻::Unfreeze account",
+        "zh": "解冻",
+        "pinyin": "jiě dòng",
+        "en": "Unfreeze account",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-34-23-6",
+        "key": "云服务::Cloud services",
+        "zh": "云服务",
+        "pinyin": "yún fú wù",
+        "en": "Cloud services",
+        "box": [
+          5.0,
+          57.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-34-23-7",
+        "key": "查找::Find device",
+        "zh": "查找",
+        "pinyin": "chá zhǎo",
+        "en": "Find device",
+        "box": [
+          5.0,
+          66.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-34-23-8",
+        "key": "家人共享::Family sharing",
+        "zh": "家人共享",
+        "pinyin": "jiā rén gòng xiǎng",
+        "en": "Family sharing",
+        "box": [
+          5.0,
+          75.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-34-23-9",
+        "key": "登录::Sign in",
+        "zh": "登录",
+        "pinyin": "dēng lù",
+        "en": "Sign in",
+        "box": [
+          5.0,
+          84.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-35-36",
+    "file": "Screenshot_2026-12-08-14-35-36-40_426a5588c5110cd01d5af17e47adb223.jpg",
+    "app": "ColorOS",
+    "title": "Mobile network settings",
+    "description": "Chinese you encounter in mobile network settings.",
+    "regions": [
+      {
+        "id": "14-35-36-0",
+        "key": "移动网络::Mobile network",
+        "zh": "移动网络",
+        "pinyin": "yí dòng wǎng luò",
+        "en": "Mobile network",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-35-36-1",
+        "key": "个人热点::Personal hotspot",
+        "zh": "个人热点",
+        "pinyin": "gè rén rè diǎn",
+        "en": "Personal hotspot",
+        "box": [
+          5.0,
+          14.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-35-36-2",
+        "key": "移动数据::Mobile data",
+        "zh": "移动数据",
+        "pinyin": "yí dòng shù jù",
+        "en": "Mobile data",
+        "box": [
+          5.0,
+          24.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-35-36-3",
+        "key": "流量管理::Data usage management",
+        "zh": "流量管理",
+        "pinyin": "liú liàng guǎn lǐ",
+        "en": "Data usage management",
+        "box": [
+          5.0,
+          34.3,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-35-36-4",
+        "key": "无网畅聊::Chat without network",
+        "zh": "无网畅聊",
+        "pinyin": "wú wǎng chàng liáo",
+        "en": "Chat without network",
+        "box": [
+          5.0,
+          44.1,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-35-36-5",
+        "key": "逍遥游::International data roaming service",
+        "zh": "逍遥游",
+        "pinyin": "xiāo yáo yóu",
+        "en": "International data roaming service",
+        "box": [
+          5.0,
+          53.9,
+          90.0,
+          7.5
+        ],
+        "note": "Service name",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-35-36-6",
+        "key": "智慧云加速::Smart cloud acceleration",
+        "zh": "智慧云加速",
+        "pinyin": "zhì huì yún jiā sù",
+        "en": "Smart cloud acceleration",
+        "box": [
+          5.0,
+          63.7,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-35-36-7",
+        "key": "更多连接设置::More connection settings",
+        "zh": "更多连接设置",
+        "pinyin": "gèng duō lián jiē shè zhì",
+        "en": "More connection settings",
+        "box": [
+          5.0,
+          73.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-35-36-8",
+        "key": "通话设置::Call settings",
+        "zh": "通话设置",
+        "pinyin": "tōng huà shè zhì",
+        "en": "Call settings",
+        "box": [
+          5.0,
+          83.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-35-52",
+    "file": "Screenshot_2026-12-08-14-35-52-74_59fbad08f12f2aee63e00d12c3d0b345.jpg",
+    "app": "ColorOS",
+    "title": "Device connections",
+    "description": "Chinese you encounter in device connections.",
+    "regions": [
+      {
+        "id": "14-35-52-0",
+        "key": "设备互联::Device connection",
+        "zh": "设备互联",
+        "pinyin": "shè bèi hù lián",
+        "en": "Device connection",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-35-52-1",
+        "key": "跨设备互联::Cross-device connection",
+        "zh": "跨设备互联",
+        "pinyin": "kuà shè bèi hù lián",
+        "en": "Cross-device connection",
+        "box": [
+          5.0,
+          14.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-35-52-2",
+        "key": "与平板互联::Connect to tablet",
+        "zh": "与平板互联",
+        "pinyin": "yǔ píng bǎn hù lián",
+        "en": "Connect to tablet",
+        "box": [
+          5.0,
+          24.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-35-52-3",
+        "key": "与电脑互联::Connect to computer",
+        "zh": "与电脑互联",
+        "pinyin": "yǔ diàn nǎo hù lián",
+        "en": "Connect to computer",
+        "box": [
+          5.0,
+          34.3,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-35-52-4",
+        "key": "与 iPhone 互联::Connect to iPhone",
+        "zh": "与 iPhone 互联",
+        "pinyin": "yǔ iPhone hù lián",
+        "en": "Connect to iPhone",
+        "box": [
+          5.0,
+          44.1,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-35-52-5",
+        "key": "手表::Smartwatch",
+        "zh": "手表",
+        "pinyin": "shǒu biǎo",
+        "en": "Smartwatch",
+        "box": [
+          5.0,
+          53.9,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-35-52-6",
+        "key": "投屏至电视::Cast to TV",
+        "zh": "投屏至电视",
+        "pinyin": "tóu píng zhì diàn shì",
+        "en": "Cast to TV",
+        "box": [
+          5.0,
+          63.7,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-35-52-7",
+        "key": "智慧车载::Smart car connection",
+        "zh": "智慧车载",
+        "pinyin": "zhì huì chē zài",
+        "en": "Smart car connection",
+        "box": [
+          5.0,
+          73.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-35-52-8",
+        "key": "与相机互联::Connect to camera",
+        "zh": "与相机互联",
+        "pinyin": "yǔ xiàng jī hù lián",
+        "en": "Connect to camera",
+        "box": [
+          5.0,
+          83.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-36-11",
+    "file": "Screenshot_2026-12-08-14-36-11-99_fc704e6b13c4fb26bf5e411f75da84f2.jpg",
+    "app": "ColorOS",
+    "title": "Display and brightness",
+    "description": "Chinese you encounter in display and brightness.",
+    "regions": [
+      {
+        "id": "14-36-11-0",
+        "key": "显示与亮度::Display and brightness",
+        "zh": "显示与亮度",
+        "pinyin": "xiǎn shì yǔ liàng dù",
+        "en": "Display and brightness",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-11-1",
+        "key": "亮色模式::Light mode",
+        "zh": "亮色模式",
+        "pinyin": "liàng sè mó shì",
+        "en": "Light mode",
+        "box": [
+          5.0,
+          12.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-11-2",
+        "key": "暗色模式::Dark mode",
+        "zh": "暗色模式",
+        "pinyin": "àn sè mó shì",
+        "en": "Dark mode",
+        "box": [
+          5.0,
+          19.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-11-3",
+        "key": "自动切换::Switch automatically",
+        "zh": "自动切换",
+        "pinyin": "zì dòng qiē huàn",
+        "en": "Switch automatically",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-11-4",
+        "key": "亮度::Brightness",
+        "zh": "亮度",
+        "pinyin": "liàng dù",
+        "en": "Brightness",
+        "box": [
+          5.0,
+          34.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-11-5",
+        "key": "自动调节::Auto-adjust",
+        "zh": "自动调节",
+        "pinyin": "zì dòng tiáo jié",
+        "en": "Auto-adjust",
+        "box": [
+          5.0,
+          41.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-11-6",
+        "key": "明眸护眼::Eye comfort",
+        "zh": "明眸护眼",
+        "pinyin": "míng móu hù yǎn",
+        "en": "Eye comfort",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-11-7",
+        "key": "字体::Font",
+        "zh": "字体",
+        "pinyin": "zì tǐ",
+        "en": "Font",
+        "box": [
+          5.0,
+          56.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-11-8",
+        "key": "显示大小::Display size",
+        "zh": "显示大小",
+        "pinyin": "xiǎn shì dà xiǎo",
+        "en": "Display size",
+        "box": [
+          5.0,
+          63.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-11-9",
+        "key": "屏幕分辨率::Screen resolution",
+        "zh": "屏幕分辨率",
+        "pinyin": "píng mù fēn biàn lǜ",
+        "en": "Screen resolution",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-11-10",
+        "key": "自动旋转::Auto-rotate",
+        "zh": "自动旋转",
+        "pinyin": "zì dòng xuán zhuǎn",
+        "en": "Auto-rotate",
+        "box": [
+          5.0,
+          78.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-11-11",
+        "key": "自动息屏::Auto screen off",
+        "zh": "自动息屏",
+        "pinyin": "zì dòng xī píng",
+        "en": "Auto screen off",
+        "box": [
+          5.0,
+          85.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-36-21",
+    "file": "Screenshot_2026-12-08-14-36-21-27_fc704e6b13c4fb26bf5e411f75da84f2.jpg",
+    "app": "ColorOS",
+    "title": "Display settings",
+    "description": "Chinese you encounter in display settings.",
+    "regions": [
+      {
+        "id": "14-36-21-0",
+        "key": "显示与亮度::Display and brightness",
+        "zh": "显示与亮度",
+        "pinyin": "xiǎn shì yǔ liàng dù",
+        "en": "Display and brightness",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-21-1",
+        "key": "亮色模式::Light mode",
+        "zh": "亮色模式",
+        "pinyin": "liàng sè mó shì",
+        "en": "Light mode",
+        "box": [
+          5.0,
+          12.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-21-2",
+        "key": "暗色模式::Dark mode",
+        "zh": "暗色模式",
+        "pinyin": "àn sè mó shì",
+        "en": "Dark mode",
+        "box": [
+          5.0,
+          19.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-21-3",
+        "key": "自动切换::Switch automatically",
+        "zh": "自动切换",
+        "pinyin": "zì dòng qiē huàn",
+        "en": "Switch automatically",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-21-4",
+        "key": "亮度::Brightness",
+        "zh": "亮度",
+        "pinyin": "liàng dù",
+        "en": "Brightness",
+        "box": [
+          5.0,
+          34.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-21-5",
+        "key": "自动调节::Auto-adjust",
+        "zh": "自动调节",
+        "pinyin": "zì dòng tiáo jié",
+        "en": "Auto-adjust",
+        "box": [
+          5.0,
+          41.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-21-6",
+        "key": "明眸护眼::Eye comfort",
+        "zh": "明眸护眼",
+        "pinyin": "míng móu hù yǎn",
+        "en": "Eye comfort",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-21-7",
+        "key": "字体::Font",
+        "zh": "字体",
+        "pinyin": "zì tǐ",
+        "en": "Font",
+        "box": [
+          5.0,
+          56.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-21-8",
+        "key": "显示大小::Display size",
+        "zh": "显示大小",
+        "pinyin": "xiǎn shì dà xiǎo",
+        "en": "Display size",
+        "box": [
+          5.0,
+          63.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-21-9",
+        "key": "屏幕分辨率::Screen resolution",
+        "zh": "屏幕分辨率",
+        "pinyin": "píng mù fēn biàn lǜ",
+        "en": "Screen resolution",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-21-10",
+        "key": "自动旋转::Auto-rotate",
+        "zh": "自动旋转",
+        "pinyin": "zì dòng xuán zhuǎn",
+        "en": "Auto-rotate",
+        "box": [
+          5.0,
+          78.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-21-11",
+        "key": "自动息屏::Auto screen off",
+        "zh": "自动息屏",
+        "pinyin": "zì dòng xī píng",
+        "en": "Auto screen off",
+        "box": [
+          5.0,
+          85.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-36-34",
+    "file": "Screenshot_2026-12-08-14-36-34-50_fc704e6b13c4fb26bf5e411f75da84f2.jpg",
+    "app": "ColorOS",
+    "title": "Sound and vibration",
+    "description": "Chinese you encounter in sound and vibration.",
+    "regions": [
+      {
+        "id": "14-36-34-0",
+        "key": "声音与振动::Sound and vibration",
+        "zh": "声音与振动",
+        "pinyin": "shēng yīn yǔ zhèn dòng",
+        "en": "Sound and vibration",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-34-1",
+        "key": "响铃时振动::Vibrate when ringing",
+        "zh": "响铃时振动",
+        "pinyin": "xiǎng líng shí zhèn dòng",
+        "en": "Vibrate when ringing",
+        "box": [
+          5.0,
+          13.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-34-2",
+        "key": "振动强度::Vibration intensity",
+        "zh": "振动强度",
+        "pinyin": "zhèn dòng qiáng dù",
+        "en": "Vibration intensity",
+        "box": [
+          5.0,
+          22.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-34-3",
+        "key": "静音时关闭媒体音::Mute media in silent mode",
+        "zh": "静音时关闭媒体音",
+        "pinyin": "jìng yīn shí guān bì méi tǐ yīn",
+        "en": "Mute media in silent mode",
+        "box": [
+          5.0,
+          31.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-34-4",
+        "key": "免打扰::Do not disturb",
+        "zh": "免打扰",
+        "pinyin": "miǎn dǎ rǎo",
+        "en": "Do not disturb",
+        "box": [
+          5.0,
+          40.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-34-5",
+        "key": "媒体::Media",
+        "zh": "媒体",
+        "pinyin": "méi tǐ",
+        "en": "Media",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-34-6",
+        "key": "铃声::Ringtone",
+        "zh": "铃声",
+        "pinyin": "líng shēng",
+        "en": "Ringtone",
+        "box": [
+          5.0,
+          57.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-34-7",
+        "key": "通知::Notifications",
+        "zh": "通知",
+        "pinyin": "tōng zhī",
+        "en": "Notifications",
+        "box": [
+          5.0,
+          66.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-34-8",
+        "key": "闹钟::Alarm",
+        "zh": "闹钟",
+        "pinyin": "nào zhōng",
+        "en": "Alarm",
+        "box": [
+          5.0,
+          75.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-34-9",
+        "key": "音效设置::Audio effects settings",
+        "zh": "音效设置",
+        "pinyin": "yīn xiào shè zhì",
+        "en": "Audio effects settings",
+        "box": [
+          5.0,
+          84.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-36-42",
+    "file": "Screenshot_2026-12-08-14-36-42-45_fc704e6b13c4fb26bf5e411f75da84f2.jpg",
+    "app": "ColorOS",
+    "title": "Sound and volume",
+    "description": "Chinese you encounter in sound and volume.",
+    "regions": [
+      {
+        "id": "14-36-42-0",
+        "key": "声音与振动::Sound and vibration",
+        "zh": "声音与振动",
+        "pinyin": "shēng yīn yǔ zhèn dòng",
+        "en": "Sound and vibration",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-42-1",
+        "key": "响铃时振动::Vibrate when ringing",
+        "zh": "响铃时振动",
+        "pinyin": "xiǎng líng shí zhèn dòng",
+        "en": "Vibrate when ringing",
+        "box": [
+          5.0,
+          13.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-42-2",
+        "key": "振动强度::Vibration intensity",
+        "zh": "振动强度",
+        "pinyin": "zhèn dòng qiáng dù",
+        "en": "Vibration intensity",
+        "box": [
+          5.0,
+          22.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-42-3",
+        "key": "静音时关闭媒体音::Mute media in silent mode",
+        "zh": "静音时关闭媒体音",
+        "pinyin": "jìng yīn shí guān bì méi tǐ yīn",
+        "en": "Mute media in silent mode",
+        "box": [
+          5.0,
+          31.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-42-4",
+        "key": "免打扰::Do not disturb",
+        "zh": "免打扰",
+        "pinyin": "miǎn dǎ rǎo",
+        "en": "Do not disturb",
+        "box": [
+          5.0,
+          40.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-42-5",
+        "key": "媒体::Media",
+        "zh": "媒体",
+        "pinyin": "méi tǐ",
+        "en": "Media",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-42-6",
+        "key": "铃声::Ringtone",
+        "zh": "铃声",
+        "pinyin": "líng shēng",
+        "en": "Ringtone",
+        "box": [
+          5.0,
+          57.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-42-7",
+        "key": "通知::Notifications",
+        "zh": "通知",
+        "pinyin": "tōng zhī",
+        "en": "Notifications",
+        "box": [
+          5.0,
+          66.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-42-8",
+        "key": "闹钟::Alarm",
+        "zh": "闹钟",
+        "pinyin": "nào zhōng",
+        "en": "Alarm",
+        "box": [
+          5.0,
+          75.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-42-9",
+        "key": "音效设置::Audio effects settings",
+        "zh": "音效设置",
+        "pinyin": "yīn xiào shè zhì",
+        "en": "Audio effects settings",
+        "box": [
+          5.0,
+          84.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-36-57",
+    "file": "Screenshot_2026-12-08-14-36-57-01_8142442b4340f41fb3bd44535ad8f76b.jpg",
+    "app": "ColorOS",
+    "title": "Notifications and Control Center",
+    "description": "Chinese you encounter in notifications and control center.",
+    "regions": [
+      {
+        "id": "14-36-57-0",
+        "key": "通知与控制中心::Notifications and Control Center",
+        "zh": "通知与控制中心",
+        "pinyin": "tōng zhī yǔ kòng zhì zhōng xīn",
+        "en": "Notifications and Control Center",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-57-1",
+        "key": "搜索应用::Search apps",
+        "zh": "搜索应用",
+        "pinyin": "sōu suǒ yìng yòng",
+        "en": "Search apps",
+        "box": [
+          5.0,
+          13.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-57-2",
+        "key": "状态栏::Status bar",
+        "zh": "状态栏",
+        "pinyin": "zhuàng tài lán",
+        "en": "Status bar",
+        "box": [
+          5.0,
+          22.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-57-3",
+        "key": "控制中心::Control Center",
+        "zh": "控制中心",
+        "pinyin": "kòng zhì zhōng xīn",
+        "en": "Control Center",
+        "box": [
+          5.0,
+          31.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-57-4",
+        "key": "流体云::Live alerts",
+        "zh": "流体云",
+        "pinyin": "liú tǐ yún",
+        "en": "Live alerts",
+        "box": [
+          5.0,
+          40.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-57-5",
+        "key": "锁屏通知::Lock-screen notifications",
+        "zh": "锁屏通知",
+        "pinyin": "suǒ píng tōng zhī",
+        "en": "Lock-screen notifications",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-57-6",
+        "key": "横幅通知::Banner notifications",
+        "zh": "横幅通知",
+        "pinyin": "héng fú tōng zhī",
+        "en": "Banner notifications",
+        "box": [
+          5.0,
+          57.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-57-7",
+        "key": "桌面角标::App icon badges",
+        "zh": "桌面角标",
+        "pinyin": "zhuō miàn jiǎo biāo",
+        "en": "App icon badges",
+        "box": [
+          5.0,
+          66.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-57-8",
+        "key": "锁屏隐藏通知内容::Hide notification content on lock screen",
+        "zh": "锁屏隐藏通知内容",
+        "pinyin": "suǒ píng yǐn cáng tōng zhī nèi róng",
+        "en": "Hide notification content on lock screen",
+        "box": [
+          5.0,
+          75.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-36-57-9",
+        "key": "更多设置::More settings",
+        "zh": "更多设置",
+        "pinyin": "gèng duō shè zhì",
+        "en": "More settings",
+        "box": [
+          5.0,
+          84.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-59-33",
+    "file": "Screenshot_2026-12-08-14-59-33-39_fc704e6b13c4fb26bf5e411f75da84f2.jpg",
+    "app": "ColorOS",
+    "title": "Privacy settings",
+    "description": "Chinese you encounter in privacy settings.",
+    "regions": [
+      {
+        "id": "14-59-33-0",
+        "key": "隐私与安全::Privacy and security",
+        "zh": "隐私与安全",
+        "pinyin": "yǐn sī yǔ ān quán",
+        "en": "Privacy and security",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-33-1",
+        "key": "隐私::Privacy",
+        "zh": "隐私",
+        "pinyin": "yǐn sī",
+        "en": "Privacy",
+        "box": [
+          5.0,
+          13.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-33-2",
+        "key": "安全::Security",
+        "zh": "安全",
+        "pinyin": "ān quán",
+        "en": "Security",
+        "box": [
+          5.0,
+          22.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-33-3",
+        "key": "权限管理::Permission management",
+        "zh": "权限管理",
+        "pinyin": "quán xiàn guǎn lǐ",
+        "en": "Permission management",
+        "box": [
+          5.0,
+          31.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-33-4",
+        "key": "应用权限::App permissions",
+        "zh": "应用权限",
+        "pinyin": "yìng yòng quán xiàn",
+        "en": "App permissions",
+        "box": [
+          5.0,
+          40.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-33-5",
+        "key": "位置信息::Location information",
+        "zh": "位置信息",
+        "pinyin": "wèi zhì xìn xī",
+        "en": "Location information",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-33-6",
+        "key": "麦克风::Microphone",
+        "zh": "麦克风",
+        "pinyin": "mài kè fēng",
+        "en": "Microphone",
+        "box": [
+          5.0,
+          57.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-33-7",
+        "key": "相机::Camera",
+        "zh": "相机",
+        "pinyin": "xiàng jī",
+        "en": "Camera",
+        "box": [
+          5.0,
+          66.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-33-8",
+        "key": "剪贴板::Clipboard",
+        "zh": "剪贴板",
+        "pinyin": "jiǎn tiē bǎn",
+        "en": "Clipboard",
+        "box": [
+          5.0,
+          75.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-33-9",
+        "key": "密码与安全::Password and security",
+        "zh": "密码与安全",
+        "pinyin": "mì mǎ yǔ ān quán",
+        "en": "Password and security",
+        "box": [
+          5.0,
+          84.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-14-59-53",
+    "file": "Screenshot_2026-12-08-14-59-53-36_e6871cd13ad370b30dca80a8c4050ac0.jpg",
+    "app": "ColorOS",
+    "title": "Privacy and security",
+    "description": "Chinese you encounter in privacy and security.",
+    "regions": [
+      {
+        "id": "14-59-53-0",
+        "key": "隐私与安全::Privacy and security",
+        "zh": "隐私与安全",
+        "pinyin": "yǐn sī yǔ ān quán",
+        "en": "Privacy and security",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-53-1",
+        "key": "隐私::Privacy",
+        "zh": "隐私",
+        "pinyin": "yǐn sī",
+        "en": "Privacy",
+        "box": [
+          5.0,
+          13.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-53-2",
+        "key": "安全::Security",
+        "zh": "安全",
+        "pinyin": "ān quán",
+        "en": "Security",
+        "box": [
+          5.0,
+          22.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-53-3",
+        "key": "权限管理::Permission management",
+        "zh": "权限管理",
+        "pinyin": "quán xiàn guǎn lǐ",
+        "en": "Permission management",
+        "box": [
+          5.0,
+          31.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-53-4",
+        "key": "应用权限::App permissions",
+        "zh": "应用权限",
+        "pinyin": "yìng yòng quán xiàn",
+        "en": "App permissions",
+        "box": [
+          5.0,
+          40.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-53-5",
+        "key": "位置信息::Location information",
+        "zh": "位置信息",
+        "pinyin": "wèi zhì xìn xī",
+        "en": "Location information",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-53-6",
+        "key": "麦克风::Microphone",
+        "zh": "麦克风",
+        "pinyin": "mài kè fēng",
+        "en": "Microphone",
+        "box": [
+          5.0,
+          57.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-53-7",
+        "key": "相机::Camera",
+        "zh": "相机",
+        "pinyin": "xiàng jī",
+        "en": "Camera",
+        "box": [
+          5.0,
+          66.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-53-8",
+        "key": "剪贴板::Clipboard",
+        "zh": "剪贴板",
+        "pinyin": "jiǎn tiē bǎn",
+        "en": "Clipboard",
+        "box": [
+          5.0,
+          75.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "14-59-53-9",
+        "key": "密码与安全::Password and security",
+        "zh": "密码与安全",
+        "pinyin": "mì mǎ yǔ ān quán",
+        "en": "Password and security",
+        "box": [
+          5.0,
+          84.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-00-03",
+    "file": "Screenshot_2026-12-08-15-00-03-44_e6871cd13ad370b30dca80a8c4050ac0.jpg",
+    "app": "ColorOS",
+    "title": "Privacy and security",
+    "description": "Chinese you encounter in privacy and security.",
+    "regions": [
+      {
+        "id": "15-00-03-0",
+        "key": "隐私与安全::Privacy and security",
+        "zh": "隐私与安全",
+        "pinyin": "yǐn sī yǔ ān quán",
+        "en": "Privacy and security",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-03-1",
+        "key": "隐私::Privacy",
+        "zh": "隐私",
+        "pinyin": "yǐn sī",
+        "en": "Privacy",
+        "box": [
+          5.0,
+          13.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-03-2",
+        "key": "安全::Security",
+        "zh": "安全",
+        "pinyin": "ān quán",
+        "en": "Security",
+        "box": [
+          5.0,
+          22.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-03-3",
+        "key": "权限管理::Permission management",
+        "zh": "权限管理",
+        "pinyin": "quán xiàn guǎn lǐ",
+        "en": "Permission management",
+        "box": [
+          5.0,
+          31.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-03-4",
+        "key": "应用权限::App permissions",
+        "zh": "应用权限",
+        "pinyin": "yìng yòng quán xiàn",
+        "en": "App permissions",
+        "box": [
+          5.0,
+          40.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-03-5",
+        "key": "位置信息::Location information",
+        "zh": "位置信息",
+        "pinyin": "wèi zhì xìn xī",
+        "en": "Location information",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-03-6",
+        "key": "麦克风::Microphone",
+        "zh": "麦克风",
+        "pinyin": "mài kè fēng",
+        "en": "Microphone",
+        "box": [
+          5.0,
+          57.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-03-7",
+        "key": "相机::Camera",
+        "zh": "相机",
+        "pinyin": "xiàng jī",
+        "en": "Camera",
+        "box": [
+          5.0,
+          66.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-03-8",
+        "key": "剪贴板::Clipboard",
+        "zh": "剪贴板",
+        "pinyin": "jiǎn tiē bǎn",
+        "en": "Clipboard",
+        "box": [
+          5.0,
+          75.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-03-9",
+        "key": "密码与安全::Password and security",
+        "zh": "密码与安全",
+        "pinyin": "mì mǎ yǔ ān quán",
+        "en": "Password and security",
+        "box": [
+          5.0,
+          84.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-00-30",
+    "file": "Screenshot_2026-12-08-15-00-30-11_0e3aad53f78bc1fe0d234048d456fbf1.jpg",
+    "app": "ColorOS",
+    "title": "Digital Wellbeing",
+    "description": "Chinese you encounter in digital wellbeing.",
+    "regions": [
+      {
+        "id": "15-00-30-0",
+        "key": "数字健康与家人守护::Digital Wellbeing and parental controls",
+        "zh": "数字健康与家人守护",
+        "pinyin": "shù zì jiàn kāng yǔ jiā rén shǒu hù",
+        "en": "Digital Wellbeing and parental controls",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-30-1",
+        "key": "屏幕使用时间::Screen time",
+        "zh": "屏幕使用时间",
+        "pinyin": "píng mù shǐ yòng shí jiān",
+        "en": "Screen time",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-30-2",
+        "key": "应用限时::App time limits",
+        "zh": "应用限时",
+        "pinyin": "yìng yòng xiàn shí",
+        "en": "App time limits",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-30-3",
+        "key": "专注模式::Focus mode",
+        "zh": "专注模式",
+        "pinyin": "zhuān zhù mó shì",
+        "en": "Focus mode",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-30-4",
+        "key": "就寝模式::Bedtime mode",
+        "zh": "就寝模式",
+        "pinyin": "jiù qǐn mó shì",
+        "en": "Bedtime mode",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-30-5",
+        "key": "家人守护::Parental controls",
+        "zh": "家人守护",
+        "pinyin": "jiā rén shǒu hù",
+        "en": "Parental controls",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-30-6",
+        "key": "今日::Today",
+        "zh": "今日",
+        "pinyin": "jīn rì",
+        "en": "Today",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-30-7",
+        "key": "本周::This week",
+        "zh": "本周",
+        "pinyin": "běn zhōu",
+        "en": "This week",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-00-37",
+    "file": "Screenshot_2026-12-08-15-00-37-45_0e3aad53f78bc1fe0d234048d456fbf1.jpg",
+    "app": "ColorOS",
+    "title": "Digital Wellbeing",
+    "description": "Chinese you encounter in digital wellbeing.",
+    "regions": [
+      {
+        "id": "15-00-37-0",
+        "key": "数字健康与家人守护::Digital Wellbeing and parental controls",
+        "zh": "数字健康与家人守护",
+        "pinyin": "shù zì jiàn kāng yǔ jiā rén shǒu hù",
+        "en": "Digital Wellbeing and parental controls",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-37-1",
+        "key": "屏幕使用时间::Screen time",
+        "zh": "屏幕使用时间",
+        "pinyin": "píng mù shǐ yòng shí jiān",
+        "en": "Screen time",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-37-2",
+        "key": "应用限时::App time limits",
+        "zh": "应用限时",
+        "pinyin": "yìng yòng xiàn shí",
+        "en": "App time limits",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-37-3",
+        "key": "专注模式::Focus mode",
+        "zh": "专注模式",
+        "pinyin": "zhuān zhù mó shì",
+        "en": "Focus mode",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-37-4",
+        "key": "就寝模式::Bedtime mode",
+        "zh": "就寝模式",
+        "pinyin": "jiù qǐn mó shì",
+        "en": "Bedtime mode",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-37-5",
+        "key": "家人守护::Parental controls",
+        "zh": "家人守护",
+        "pinyin": "jiā rén shǒu hù",
+        "en": "Parental controls",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-37-6",
+        "key": "今日::Today",
+        "zh": "今日",
+        "pinyin": "jīn rì",
+        "en": "Today",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-37-7",
+        "key": "本周::This week",
+        "zh": "本周",
+        "pinyin": "běn zhōu",
+        "en": "This week",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-00-43",
+    "file": "Screenshot_2026-12-08-15-00-43-20_fc704e6b13c4fb26bf5e411f75da84f2.jpg",
+    "app": "ColorOS",
+    "title": "App management",
+    "description": "Chinese you encounter in app management.",
+    "regions": [
+      {
+        "id": "15-00-43-0",
+        "key": "应用::Apps",
+        "zh": "应用",
+        "pinyin": "yìng yòng",
+        "en": "Apps",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-43-1",
+        "key": "应用管理::App management",
+        "zh": "应用管理",
+        "pinyin": "yìng yòng guǎn lǐ",
+        "en": "App management",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-43-2",
+        "key": "应用列表::App list",
+        "zh": "应用列表",
+        "pinyin": "yìng yòng liè biǎo",
+        "en": "App list",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-43-3",
+        "key": "默认应用::Default apps",
+        "zh": "默认应用",
+        "pinyin": "mò rèn yìng yòng",
+        "en": "Default apps",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-43-4",
+        "key": "权限管理::Permission management",
+        "zh": "权限管理",
+        "pinyin": "quán xiàn guǎn lǐ",
+        "en": "Permission management",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-43-5",
+        "key": "自启动管理::Auto-launch management",
+        "zh": "自启动管理",
+        "pinyin": "zì qǐ dòng guǎn lǐ",
+        "en": "Auto-launch management",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-43-6",
+        "key": "特殊应用权限::Special app access",
+        "zh": "特殊应用权限",
+        "pinyin": "tè shū yìng yòng quán xiàn",
+        "en": "Special app access",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-00-43-7",
+        "key": "卸载::Uninstall",
+        "zh": "卸载",
+        "pinyin": "xiè zài",
+        "en": "Uninstall",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-01-05",
+    "file": "Screenshot_2026-12-08-15-01-05-26_0ba066473b79d6e213a1f6f52505e2ee.jpg",
+    "app": "ColorOS",
+    "title": "Battery settings",
+    "description": "Chinese you encounter in battery settings.",
+    "regions": [
+      {
+        "id": "15-01-05-0",
+        "key": "电池::Battery",
+        "zh": "电池",
+        "pinyin": "diàn chí",
+        "en": "Battery",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-05-1",
+        "key": "电量::Battery level",
+        "zh": "电量",
+        "pinyin": "diàn liàng",
+        "en": "Battery level",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-05-2",
+        "key": "耗电详情::Power usage details",
+        "zh": "耗电详情",
+        "pinyin": "hào diàn xiáng qíng",
+        "en": "Power usage details",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-05-3",
+        "key": "省电模式::Power-saving mode",
+        "zh": "省电模式",
+        "pinyin": "shěng diàn mó shì",
+        "en": "Power-saving mode",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-05-4",
+        "key": "超级省电模式::Super power-saving mode",
+        "zh": "超级省电模式",
+        "pinyin": "chāo jí shěng diàn mó shì",
+        "en": "Super power-saving mode",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-05-5",
+        "key": "智能省电::Smart power saving",
+        "zh": "智能省电",
+        "pinyin": "zhì néng shěng diàn",
+        "en": "Smart power saving",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-05-6",
+        "key": "应用耗电管理::App power usage management",
+        "zh": "应用耗电管理",
+        "pinyin": "yìng yòng hào diàn guǎn lǐ",
+        "en": "App power usage management",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-05-7",
+        "key": "充电设置::Charging settings",
+        "zh": "充电设置",
+        "pinyin": "chōng diàn shè zhì",
+        "en": "Charging settings",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-01-16",
+    "file": "Screenshot_2026-12-08-15-01-16-41_0ba066473b79d6e213a1f6f52505e2ee.jpg",
+    "app": "ColorOS",
+    "title": "Power saving",
+    "description": "Chinese you encounter in power saving.",
+    "regions": [
+      {
+        "id": "15-01-16-0",
+        "key": "电池::Battery",
+        "zh": "电池",
+        "pinyin": "diàn chí",
+        "en": "Battery",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-16-1",
+        "key": "电量::Battery level",
+        "zh": "电量",
+        "pinyin": "diàn liàng",
+        "en": "Battery level",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-16-2",
+        "key": "耗电详情::Power usage details",
+        "zh": "耗电详情",
+        "pinyin": "hào diàn xiáng qíng",
+        "en": "Power usage details",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-16-3",
+        "key": "省电模式::Power-saving mode",
+        "zh": "省电模式",
+        "pinyin": "shěng diàn mó shì",
+        "en": "Power-saving mode",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-16-4",
+        "key": "超级省电模式::Super power-saving mode",
+        "zh": "超级省电模式",
+        "pinyin": "chāo jí shěng diàn mó shì",
+        "en": "Super power-saving mode",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-16-5",
+        "key": "智能省电::Smart power saving",
+        "zh": "智能省电",
+        "pinyin": "zhì néng shěng diàn",
+        "en": "Smart power saving",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-16-6",
+        "key": "应用耗电管理::App power usage management",
+        "zh": "应用耗电管理",
+        "pinyin": "yìng yòng hào diàn guǎn lǐ",
+        "en": "App power usage management",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-16-7",
+        "key": "充电设置::Charging settings",
+        "zh": "充电设置",
+        "pinyin": "chōng diàn shè zhì",
+        "en": "Charging settings",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-01-26",
+    "file": "Screenshot_2026-12-08-15-01-26-20_0ba066473b79d6e213a1f6f52505e2ee.jpg",
+    "app": "ColorOS",
+    "title": "Battery settings",
+    "description": "Chinese you encounter in battery settings.",
+    "regions": [
+      {
+        "id": "15-01-26-0",
+        "key": "电池::Battery",
+        "zh": "电池",
+        "pinyin": "diàn chí",
+        "en": "Battery",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-26-1",
+        "key": "电量::Battery level",
+        "zh": "电量",
+        "pinyin": "diàn liàng",
+        "en": "Battery level",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-26-2",
+        "key": "耗电详情::Power usage details",
+        "zh": "耗电详情",
+        "pinyin": "hào diàn xiáng qíng",
+        "en": "Power usage details",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-26-3",
+        "key": "省电模式::Power-saving mode",
+        "zh": "省电模式",
+        "pinyin": "shěng diàn mó shì",
+        "en": "Power-saving mode",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-26-4",
+        "key": "超级省电模式::Super power-saving mode",
+        "zh": "超级省电模式",
+        "pinyin": "chāo jí shěng diàn mó shì",
+        "en": "Super power-saving mode",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-26-5",
+        "key": "智能省电::Smart power saving",
+        "zh": "智能省电",
+        "pinyin": "zhì néng shěng diàn",
+        "en": "Smart power saving",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-26-6",
+        "key": "应用耗电管理::App power usage management",
+        "zh": "应用耗电管理",
+        "pinyin": "yìng yòng hào diàn guǎn lǐ",
+        "en": "App power usage management",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-26-7",
+        "key": "充电设置::Charging settings",
+        "zh": "充电设置",
+        "pinyin": "chōng diàn shè zhì",
+        "en": "Charging settings",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-01-35",
+    "file": "Screenshot_2026-12-08-15-01-35-99_fc704e6b13c4fb26bf5e411f75da84f2.jpg",
+    "app": "ColorOS",
+    "title": "Settings menu",
+    "description": "Chinese you encounter in settings menu.",
+    "regions": [
+      {
+        "id": "15-01-35-0",
+        "key": "设置::Settings",
+        "zh": "设置",
+        "pinyin": "shè zhì",
+        "en": "Settings",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-35-1",
+        "key": "搜索设置项::Search settings",
+        "zh": "搜索设置项",
+        "pinyin": "sōu suǒ shè zhì xiàng",
+        "en": "Search settings",
+        "box": [
+          5.0,
+          12.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-35-2",
+        "key": "登录账号::Sign in to account",
+        "zh": "登录账号",
+        "pinyin": "dēng lù zhàng hào",
+        "en": "Sign in to account",
+        "box": [
+          5.0,
+          19.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-35-3",
+        "key": "飞行模式::Airplane mode",
+        "zh": "飞行模式",
+        "pinyin": "fēi xíng mó shì",
+        "en": "Airplane mode",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-35-4",
+        "key": "WLAN::Wi-Fi",
+        "zh": "WLAN",
+        "pinyin": "WLAN",
+        "en": "Wi-Fi",
+        "box": [
+          5.0,
+          34.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-35-5",
+        "key": "蓝牙::Bluetooth",
+        "zh": "蓝牙",
+        "pinyin": "lán yá",
+        "en": "Bluetooth",
+        "box": [
+          5.0,
+          41.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-35-6",
+        "key": "移动网络::Mobile network",
+        "zh": "移动网络",
+        "pinyin": "yí dòng wǎng luò",
+        "en": "Mobile network",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-35-7",
+        "key": "设备互联::Device connection",
+        "zh": "设备互联",
+        "pinyin": "shè bèi hù lián",
+        "en": "Device connection",
+        "box": [
+          5.0,
+          56.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-35-8",
+        "key": "显示与亮度::Display and brightness",
+        "zh": "显示与亮度",
+        "pinyin": "xiǎn shì yǔ liàng dù",
+        "en": "Display and brightness",
+        "box": [
+          5.0,
+          63.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-35-9",
+        "key": "隐私与安全::Privacy and security",
+        "zh": "隐私与安全",
+        "pinyin": "yǐn sī yǔ ān quán",
+        "en": "Privacy and security",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-35-10",
+        "key": "电池::Battery",
+        "zh": "电池",
+        "pinyin": "diàn chí",
+        "en": "Battery",
+        "box": [
+          5.0,
+          78.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-35-11",
+        "key": "关于本机::About phone",
+        "zh": "关于本机",
+        "pinyin": "guān yú běn jī",
+        "en": "About phone",
+        "box": [
+          5.0,
+          85.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-01-41",
+    "file": "Screenshot_2026-12-08-15-01-41-80_fc704e6b13c4fb26bf5e411f75da84f2.jpg",
+    "app": "ColorOS",
+    "title": "Settings menu",
+    "description": "Chinese you encounter in settings menu.",
+    "regions": [
+      {
+        "id": "15-01-41-0",
+        "key": "设置::Settings",
+        "zh": "设置",
+        "pinyin": "shè zhì",
+        "en": "Settings",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-41-1",
+        "key": "搜索设置项::Search settings",
+        "zh": "搜索设置项",
+        "pinyin": "sōu suǒ shè zhì xiàng",
+        "en": "Search settings",
+        "box": [
+          5.0,
+          12.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-41-2",
+        "key": "登录账号::Sign in to account",
+        "zh": "登录账号",
+        "pinyin": "dēng lù zhàng hào",
+        "en": "Sign in to account",
+        "box": [
+          5.0,
+          19.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-41-3",
+        "key": "飞行模式::Airplane mode",
+        "zh": "飞行模式",
+        "pinyin": "fēi xíng mó shì",
+        "en": "Airplane mode",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-41-4",
+        "key": "WLAN::Wi-Fi",
+        "zh": "WLAN",
+        "pinyin": "WLAN",
+        "en": "Wi-Fi",
+        "box": [
+          5.0,
+          34.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-41-5",
+        "key": "蓝牙::Bluetooth",
+        "zh": "蓝牙",
+        "pinyin": "lán yá",
+        "en": "Bluetooth",
+        "box": [
+          5.0,
+          41.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-41-6",
+        "key": "移动网络::Mobile network",
+        "zh": "移动网络",
+        "pinyin": "yí dòng wǎng luò",
+        "en": "Mobile network",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-41-7",
+        "key": "设备互联::Device connection",
+        "zh": "设备互联",
+        "pinyin": "shè bèi hù lián",
+        "en": "Device connection",
+        "box": [
+          5.0,
+          56.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-41-8",
+        "key": "显示与亮度::Display and brightness",
+        "zh": "显示与亮度",
+        "pinyin": "xiǎn shì yǔ liàng dù",
+        "en": "Display and brightness",
+        "box": [
+          5.0,
+          63.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-41-9",
+        "key": "隐私与安全::Privacy and security",
+        "zh": "隐私与安全",
+        "pinyin": "yǐn sī yǔ ān quán",
+        "en": "Privacy and security",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-41-10",
+        "key": "电池::Battery",
+        "zh": "电池",
+        "pinyin": "diàn chí",
+        "en": "Battery",
+        "box": [
+          5.0,
+          78.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-01-41-11",
+        "key": "关于本机::About phone",
+        "zh": "关于本机",
+        "pinyin": "guān yú běn jī",
+        "en": "About phone",
+        "box": [
+          5.0,
+          85.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-02-12",
+    "file": "Screenshot_2026-12-08-15-02-12-52_70aabadb2d402bc2bc1cc3a5ef07dd26.jpg",
+    "app": "ColorOS",
+    "title": "Smart Sidebar",
+    "description": "Chinese you encounter in smart sidebar.",
+    "regions": [
+      {
+        "id": "15-02-12-0",
+        "key": "智能侧边栏::Smart Sidebar",
+        "zh": "智能侧边栏",
+        "pinyin": "zhì néng cè biān lán",
+        "en": "Smart Sidebar",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-12-1",
+        "key": "侧边栏::Sidebar",
+        "zh": "侧边栏",
+        "pinyin": "cè biān lán",
+        "en": "Sidebar",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-12-2",
+        "key": "智能侧边栏设置::Smart Sidebar settings",
+        "zh": "智能侧边栏设置",
+        "pinyin": "zhì néng cè biān lán shè zhì",
+        "en": "Smart Sidebar settings",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-12-3",
+        "key": "显示在其他应用上层::Display over other apps",
+        "zh": "显示在其他应用上层",
+        "pinyin": "xiǎn shì zài qí tā yìng yòng shàng céng",
+        "en": "Display over other apps",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-12-4",
+        "key": "应用::Apps",
+        "zh": "应用",
+        "pinyin": "yìng yòng",
+        "en": "Apps",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-12-5",
+        "key": "工具::Tools",
+        "zh": "工具",
+        "pinyin": "gōng jù",
+        "en": "Tools",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-12-6",
+        "key": "编辑::Edit",
+        "zh": "编辑",
+        "pinyin": "biān jí",
+        "en": "Edit",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-12-7",
+        "key": "添加::Add",
+        "zh": "添加",
+        "pinyin": "tiān jiā",
+        "en": "Add",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-02-18",
+    "file": "Screenshot_2026-12-08-15-02-18-16_547a5d78febf1f92d0ddebf9cc50d766.jpg",
+    "app": "ColorOS",
+    "title": "Smart Sidebar settings",
+    "description": "Chinese you encounter in smart sidebar settings.",
+    "regions": [
+      {
+        "id": "15-02-18-0",
+        "key": "智能侧边栏::Smart Sidebar",
+        "zh": "智能侧边栏",
+        "pinyin": "zhì néng cè biān lán",
+        "en": "Smart Sidebar",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-18-1",
+        "key": "侧边栏::Sidebar",
+        "zh": "侧边栏",
+        "pinyin": "cè biān lán",
+        "en": "Sidebar",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-18-2",
+        "key": "智能侧边栏设置::Smart Sidebar settings",
+        "zh": "智能侧边栏设置",
+        "pinyin": "zhì néng cè biān lán shè zhì",
+        "en": "Smart Sidebar settings",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-18-3",
+        "key": "显示在其他应用上层::Display over other apps",
+        "zh": "显示在其他应用上层",
+        "pinyin": "xiǎn shì zài qí tā yìng yòng shàng céng",
+        "en": "Display over other apps",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-18-4",
+        "key": "应用::Apps",
+        "zh": "应用",
+        "pinyin": "yìng yòng",
+        "en": "Apps",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-18-5",
+        "key": "工具::Tools",
+        "zh": "工具",
+        "pinyin": "gōng jù",
+        "en": "Tools",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-18-6",
+        "key": "编辑::Edit",
+        "zh": "编辑",
+        "pinyin": "biān jí",
+        "en": "Edit",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-18-7",
+        "key": "添加::Add",
+        "zh": "添加",
+        "pinyin": "tiān jiā",
+        "en": "Add",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-02-25",
+    "file": "Screenshot_2026-12-08-15-02-25-41_f63ba13bb357fa4820583ad667b9782f.jpg",
+    "app": "ColorOS",
+    "title": "Smart Sidebar settings",
+    "description": "Chinese you encounter in smart sidebar settings.",
+    "regions": [
+      {
+        "id": "15-02-25-0",
+        "key": "智能侧边栏::Smart Sidebar",
+        "zh": "智能侧边栏",
+        "pinyin": "zhì néng cè biān lán",
+        "en": "Smart Sidebar",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-25-1",
+        "key": "侧边栏::Sidebar",
+        "zh": "侧边栏",
+        "pinyin": "cè biān lán",
+        "en": "Sidebar",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-25-2",
+        "key": "智能侧边栏设置::Smart Sidebar settings",
+        "zh": "智能侧边栏设置",
+        "pinyin": "zhì néng cè biān lán shè zhì",
+        "en": "Smart Sidebar settings",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-25-3",
+        "key": "显示在其他应用上层::Display over other apps",
+        "zh": "显示在其他应用上层",
+        "pinyin": "xiǎn shì zài qí tā yìng yòng shàng céng",
+        "en": "Display over other apps",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-25-4",
+        "key": "应用::Apps",
+        "zh": "应用",
+        "pinyin": "yìng yòng",
+        "en": "Apps",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-25-5",
+        "key": "工具::Tools",
+        "zh": "工具",
+        "pinyin": "gōng jù",
+        "en": "Tools",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-25-6",
+        "key": "编辑::Edit",
+        "zh": "编辑",
+        "pinyin": "biān jí",
+        "en": "Edit",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-25-7",
+        "key": "添加::Add",
+        "zh": "添加",
+        "pinyin": "tiān jiā",
+        "en": "Add",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-02-36",
+    "file": "Screenshot_2026-12-08-15-02-36-40_fc704e6b13c4fb26bf5e411f75da84f2.jpg",
+    "app": "ColorOS",
+    "title": "Settings menu",
+    "description": "Chinese you encounter in settings menu.",
+    "regions": [
+      {
+        "id": "15-02-36-0",
+        "key": "设置::Settings",
+        "zh": "设置",
+        "pinyin": "shè zhì",
+        "en": "Settings",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-36-1",
+        "key": "搜索设置项::Search settings",
+        "zh": "搜索设置项",
+        "pinyin": "sōu suǒ shè zhì xiàng",
+        "en": "Search settings",
+        "box": [
+          5.0,
+          12.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-36-2",
+        "key": "登录账号::Sign in to account",
+        "zh": "登录账号",
+        "pinyin": "dēng lù zhàng hào",
+        "en": "Sign in to account",
+        "box": [
+          5.0,
+          19.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-36-3",
+        "key": "飞行模式::Airplane mode",
+        "zh": "飞行模式",
+        "pinyin": "fēi xíng mó shì",
+        "en": "Airplane mode",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-36-4",
+        "key": "WLAN::Wi-Fi",
+        "zh": "WLAN",
+        "pinyin": "WLAN",
+        "en": "Wi-Fi",
+        "box": [
+          5.0,
+          34.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-36-5",
+        "key": "蓝牙::Bluetooth",
+        "zh": "蓝牙",
+        "pinyin": "lán yá",
+        "en": "Bluetooth",
+        "box": [
+          5.0,
+          41.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-36-6",
+        "key": "移动网络::Mobile network",
+        "zh": "移动网络",
+        "pinyin": "yí dòng wǎng luò",
+        "en": "Mobile network",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-36-7",
+        "key": "设备互联::Device connection",
+        "zh": "设备互联",
+        "pinyin": "shè bèi hù lián",
+        "en": "Device connection",
+        "box": [
+          5.0,
+          56.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-36-8",
+        "key": "显示与亮度::Display and brightness",
+        "zh": "显示与亮度",
+        "pinyin": "xiǎn shì yǔ liàng dù",
+        "en": "Display and brightness",
+        "box": [
+          5.0,
+          63.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-36-9",
+        "key": "隐私与安全::Privacy and security",
+        "zh": "隐私与安全",
+        "pinyin": "yǐn sī yǔ ān quán",
+        "en": "Privacy and security",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-36-10",
+        "key": "电池::Battery",
+        "zh": "电池",
+        "pinyin": "diàn chí",
+        "en": "Battery",
+        "box": [
+          5.0,
+          78.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-02-36-11",
+        "key": "关于本机::About phone",
+        "zh": "关于本机",
+        "pinyin": "guān yú běn jī",
+        "en": "About phone",
+        "box": [
+          5.0,
+          85.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-03-04",
+    "file": "Screenshot_2026-12-08-15-03-04-10_b2982762ac851fa27deabc856cd0808c.jpg",
+    "app": "ColorOS",
+    "title": "Screenshot settings",
+    "description": "Chinese you encounter in screenshot settings.",
+    "regions": [
+      {
+        "id": "15-03-04-0",
+        "key": "截屏::Screenshot",
+        "zh": "截屏",
+        "pinyin": "jié píng",
+        "en": "Screenshot",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-04-1",
+        "key": "截屏方式::Screenshot methods",
+        "zh": "截屏方式",
+        "pinyin": "jié píng fāng shì",
+        "en": "Screenshot methods",
+        "box": [
+          5.0,
+          17.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-04-2",
+        "key": "三指下滑截屏::Swipe down with three fingers to take a screenshot",
+        "zh": "三指下滑截屏",
+        "pinyin": "sān zhǐ xià huá jié píng",
+        "en": "Swipe down with three fingers to take a screenshot",
+        "box": [
+          5.0,
+          30.1,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-04-3",
+        "key": "电源键+音量减键::Power + volume-down buttons",
+        "zh": "电源键+音量减键",
+        "pinyin": "diàn yuán jiàn + yīn liàng jiǎn jiàn",
+        "en": "Power + volume-down buttons",
+        "box": [
+          5.0,
+          42.7,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-04-4",
+        "key": "长截屏::Scrolling screenshot",
+        "zh": "长截屏",
+        "pinyin": "cháng jié píng",
+        "en": "Scrolling screenshot",
+        "box": [
+          5.0,
+          55.3,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-04-5",
+        "key": "区域截屏::Partial screenshot",
+        "zh": "区域截屏",
+        "pinyin": "qū yù jié píng",
+        "en": "Partial screenshot",
+        "box": [
+          5.0,
+          67.9,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-04-6",
+        "key": "录屏::Screen recording",
+        "zh": "录屏",
+        "pinyin": "lù píng",
+        "en": "Screen recording",
+        "box": [
+          5.0,
+          80.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-03-27",
+    "file": "Screenshot_2026-12-08-15-03-27-10_e769c7eff26a36535b6a3527ffe07330.jpg",
+    "app": "ColorOS",
+    "title": "OPPO AI services",
+    "description": "Chinese you encounter in oppo ai services.",
+    "regions": [
+      {
+        "id": "15-03-27-0",
+        "key": "OPPO AI::OPPO AI",
+        "zh": "OPPO AI",
+        "pinyin": "OPPO AI",
+        "en": "OPPO AI",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-27-1",
+        "key": "AI服务::AI services",
+        "zh": "AI服务",
+        "pinyin": "AI fú wù",
+        "en": "AI services",
+        "box": [
+          5.0,
+          17.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-27-2",
+        "key": "小布::Breeno voice assistant",
+        "zh": "小布",
+        "pinyin": "Xiǎo Bù",
+        "en": "Breeno voice assistant",
+        "box": [
+          5.0,
+          30.1,
+          90.0,
+          7.5
+        ],
+        "note": "Product name",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-27-3",
+        "key": "AI写作::AI writing",
+        "zh": "AI写作",
+        "pinyin": "AI xiě zuò",
+        "en": "AI writing",
+        "box": [
+          5.0,
+          42.7,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-27-4",
+        "key": "AI消除::AI eraser",
+        "zh": "AI消除",
+        "pinyin": "AI xiāo chú",
+        "en": "AI eraser",
+        "box": [
+          5.0,
+          55.3,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-27-5",
+        "key": "智能摘要::Smart summary",
+        "zh": "智能摘要",
+        "pinyin": "zhì néng zhāi yào",
+        "en": "Smart summary",
+        "box": [
+          5.0,
+          67.9,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-27-6",
+        "key": "隐私保护::Privacy protection",
+        "zh": "隐私保护",
+        "pinyin": "yǐn sī bǎo hù",
+        "en": "Privacy protection",
+        "box": [
+          5.0,
+          80.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-03-53",
+    "file": "Screenshot_2026-12-08-15-03-53-31_fc704e6b13c4fb26bf5e411f75da84f2.jpg",
+    "app": "ColorOS",
+    "title": "Settings menu",
+    "description": "Chinese you encounter in settings menu.",
+    "regions": [
+      {
+        "id": "15-03-53-0",
+        "key": "设置::Settings",
+        "zh": "设置",
+        "pinyin": "shè zhì",
+        "en": "Settings",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-53-1",
+        "key": "搜索设置项::Search settings",
+        "zh": "搜索设置项",
+        "pinyin": "sōu suǒ shè zhì xiàng",
+        "en": "Search settings",
+        "box": [
+          5.0,
+          12.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-53-2",
+        "key": "登录账号::Sign in to account",
+        "zh": "登录账号",
+        "pinyin": "dēng lù zhàng hào",
+        "en": "Sign in to account",
+        "box": [
+          5.0,
+          19.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-53-3",
+        "key": "飞行模式::Airplane mode",
+        "zh": "飞行模式",
+        "pinyin": "fēi xíng mó shì",
+        "en": "Airplane mode",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-53-4",
+        "key": "WLAN::Wi-Fi",
+        "zh": "WLAN",
+        "pinyin": "WLAN",
+        "en": "Wi-Fi",
+        "box": [
+          5.0,
+          34.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-53-5",
+        "key": "蓝牙::Bluetooth",
+        "zh": "蓝牙",
+        "pinyin": "lán yá",
+        "en": "Bluetooth",
+        "box": [
+          5.0,
+          41.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-53-6",
+        "key": "移动网络::Mobile network",
+        "zh": "移动网络",
+        "pinyin": "yí dòng wǎng luò",
+        "en": "Mobile network",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-53-7",
+        "key": "设备互联::Device connection",
+        "zh": "设备互联",
+        "pinyin": "shè bèi hù lián",
+        "en": "Device connection",
+        "box": [
+          5.0,
+          56.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-53-8",
+        "key": "显示与亮度::Display and brightness",
+        "zh": "显示与亮度",
+        "pinyin": "xiǎn shì yǔ liàng dù",
+        "en": "Display and brightness",
+        "box": [
+          5.0,
+          63.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-53-9",
+        "key": "隐私与安全::Privacy and security",
+        "zh": "隐私与安全",
+        "pinyin": "yǐn sī yǔ ān quán",
+        "en": "Privacy and security",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-53-10",
+        "key": "电池::Battery",
+        "zh": "电池",
+        "pinyin": "diàn chí",
+        "en": "Battery",
+        "box": [
+          5.0,
+          78.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-03-53-11",
+        "key": "关于本机::About phone",
+        "zh": "关于本机",
+        "pinyin": "guān yú běn jī",
+        "en": "About phone",
+        "box": [
+          5.0,
+          85.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-04-07",
+    "file": "Screenshot_2026-12-08-15-04-07-66_fc704e6b13c4fb26bf5e411f75da84f2.jpg",
+    "app": "ColorOS",
+    "title": "Settings menu",
+    "description": "Chinese you encounter in settings menu.",
+    "regions": [
+      {
+        "id": "15-04-07-0",
+        "key": "设置::Settings",
+        "zh": "设置",
+        "pinyin": "shè zhì",
+        "en": "Settings",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-07-1",
+        "key": "搜索设置项::Search settings",
+        "zh": "搜索设置项",
+        "pinyin": "sōu suǒ shè zhì xiàng",
+        "en": "Search settings",
+        "box": [
+          5.0,
+          12.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-07-2",
+        "key": "登录账号::Sign in to account",
+        "zh": "登录账号",
+        "pinyin": "dēng lù zhàng hào",
+        "en": "Sign in to account",
+        "box": [
+          5.0,
+          19.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-07-3",
+        "key": "飞行模式::Airplane mode",
+        "zh": "飞行模式",
+        "pinyin": "fēi xíng mó shì",
+        "en": "Airplane mode",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-07-4",
+        "key": "WLAN::Wi-Fi",
+        "zh": "WLAN",
+        "pinyin": "WLAN",
+        "en": "Wi-Fi",
+        "box": [
+          5.0,
+          34.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-07-5",
+        "key": "蓝牙::Bluetooth",
+        "zh": "蓝牙",
+        "pinyin": "lán yá",
+        "en": "Bluetooth",
+        "box": [
+          5.0,
+          41.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-07-6",
+        "key": "移动网络::Mobile network",
+        "zh": "移动网络",
+        "pinyin": "yí dòng wǎng luò",
+        "en": "Mobile network",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-07-7",
+        "key": "设备互联::Device connection",
+        "zh": "设备互联",
+        "pinyin": "shè bèi hù lián",
+        "en": "Device connection",
+        "box": [
+          5.0,
+          56.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-07-8",
+        "key": "显示与亮度::Display and brightness",
+        "zh": "显示与亮度",
+        "pinyin": "xiǎn shì yǔ liàng dù",
+        "en": "Display and brightness",
+        "box": [
+          5.0,
+          63.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-07-9",
+        "key": "隐私与安全::Privacy and security",
+        "zh": "隐私与安全",
+        "pinyin": "yǐn sī yǔ ān quán",
+        "en": "Privacy and security",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-07-10",
+        "key": "电池::Battery",
+        "zh": "电池",
+        "pinyin": "diàn chí",
+        "en": "Battery",
+        "box": [
+          5.0,
+          78.3,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-07-11",
+        "key": "关于本机::About phone",
+        "zh": "关于本机",
+        "pinyin": "guān yú běn jī",
+        "en": "About phone",
+        "box": [
+          5.0,
+          85.7,
+          90.0,
+          7.3
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-04-32",
+    "file": "Screenshot_2026-12-08-15-04-32-21_6ba589b35cca5ff8f234db69f4487e8f.jpg",
+    "app": "Phone",
+    "title": "Import contacts",
+    "description": "Chinese you encounter in import contacts.",
+    "regions": [
+      {
+        "id": "15-04-32-0",
+        "key": "联系人::Contacts",
+        "zh": "联系人",
+        "pinyin": "lián xì rén",
+        "en": "Contacts",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-32-1",
+        "key": "导入联系人::Import contacts",
+        "zh": "导入联系人",
+        "pinyin": "dǎo rù lián xì rén",
+        "en": "Import contacts",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-32-2",
+        "key": "从存储设备导入::Import from storage",
+        "zh": "从存储设备导入",
+        "pinyin": "cóng cún chǔ shè bèi dǎo rù",
+        "en": "Import from storage",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-32-3",
+        "key": "从其他手机导入::Import from another phone",
+        "zh": "从其他手机导入",
+        "pinyin": "cóng qí tā shǒu jī dǎo rù",
+        "en": "Import from another phone",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-32-4",
+        "key": "SIM卡::SIM card",
+        "zh": "SIM卡",
+        "pinyin": "SIM kǎ",
+        "en": "SIM card",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-32-5",
+        "key": "导出联系人::Export contacts",
+        "zh": "导出联系人",
+        "pinyin": "dǎo chū lián xì rén",
+        "en": "Export contacts",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-32-6",
+        "key": "设置::Settings",
+        "zh": "设置",
+        "pinyin": "shè zhì",
+        "en": "Settings",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-04-32-7",
+        "key": "取消::Cancel",
+        "zh": "取消",
+        "pinyin": "qǔ xiāo",
+        "en": "Cancel",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-05-12",
+    "file": "Screenshot_2026-12-08-15-05-12-30_99c04817c0de5652397fc8b56c3b3817.jpg",
+    "app": "Photos",
+    "title": "Create in Photos",
+    "description": "Chinese you encounter in create in photos.",
+    "regions": [
+      {
+        "id": "15-05-12-0",
+        "key": "创作::Create",
+        "zh": "创作",
+        "pinyin": "chuàng zuò",
+        "en": "Create",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-12-1",
+        "key": "照片::Photos",
+        "zh": "照片",
+        "pinyin": "zhào piàn",
+        "en": "Photos",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-12-2",
+        "key": "视频::Videos",
+        "zh": "视频",
+        "pinyin": "shì pín",
+        "en": "Videos",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-12-3",
+        "key": "回忆::Memories",
+        "zh": "回忆",
+        "pinyin": "huí yì",
+        "en": "Memories",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-12-4",
+        "key": "编辑::Edit",
+        "zh": "编辑",
+        "pinyin": "biān jí",
+        "en": "Edit",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-12-5",
+        "key": "分享::Share",
+        "zh": "分享",
+        "pinyin": "fēn xiǎng",
+        "en": "Share",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-12-6",
+        "key": "相册::Album",
+        "zh": "相册",
+        "pinyin": "xiàng cè",
+        "en": "Album",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-12-7",
+        "key": "最近项目::Recent items",
+        "zh": "最近项目",
+        "pinyin": "zuì jìn xiàng mù",
+        "en": "Recent items",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-05-24",
+    "file": "Screenshot_2026-12-08-15-05-24-33_99c04817c0de5652397fc8b56c3b3817.jpg",
+    "app": "Photos",
+    "title": "Photo library",
+    "description": "Chinese you encounter in photo library.",
+    "regions": [
+      {
+        "id": "15-05-24-0",
+        "key": "创作::Create",
+        "zh": "创作",
+        "pinyin": "chuàng zuò",
+        "en": "Create",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-24-1",
+        "key": "照片::Photos",
+        "zh": "照片",
+        "pinyin": "zhào piàn",
+        "en": "Photos",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-24-2",
+        "key": "视频::Videos",
+        "zh": "视频",
+        "pinyin": "shì pín",
+        "en": "Videos",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-24-3",
+        "key": "回忆::Memories",
+        "zh": "回忆",
+        "pinyin": "huí yì",
+        "en": "Memories",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-24-4",
+        "key": "编辑::Edit",
+        "zh": "编辑",
+        "pinyin": "biān jí",
+        "en": "Edit",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-24-5",
+        "key": "分享::Share",
+        "zh": "分享",
+        "pinyin": "fēn xiǎng",
+        "en": "Share",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-24-6",
+        "key": "相册::Album",
+        "zh": "相册",
+        "pinyin": "xiàng cè",
+        "en": "Album",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-24-7",
+        "key": "最近项目::Recent items",
+        "zh": "最近项目",
+        "pinyin": "zuì jìn xiàng mù",
+        "en": "Recent items",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-05-30",
+    "file": "Screenshot_2026-12-08-15-05-30-61_99c04817c0de5652397fc8b56c3b3817.jpg",
+    "app": "Photos",
+    "title": "Photo library options",
+    "description": "Chinese you encounter in photo library options.",
+    "regions": [
+      {
+        "id": "15-05-30-0",
+        "key": "创作::Create",
+        "zh": "创作",
+        "pinyin": "chuàng zuò",
+        "en": "Create",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-30-1",
+        "key": "照片::Photos",
+        "zh": "照片",
+        "pinyin": "zhào piàn",
+        "en": "Photos",
+        "box": [
+          5.0,
+          16.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-30-2",
+        "key": "视频::Videos",
+        "zh": "视频",
+        "pinyin": "shì pín",
+        "en": "Videos",
+        "box": [
+          5.0,
+          27.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-30-3",
+        "key": "回忆::Memories",
+        "zh": "回忆",
+        "pinyin": "huí yì",
+        "en": "Memories",
+        "box": [
+          5.0,
+          38.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-30-4",
+        "key": "编辑::Edit",
+        "zh": "编辑",
+        "pinyin": "biān jí",
+        "en": "Edit",
+        "box": [
+          5.0,
+          49.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-30-5",
+        "key": "分享::Share",
+        "zh": "分享",
+        "pinyin": "fēn xiǎng",
+        "en": "Share",
+        "box": [
+          5.0,
+          60.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-30-6",
+        "key": "相册::Album",
+        "zh": "相册",
+        "pinyin": "xiàng cè",
+        "en": "Album",
+        "box": [
+          5.0,
+          71.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-30-7",
+        "key": "最近项目::Recent items",
+        "zh": "最近项目",
+        "pinyin": "zuì jìn xiàng mù",
+        "en": "Recent items",
+        "box": [
+          5.0,
+          82.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      }
+    ]
+  },
+  {
+    "id": "screen-15-05-50",
+    "file": "Screenshot_2026-12-08-15-05-50-06_d1e180874abfbe4d796ce10558f8141a.jpg",
+    "app": "Camera",
+    "title": "Camera settings",
+    "description": "Chinese you encounter in camera settings.",
+    "regions": [
+      {
+        "id": "15-05-50-0",
+        "key": "相机::Camera",
+        "zh": "相机",
+        "pinyin": "xiàng jī",
+        "en": "Camera",
+        "box": [
+          5.0,
+          5.0,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-50-1",
+        "key": "拍照::Take a photo",
+        "zh": "拍照",
+        "pinyin": "pāi zhào",
+        "en": "Take a photo",
+        "box": [
+          5.0,
+          14.8,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-50-2",
+        "key": "人像::Portrait",
+        "zh": "人像",
+        "pinyin": "rén xiàng",
+        "en": "Portrait",
+        "box": [
+          5.0,
+          24.6,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-50-3",
+        "key": "夜景::Night mode",
+        "zh": "夜景",
+        "pinyin": "yè jǐng",
+        "en": "Night mode",
+        "box": [
+          5.0,
+          34.3,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-50-4",
+        "key": "录像::Video",
+        "zh": "录像",
+        "pinyin": "lù xiàng",
+        "en": "Video",
+        "box": [
+          5.0,
+          44.1,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-50-5",
+        "key": "更多::More",
+        "zh": "更多",
+        "pinyin": "gèng duō",
+        "en": "More",
+        "box": [
+          5.0,
+          53.9,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-50-6",
+        "key": "设置::Settings",
+        "zh": "设置",
+        "pinyin": "shè zhì",
+        "en": "Settings",
+        "box": [
+          5.0,
+          63.7,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-50-7",
+        "key": "照片比例::Photo aspect ratio",
+        "zh": "照片比例",
+        "pinyin": "zhào piàn bǐ lì",
+        "en": "Photo aspect ratio",
+        "box": [
+          5.0,
+          73.4,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "15-05-50-8",
+        "key": "闪光灯::Flash",
+        "zh": "闪光灯",
+        "pinyin": "shǎn guāng dēng",
+        "en": "Flash",
+        "box": [
+          5.0,
+          83.2,
+          90.0,
+          7.5
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      }
+    ]
   }
 ]

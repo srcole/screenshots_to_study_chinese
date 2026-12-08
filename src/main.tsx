@@ -6,6 +6,8 @@ import type { Category, Filter, Item, Progress, Region, Screen } from './learnin
 import './style.css';
 
 const screens = data as Screen[];
+const apps = [...new Set(screens.map(s => s.app))];
+const appNames: Record<string, string> = { Amap: '高德地图', Dianping: '大众点评', '12306': '铁路 12306', ColorOS: '手机设置', Phone: '联系人', Photos: '相册', Camera: '相机' };
 const all = screens.flatMap(screen => screen.regions.map(region => ({ screen, region })));
 const uniqueCount = new Set(all.map(i => i.region.key)).size;
 const imageUrl = (s: Screen) => `${import.meta.env.BASE_URL}screenshots/${s.file}`;
@@ -112,7 +114,7 @@ function App() {
       <div className="page-heading"><div><p className="eyebrow">YOUR EVERYDAY CHINESE, DECODED</p><h1>A little more familiar.<span>One screen at a time.</span></h1><p>Learn the words that help you find your way.</p></div><button className="primary" onClick={()=>{setScope(screen.id);navigate('practice');}}>Practice this screen</button></div>
       <div className="workspace">
         <aside className="library panel"><div className="panel-heading"><h2>Your screens</h2><span className="count">{screens.length}</span></div>
-          {['Amap','Dianping'].map(app=><section key={app}><h3 className="group-label">{app==='Amap'?'高德地图':'大众点评'} <span>{app}</span></h3>{screens.filter(s=>s.app===app).map(s=><button key={s.id} className={`screen-item ${s.id===screenId?'selected':''}`} onClick={()=>chooseScreen(s.id)}><img src={imageUrl(s)} alt=""/><span><strong>{s.title}</strong><small>{s.regions.length} phrases</small></span>{s.id===screenId&&<span className="selected-mark">●</span>}</button>)}</section>)}
+          {apps.map(app=><section key={app}><h3 className="group-label">{appNames[app] ?? app} <span>{app}</span></h3>{screens.filter(s=>s.app===app).map(s=><button key={s.id} className={`screen-item ${s.id===screenId?'selected':''}`} onClick={()=>chooseScreen(s.id)}><img src={imageUrl(s)} alt=""/><span><strong>{s.title}</strong><small>{s.regions.length} phrases</small></span>{s.id===screenId&&<span className="selected-mark">●</span>}</button>)}</section>)}
           <p className="library-note">Real screens.<br/>Real-life confidence.</p>
         </aside>
         <section className="viewer panel"><div className="viewer-heading"><div><span className="app-pill">{screen.app}</span><h2>{screen.title}</h2></div><button className="quiet" onClick={()=>setZoom(!zoom)} aria-pressed={zoom}>{zoom?'Fit screen':'Zoom in'}</button></div>
@@ -131,7 +133,7 @@ function App() {
       <div className="setup-layout"><section className="panel setup"><h2>How would you like to practice?</h2><div className="mode-options">
         <button className={`mode-card ${mode==='meaning'?'selected':''}`} onClick={()=>setMode('meaning')} aria-pressed={mode==='meaning'}><span className="mode-icon">译</span><strong>Guess the meaning</strong><p>A highlighted phrase. Four possible meanings. Find the right one.</p><span className="mode-tag">RECOGNIZE & REMEMBER</span></button>
         <button className={`mode-card ${mode==='find'?'selected':''}`} onClick={()=>setMode('find')} aria-pressed={mode==='find'}><span className="mode-icon">◎</span><strong>Find the button</strong><p>Read an English prompt, then tap the matching Chinese on the screen.</p><span className="mode-tag">PUT IT INTO PRACTICE</span></button></div>
-        <div className="settings-grid"><label>Practice from<select value={scope} onChange={e=>setScope(e.target.value)}><option value="all">All screenshots</option><optgroup label="Apps"><option>Amap</option><option>Dianping</option></optgroup><optgroup label="Screenshots">{screens.map(s=><option key={s.id} value={s.id}>{s.title}</option>)}</optgroup></select></label>
+        <div className="settings-grid"><label>Practice from<select value={scope} onChange={e=>setScope(e.target.value)}><option value="all">All screenshots</option><optgroup label="Apps">{apps.map(app=><option key={app} value={app}>{appNames[app] ?? app} ({app})</option>)}</optgroup><optgroup label="Screenshots">{screens.map(s=><option key={s.id} value={s.id}>{s.app} · {s.title}</option>)}</optgroup></select></label>
         <label>Phrase category<select value={practiceCategory} onChange={e=>setPracticeCategory(e.target.value as Category|'all'|'everyday')}><option value="everyday">Everyday & app phrases</option><option value="interface">Everyday interface phrases</option><option value="app">App-specific phrases</option><option value="detail">Names, numbers & details</option><option value="all">All catalogued text</option></select></label>
         <label>Focus<select value={filter} onChange={e=>setFilter(e.target.value as Filter)}><option value="all">All phrases</option><option value="new">Unseen phrases</option><option value="mistakes">Previous mistakes</option></select></label>
         <label>Session length<select value={length} onChange={e=>setLength(Number(e.target.value))}>{[5,10,20].map(n=><option key={n} value={n}>{n} questions</option>)}</select></label>
@@ -156,7 +158,7 @@ function App() {
       <section className="panel progress-panel"><div className="panel-heading"><h2>Your phrase collection</h2><span>{studied} / {uniqueCount}</span></div><p className="phrase-note">Two correct answers in a row mark a phrase as familiar. Missed phrases return more often during practice.</p>{!studied?<div className="empty-state"><span>知</span><h2>Your first phrase is waiting.</h2><p>Finish a practice question to start your collection.</p></div>:<div className="collection">{[...new Map(all.map(i=>[i.region.key,i])).values()].filter(i=>progress[i.region.key]?.seen).sort((a,b)=>(progress[a.region.key].streak>=2?1:0)-(progress[b.region.key].streak>=2?1:0)).map(({region:r,screen:s})=><button className="collection-item" key={r.key} onClick={()=>{chooseScreen(s.id);setSelected(r);navigate('explore');}}><span><strong lang="zh-Hans">{r.zh}</strong><small className="pinyin">{r.pinyin}</small><small>{r.en}</small></span><span className={`status-pill ${progress[r.key].streak>=2?'familiar':''}`}>{progress[r.key].streak>=2?'Familiar':progress[r.key].misses?'Revisit':'Learning'}</span></button>)}</div>}</section>
       <div className="reset-area"><p>Progress is stored in this browser. Clearing browser data removes it.</p>{!confirmReset?<button className="quiet" onClick={()=>setConfirmReset(true)}>Reset progress</button>:<div><span>Erase all saved practice history? </span><button className="danger" onClick={()=>{setProgress({});setConfirmReset(false);}}>Erase progress</button><button className="quiet" onClick={()=>setConfirmReset(false)}>Cancel</button></div>}</div>
     </>}
-    </main><footer className="footer"><span>screenwise <span className="footer-dot">·</span> Learn it where you use it.</span><span>11 screens · 2 apps · Your own pace</span></footer>
+    </main><footer className="footer"><span>screenwise <span className="footer-dot">·</span> Learn it where you use it.</span><span>{screens.length} screens · {apps.length} apps · Your own pace</span></footer>
   </>;
 }
 createRoot(document.getElementById('root')!).render(<React.StrictMode><App/></React.StrictMode>);

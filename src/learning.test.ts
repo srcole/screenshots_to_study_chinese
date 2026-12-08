@@ -6,7 +6,7 @@ import type { Screen } from './learning.ts';
 const screens:Screen[]=JSON.parse(readFileSync(new URL('./data.json',import.meta.url),'utf8'));
 const all=screens.flatMap(screen=>screen.regions.map(region=>({screen,region})));
 test('Every screenshot asset exists and annotations fit inside the image',()=>{
-  assert.equal(screens.length,11);
+  assert.equal(screens.length,59);
   const ids=new Set();
   for(const s of screens){assert.ok(existsSync(new URL('../public/screenshots/'+s.file,import.meta.url)));assert.ok(s.regions.length>=5);
     for(const r of s.regions){assert.ok(!ids.has(r.id));ids.add(r.id);assert.ok(r.zh&&r.en&&r.pinyin);assert.equal(r.box.length,4);const [x,y,w,h]=r.box;assert.ok(x>=0&&y>=0&&w>0&&h>0&&x+w<=100&&y+h<=100,r.id);}
