@@ -1,6 +1,6 @@
 # Screenwise — Chinese in context
 
-Learn practical Chinese from screenshots of the apps you use. The collection contains 56 screens from Amap, Dianping, China Railway 12306, OPPO ColorOS settings, Contacts, Photos, and Camera, with hand-curated Chinese text, pinyin, and contextual English translations.
+Learn practical Chinese from screenshots of the apps you use. The collection contains 146 screens from Amap, Dianping, China Railway 12306, OPPO ColorOS settings, Contacts, Photos, Camera, Taobao, Meituan, Douyin, China Mobile, Ctrip, Didi, Doubao, Xiaoyuzhou, and Dingdong Grocery, with hand-curated Chinese text, pinyin, and contextual English translations.
 
 ## Run locally
 

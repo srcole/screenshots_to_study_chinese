@@ -8,7 +8,7 @@ import './style.css';
 const screens = data as Screen[];
 const screenIds = new Set(screens.map(s => s.id));
 const apps = [...new Set(screens.map(s => s.app))];
-const appNames: Record<string, string> = { Amap: '高德地图', Dianping: '大众点评', '12306': '铁路 12306', ColorOS: '手机设置', Phone: '联系人', Photos: '相册', Camera: '相机' };
+const appNames: Record<string, string> = { Amap: '高德地图', Dianping: '大众点评', '12306': '铁路 12306', ColorOS: '手机设置', Phone: '联系人', Photos: '相册', Camera: '相机', Taobao: '淘宝', Meituan: '美团', Douyin: '抖音', 'China Mobile': '中国移动', Ctrip: '携程', Didi: '滴滴出行', Doubao: '豆包', Xiaoyuzhou: '小宇宙', Dingdong: '叮咚买菜' };
 const all = screens.flatMap(screen => screen.regions.map(region => ({ screen, region })));
 const uniqueCount = new Set(all.map(i => i.region.key)).size;
 const imageUrl = (s: Screen) => `${import.meta.env.BASE_URL}screenshots/${s.file}`;
