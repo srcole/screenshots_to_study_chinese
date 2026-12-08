@@ -1,0 +1,155 @@
+import React, { useEffect, useRef, useState } from 'react';
+import { createRoot } from 'react-dom/client';
+import data from './data.json';
+import { choicesFor, eligible, makeSession, readProgress, recordAnswer } from './learning';
+import type { Filter, Item, Progress, Region, Screen } from './learning';
+import './style.css';
+
+const screens = data as Screen[];
+const all = screens.flatMap(screen => screen.regions.map(region => ({ screen, region })));
+const uniqueCount = new Set(all.map(i => i.region.key)).size;
+const imageUrl = (s: Screen) => `${import.meta.env.BASE_URL}screenshots/${s.file}`;
+const STORAGE = 'screenwise-progress-v1';
+function load() { try { return readProgress(localStorage.getItem(STORAGE)); } catch { return {}; } }
+function App() {
+  const [page, setPage] = useState<'explore'|'practice'|'progress'>('explore');
+  const [screenId, setScreenId] = useState('sort');
+  const screen = screens.find(s => s.id === screenId)!;
+  const [selected, setSelected] = useState<Region>(screen.regions[0]);
+  const [search,setSearch] = useState('');
+  const [translations,setTranslations] = useState(true);
+  const [zoom,setZoom] = useState(false);
+  const [progress,setProgress] = useState<Progress>(load);
+  const [storageError,setStorageError] = useState(false);
+  const [mode,setMode] = useState<'meaning'|'find'>('meaning');
+  const [scope,setScope] = useState('all');
+  const [filter,setFilter] = useState<Filter>('all');
+  const [length,setLength] = useState(10);
+  const [hints,setHints] = useState(false);
+  const [session,setSession] = useState<Item[]>([]);
+  const [index,setIndex] = useState(0);
+  const [answers,setAnswers] = useState<boolean[]>([]);
+  const [answered,setAnswered] = useState(false);
+  const [picked,setPicked] = useState<string|null>(null);
+  const [choices,setChoices] = useState<string[]>([]);
+  const [finished,setFinished] = useState(false);
+  const [confirmReset,setConfirmReset] = useState(false);
+  const answerLock = useRef(false);
+  const imageContainer = useRef<HTMLDivElement>(null);
+  const current = session[index];
+  const studied = Object.values(progress).filter(p => p.seen>0).length;
+  const mastered = Object.values(progress).filter(p => p.streak>=2).length;
+  const mistakes = Object.values(progress).filter(p => p.misses>0 && p.streak<2).length;
+  const attempts = Object.values(progress).reduce((n,p)=>n+p.seen,0);
+  const correct = Object.values(progress).reduce((n,p)=>n+p.correct,0);
+  const pool = all.filter(i => scope === 'all' || i.screen.app === scope || i.screen.id === scope);
+  const available = new Set(eligible(pool,progress,filter).map(i => i.region.key)).size;
+  useEffect(() => { try { localStorage.setItem(STORAGE,JSON.stringify(progress)); setStorageError(false); } catch { setStorageError(true); } },[progress]);
+  function revealTarget(selector:string) {
+    const viewport=imageContainer.current;
+    const target=viewport?.querySelector(selector);
+    if(viewport && target) {
+      const v=viewport.getBoundingClientRect(), t=target.getBoundingClientRect();
+      viewport.scrollTo({top:viewport.scrollTop+t.top-v.top-viewport.clientHeight/2+t.height/2, left:Math.max(0,viewport.scrollLeft+t.left-v.left-viewport.clientWidth/2+t.width/2),behavior:'smooth'});
+    }
+  }
+  useEffect(() => {
+    if (page==='practice' && current && mode==='meaning' && !finished) {
+      requestAnimationFrame(() => revealTarget('.hotspot.active'));
+    }
+  },[page,current,mode,finished]);
+  function chooseScreen(id:string) { const next=screens.find(s=>s.id===id)!; setScreenId(id); setSelected(next.regions[0]); setSearch(''); setZoom(false); }
+  function selectRegion(r:Region, fromList=false) {
+    setSelected(r);
+    if (fromList) requestAnimationFrame(()=>revealTarget(`[data-region="${r.id}"]`));
+  }
+  function start(items?:Item[]) {
+    const next=items ?? makeSession(pool,progress,filter,length);
+    if (!next.length) return;
+    setSession(next); setIndex(0); setAnswers([]); setAnswered(false); setPicked(null); setFinished(false); answerLock.current=false;
+    setChoices(choicesFor(next[0],all)); setZoom(false);
+  }
+  function answer(ok:boolean,value:string) {
+    if(answerLock.current || !current || finished) return;
+    answerLock.current=true; setPicked(value); setAnswered(true); setAnswers(a=>[...a,ok]);
+    setProgress(p=>recordAnswer(p,current.region.key,ok));
+  }
+  function next() {
+    if(index+1>=session.length) {setFinished(true);return;}
+    const n=index+1; setIndex(n); setAnswered(false);setPicked(null);answerLock.current=false;setChoices(choicesFor(session[n],all));
+    if(imageContainer.current) imageContainer.current.scrollTop=0;
+  }
+  function navigate(nextPage: typeof page) { setPage(nextPage); setSession([]); setFinished(false);setZoom(false); }
+  function renderImage(s:Screen, game=false) {
+    return <div className={`image-viewport ${zoom?'zoomed':''}`} ref={imageContainer}>
+      <div className="screenshot" style={{width:zoom?'620px':undefined}}>
+        <img src={imageUrl(s)} alt={`${s.app}: ${s.title} interface screenshot`} draggable={false}/>
+        {s.regions.map(r=> {
+          const active=game ? r.id===current?.region.id : r.id===selected.id;
+          const show= !game || mode==='find' || active;
+          if(!show) return null;
+          return <button key={r.id} data-region={r.id} className={`hotspot ${(!game || mode==='meaning' || answered) && active?'active':''} ${game&&mode==='find'&&!answered?'unrevealed':''} ${game&&answered&&r.id===picked&&!active?'wrong':''}`}
+            style={{left:`${r.box[0]}%`,top:`${r.box[1]}%`,width:`${r.box[2]}%`,height:`${r.box[3]}%`}}
+            aria-label={game && !answered ? (mode==='find' ? `Select ${r.zh}` : 'Highlighted phrase') : `${r.zh}: ${r.en}`}
+            aria-pressed={!game ? active : undefined} disabled={game&&(mode==='meaning'||answered)}
+            onClick={()=>game ? answer(r.key===current.region.key,r.id) : selectRegion(r)}/>
+        })}
+      </div>
+    </div>;
+  }
+  return <>
+    <header className="header"><a className="brand" href="#" onClick={e=>{e.preventDefault();navigate('explore');}}><span className="brand-mark">字</span><span>screenwise<span className="brand-sub">CHINESE IN CONTEXT</span></span></a>
+      <nav aria-label="Main navigation">{(['explore','practice','progress'] as const).map(p=><button key={p} className={page===p?'nav-active':''} onClick={()=>navigate(p)}>{p==='explore'?'Explore':p==='practice'?'Practice':'My progress'}</button>)}</nav><span className="local-badge">Saved on this device</span></header>
+    <main>
+    {storageError&&<div role="alert" className="notice">Your browser could not save progress. You can keep practicing, but this session may not be remembered.</div>}
+    {page==='explore'&&<>
+      <div className="page-heading"><div><p className="eyebrow">YOUR EVERYDAY CHINESE, DECODED</p><h1>A little more familiar.<span>One screen at a time.</span></h1><p>Learn the words that help you find your way.</p></div><button className="primary" onClick={()=>{setScope(screen.id);navigate('practice');}}>Practice this screen</button></div>
+      <div className="workspace">
+        <aside className="library panel"><div className="panel-heading"><h2>Your screens</h2><span className="count">{screens.length}</span></div>
+          {['Amap','Dianping'].map(app=><section key={app}><h3 className="group-label">{app==='Amap'?'高德地图':'大众点评'} <span>{app}</span></h3>{screens.filter(s=>s.app===app).map(s=><button key={s.id} className={`screen-item ${s.id===screenId?'selected':''}`} onClick={()=>chooseScreen(s.id)}><img src={imageUrl(s)} alt=""/><span><strong>{s.title}</strong><small>{s.regions.length} phrases</small></span>{s.id===screenId&&<span className="selected-mark">●</span>}</button>)}</section>)}
+          <p className="library-note">Real screens.<br/>Real-life confidence.</p>
+        </aside>
+        <section className="viewer panel"><div className="viewer-heading"><div><span className="app-pill">{screen.app}</span><h2>{screen.title}</h2></div><button className="quiet" onClick={()=>setZoom(!zoom)} aria-pressed={zoom}>{zoom?'Fit screen':'Zoom in'}</button></div>
+          {renderImage(screen)}<div className="viewer-footer"><span className="legend-square"/> Tap an outlined phrase to explore it</div>
+        </section>
+        <section className="phrases panel"><div className="panel-heading"><h2>In this screen</h2><span className="count">{screen.regions.length}</span></div>
+          <div className="phrase-detail" aria-live="polite"><span className="eyebrow">SELECTED PHRASE</span><h2 lang="zh-Hans">{selected.zh}</h2><p className="pinyin">{selected.pinyin}</p><p className="meaning">{selected.en}</p><p className="phrase-note">{selected.note || screen.description}</p></div>
+          <label className="search"><span className="sr-only">Search phrases</span><input placeholder="Find a phrase…" value={search} onChange={e=>setSearch(e.target.value)}/><span aria-hidden="true">⌕</span></label>
+          <label className="toggle"><input type="checkbox" checked={translations} onChange={e=>setTranslations(e.target.checked)}/> Show pinyin & meanings</label>
+          <div className="phrase-list">{screen.regions.filter(r=>`${r.zh} ${r.pinyin} ${r.en}`.toLowerCase().includes(search.toLowerCase())).map((r,i)=><button key={r.id} className={`phrase-row ${selected.id===r.id?'selected':''}`} onClick={()=>selectRegion(r,true)}><span className="row-number">{String(i+1).padStart(2,'0')}</span><span><strong lang="zh-Hans">{r.zh}</strong>{translations&&<><small className="pinyin">{r.pinyin}</small><small>{r.en}</small></>}</span>{progress[r.key]?.streak>=2&&<span className="learned" aria-label="Familiar">✓</span>}</button>)}{!screen.regions.some(r=>`${r.zh} ${r.pinyin} ${r.en}`.toLowerCase().includes(search.toLowerCase()))&&<p className="empty">No matching phrases. Try another word.</p>}</div>
+        </section>
+      </div>
+    </>}
+    {page==='practice'&&!session.length&&<>
+      <div className="page-heading"><div><p className="eyebrow">A SMALL PRACTICE, A USEFUL SKILL</p><h1>Make yourself at home.</h1><p>Build confidence with the interfaces you actually use.</p></div></div>
+      <div className="setup-layout"><section className="panel setup"><h2>How would you like to practice?</h2><div className="mode-options">
+        <button className={`mode-card ${mode==='meaning'?'selected':''}`} onClick={()=>setMode('meaning')} aria-pressed={mode==='meaning'}><span className="mode-icon">译</span><strong>Guess the meaning</strong><p>A highlighted phrase. Four possible meanings. Find the right one.</p><span className="mode-tag">RECOGNIZE & REMEMBER</span></button>
+        <button className={`mode-card ${mode==='find'?'selected':''}`} onClick={()=>setMode('find')} aria-pressed={mode==='find'}><span className="mode-icon">◎</span><strong>Find the button</strong><p>Read an English prompt, then tap the matching Chinese on the screen.</p><span className="mode-tag">PUT IT INTO PRACTICE</span></button></div>
+        <div className="settings-grid"><label>Practice from<select value={scope} onChange={e=>setScope(e.target.value)}><option value="all">All screenshots</option><optgroup label="Apps"><option>Amap</option><option>Dianping</option></optgroup><optgroup label="Screenshots">{screens.map(s=><option key={s.id} value={s.id}>{s.title}</option>)}</optgroup></select></label>
+        <label>Focus<select value={filter} onChange={e=>setFilter(e.target.value as Filter)}><option value="all">All phrases</option><option value="new">Unseen phrases</option><option value="mistakes">Previous mistakes</option></select></label>
+        <label>Session length<select value={length} onChange={e=>setLength(Number(e.target.value))}>{[5,10,20].map(n=><option key={n} value={n}>{n} questions</option>)}</select></label>
+        <label className="toggle settings-toggle"><input type="checkbox" checked={hints} onChange={e=>setHints(e.target.checked)}/> Pinyin hints</label></div>
+        <div className="start-row"><p>{available ? `${Math.min(length,available)} questions · Untimed · No pressure` : filter==='mistakes'?'No mistakes to revisit in this selection. Try all phrases.':'No unseen phrases in this selection. Try all phrases or another screen.'}</p><button className="primary" disabled={!available} onClick={()=>start()}>Start practice</button></div></section>
+        <aside className="practice-aside"><span className="big-hanzi">学以致用</span><p className="pinyin">xué yǐ zhì yòng</p><h2>Put what you learn<br/>into practice.</h2><p>A few phrases can make a whole app feel less unfamiliar.</p><div className="mini-stats"><strong>{uniqueCount}</strong><span>useful phrases</span><strong>{screens.length}</strong><span>real screenshots</span></div></aside></div>
+    </>}
+    {page==='practice'&&session.length>0&&!finished&&current&&<>
+      <div className="session-bar"><button className="quiet" onClick={()=>{setSession([]);setZoom(false);}}>End session</button><span>{mode==='meaning'?'Guess the meaning':'Find the button'}</span><strong>{index+1} / {session.length}</strong></div><progress value={index} max={session.length} aria-label="Session progress"/>
+      <div className="game-layout"><section className="viewer panel"><div className="viewer-heading"><div><span className="app-pill">{current.screen.app}</span><h2>{current.screen.title}</h2></div><button className="quiet" onClick={()=>setZoom(!zoom)}>{zoom?'Fit screen':'Zoom in'}</button></div>{renderImage(current.screen,true)}<div className="viewer-footer">{mode==='meaning'?'Look for the green highlight.':'Tap the Chinese phrase that matches the prompt.'}</div></section>
+      <section className="question-panel"><p className="eyebrow">QUESTION {index+1}</p><h1>{mode==='meaning'?'What does this mean?':'Find this on the screen.'}</h1><div className="question-phrase"><h2 lang={mode==='meaning'?'zh-Hans':'en'}>{mode==='meaning'?current.region.zh:current.region.en}</h2>{hints&&<p className="pinyin">{current.region.pinyin}</p>}</div>
+        {mode==='meaning'?<div className="answers">{choices.map((choice,i)=><button key={choice} disabled={answered} className={`answer ${answered&&choice===current.region.en?'correct':''} ${answered&&picked===choice&&choice!==current.region.en?'incorrect':''}`} onClick={()=>answer(choice===current.region.en,choice)}><span>{String.fromCharCode(65+i)}</span>{choice}{answered&&choice===current.region.en&&<b>✓</b>}</button>)}</div>:<p className="find-help">The outlined areas are tappable. Scroll or zoom to see the whole screenshot.</p>}
+        {!answered&&<button className="quiet skip" onClick={()=>answer(false,'skip')}>I don’t know yet</button>}
+        {answered&&<div className={`feedback ${answers[answers.length-1]?'success':''}`} role="status"><strong>{answers[answers.length-1]?'That’s right. Nicely done.':'A useful one to remember.'}</strong><h3 lang="zh-Hans">{current.region.zh}</h3><p className="pinyin">{current.region.pinyin}</p><p>{current.region.en}</p>{current.region.note&&<p className="phrase-note">{current.region.note}</p>}<button autoFocus className="primary" onClick={next}>{index+1===session.length?'See results':'Next question'}</button></div>}
+      </section></div>
+    </>}
+    {page==='practice'&&finished&&<section className="results panel"><span className="result-symbol">✓</span><p className="eyebrow">SESSION COMPLETE</p><h1>A little more familiar.</h1><p>You practiced {session.length} useful phrases in context.</p><div className="score">{answers.filter(Boolean).length}<span> / {session.length}</span></div><p>correct on the first try</p><div className="result-actions">{answers.some(a=>!a)&&<button className="primary" onClick={()=>start(session.filter((_,i)=>!answers[i]))}>Retry {answers.filter(a=>!a).length} missed</button>}<button className="secondary" onClick={()=>{setSession([]);setFinished(false);}}>New session</button></div>
+      <div className="result-list">{session.map((item,i)=><div key={item.region.id}><span className={answers[i]?'status-ok':'status-missed'}>{answers[i]?'✓':'↻'}</span><span><strong lang="zh-Hans">{item.region.zh}</strong><small className="pinyin">{item.region.pinyin}</small><small>{item.region.en}</small></span><button className="quiet" onClick={()=>{chooseScreen(item.screen.id);setSelected(item.region);navigate('explore');}}>Review</button></div>)}</div></section>}
+    {page==='progress'&&<>
+      <div className="page-heading"><div><p className="eyebrow">SMALL STEPS ADD UP</p><h1>Your growing vocabulary.</h1><p>Progress follows each phrase across all your screenshots.</p></div><button className="primary" onClick={()=>{setFilter(mistakes?'mistakes':'all');setScope('all');navigate('practice');}}>{mistakes?'Practice mistakes':'Start practicing'}</button></div>
+      <div className="stats-grid">{[[studied,'Phrases practiced'],[mastered,'Familiar phrases'],[mistakes,'To revisit'],[attempts?`${Math.round(correct/attempts*100)}%`:'—','Answer accuracy']].map(([value,label])=><div className="panel stat" key={label}><strong>{value}</strong><span>{label}</span></div>)}</div>
+      <section className="panel progress-panel"><div className="panel-heading"><h2>Your phrase collection</h2><span>{studied} / {uniqueCount}</span></div><p className="phrase-note">Two correct answers in a row mark a phrase as familiar. Missed phrases return more often during practice.</p>{!studied?<div className="empty-state"><span>知</span><h2>Your first phrase is waiting.</h2><p>Finish a practice question to start your collection.</p></div>:<div className="collection">{[...new Map(all.map(i=>[i.region.key,i])).values()].filter(i=>progress[i.region.key]?.seen).sort((a,b)=>(progress[a.region.key].streak>=2?1:0)-(progress[b.region.key].streak>=2?1:0)).map(({region:r,screen:s})=><button className="collection-item" key={r.key} onClick={()=>{chooseScreen(s.id);setSelected(r);navigate('explore');}}><span><strong lang="zh-Hans">{r.zh}</strong><small className="pinyin">{r.pinyin}</small><small>{r.en}</small></span><span className={`status-pill ${progress[r.key].streak>=2?'familiar':''}`}>{progress[r.key].streak>=2?'Familiar':progress[r.key].misses?'Revisit':'Learning'}</span></button>)}</div>}</section>
+      <div className="reset-area"><p>Progress is stored in this browser. Clearing browser data removes it.</p>{!confirmReset?<button className="quiet" onClick={()=>setConfirmReset(true)}>Reset progress</button>:<div><span>Erase all saved practice history? </span><button className="danger" onClick={()=>{setProgress({});setConfirmReset(false);}}>Erase progress</button><button className="quiet" onClick={()=>setConfirmReset(false)}>Cancel</button></div>}</div>
+    </>}
+    </main><footer className="footer"><span>screenwise <span className="footer-dot">·</span> Learn it where you use it.</span><span>11 screens · 2 apps · Your own pace</span></footer>
+  </>;
+}
+createRoot(document.getElementById('root')!).render(<React.StrictMode><App/></React.StrictMode>);

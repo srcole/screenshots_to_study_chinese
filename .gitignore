@@ -1,3 +1,6 @@
+# custom
+input_screenshots/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -221,3 +224,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Web app build and local test output
+node_modules/
+dist/
+playwright-report/
+test-results/
+*.tsbuildinfo

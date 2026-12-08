@@ -1,0 +1,2456 @@
+[
+  {
+    "id": "map",
+    "file": "Screenshot_2026-12-08-09-35-49-86_ca6ee20236ea15ad01663c6ea4ca0bdb.jpg",
+    "app": "Amap",
+    "title": "Find your way",
+    "description": "Everyday navigation, transport, and the home screen.",
+    "regions": [
+      {
+        "id": "map-0",
+        "key": "公交地铁::Bus & metro",
+        "zh": "公交地铁",
+        "pinyin": "gōng jiāo dì tiě",
+        "en": "Bus & metro",
+        "box": [
+          4.0,
+          66.6,
+          16.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "map-1",
+        "key": "实时公交::Live bus arrivals",
+        "zh": "实时公交",
+        "pinyin": "shí shí gōng jiāo",
+        "en": "Live bus arrivals",
+        "box": [
+          23.0,
+          66.6,
+          16.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "map-2",
+        "key": "骑行::Cycling",
+        "zh": "骑行",
+        "pinyin": "qí xíng",
+        "en": "Cycling",
+        "box": [
+          45.0,
+          66.6,
+          11.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "map-3",
+        "key": "打车::Get a taxi",
+        "zh": "打车",
+        "pinyin": "dǎ chē",
+        "en": "Get a taxi",
+        "box": [
+          65.0,
+          66.6,
+          9.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "map-4",
+        "key": "订酒店::Book a hotel",
+        "zh": "订酒店",
+        "pinyin": "dìng jiǔ diàn",
+        "en": "Book a hotel",
+        "box": [
+          81.0,
+          66.6,
+          14.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "map-5",
+        "key": "火车票机票::Train & flight tickets",
+        "zh": "火车票机票",
+        "pinyin": "huǒ chē piào jī piào",
+        "en": "Train & flight tickets",
+        "box": [
+          1.0,
+          73.6,
+          21.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "map-6",
+        "key": "顺风车::Carpool",
+        "zh": "顺风车",
+        "pinyin": "shùn fēng chē",
+        "en": "Carpool",
+        "box": [
+          25.0,
+          73.6,
+          14.0,
+          2.3
+        ],
+        "note": "A ride with a driver already heading in your direction.",
+        "action": true
+      },
+      {
+        "id": "map-7",
+        "key": "景点游玩::Attractions & sightseeing",
+        "zh": "景点游玩",
+        "pinyin": "jǐng diǎn yóu wán",
+        "en": "Attractions & sightseeing",
+        "box": [
+          61.0,
+          73.6,
+          17.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "map-8",
+        "key": "更多工具::More tools",
+        "zh": "更多工具",
+        "pinyin": "gèng duō gōng jù",
+        "en": "More tools",
+        "box": [
+          81.0,
+          73.6,
+          16.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "map-9",
+        "key": "导航::Start navigation",
+        "zh": "导航",
+        "pinyin": "dǎo háng",
+        "en": "Start navigation",
+        "box": [
+          56.0,
+          81.0,
+          13.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "map-10",
+        "key": "首页::Home",
+        "zh": "首页",
+        "pinyin": "shǒu yè",
+        "en": "Home",
+        "box": [
+          11.0,
+          93.0,
+          8.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "map-11",
+        "key": "探索::Explore",
+        "zh": "探索",
+        "pinyin": "tàn suǒ",
+        "en": "Explore",
+        "box": [
+          28.0,
+          93.0,
+          9.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "map-12",
+        "key": "长按说话::Hold to speak",
+        "zh": "长按说话",
+        "pinyin": "cháng àn shuō huà",
+        "en": "Hold to speak",
+        "box": [
+          45.0,
+          93.0,
+          17.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "map-13",
+        "key": "我的::My account",
+        "zh": "我的",
+        "pinyin": "wǒ de",
+        "en": "My account",
+        "box": [
+          81.0,
+          93.0,
+          9.0,
+          2.0
+        ],
+        "note": "Literally “mine”; a common label for your account area.",
+        "action": true
+      }
+    ]
+  },
+  {
+    "id": "cafe",
+    "file": "Screenshot_2026-12-08-09-36-26-55_ca6ee20236ea15ad01663c6ea4ca0bdb.jpg",
+    "app": "Amap",
+    "title": "A café at a glance",
+    "description": "Opening hours, reviews, and getting there.",
+    "regions": [
+      {
+        "id": "cafe-0",
+        "key": "已收藏::Saved to favorites",
+        "zh": "已收藏",
+        "pinyin": "yǐ shōu cáng",
+        "en": "Saved to favorites",
+        "box": [
+          64.0,
+          31.0,
+          10.0,
+          2.0
+        ],
+        "note": "已 marks an action that has already happened.",
+        "action": true
+      },
+      {
+        "id": "cafe-1",
+        "key": "评价::Reviews",
+        "zh": "评价",
+        "pinyin": "píng jià",
+        "en": "Reviews",
+        "box": [
+          25.0,
+          34.4,
+          7.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "cafe-2",
+        "key": "宠物友好::Pet friendly",
+        "zh": "宠物友好",
+        "pinyin": "chǒng wù yǒu hǎo",
+        "en": "Pet friendly",
+        "box": [
+          40.0,
+          37.5,
+          14.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "cafe-3",
+        "key": "带小院::Has a small courtyard",
+        "zh": "带小院",
+        "pinyin": "dài xiǎo yuàn",
+        "en": "Has a small courtyard",
+        "box": [
+          58.0,
+          37.5,
+          14.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "cafe-4",
+        "key": "营业中::Open now",
+        "zh": "营业中",
+        "pinyin": "yíng yè zhōng",
+        "en": "Open now",
+        "box": [
+          5.0,
+          44.0,
+          10.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "cafe-5",
+        "key": "详情::Details",
+        "zh": "详情",
+        "pinyin": "xiáng qíng",
+        "en": "Details",
+        "box": [
+          37.0,
+          44.0,
+          9.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "cafe-6",
+        "key": "地图::Map",
+        "zh": "地图",
+        "pinyin": "dì tú",
+        "en": "Map",
+        "box": [
+          74.0,
+          51.2,
+          8.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "cafe-7",
+        "key": "电话::Call",
+        "zh": "电话",
+        "pinyin": "diàn huà",
+        "en": "Call",
+        "box": [
+          85.0,
+          51.2,
+          8.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "cafe-8",
+        "key": "网友推荐菜::User-recommended dishes",
+        "zh": "网友推荐菜",
+        "pinyin": "wǎng yǒu tuī jiàn cài",
+        "en": "User-recommended dishes",
+        "box": [
+          4.0,
+          57.0,
+          23.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "cafe-9",
+        "key": "查看::View",
+        "zh": "查看",
+        "pinyin": "chá kàn",
+        "en": "View",
+        "box": [
+          85.0,
+          57.2,
+          8.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "cafe-10",
+        "key": "搜周边::Search nearby",
+        "zh": "搜周边",
+        "pinyin": "sōu zhōu biān",
+        "en": "Search nearby",
+        "box": [
+          8.0,
+          92.7,
+          10.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "cafe-11",
+        "key": "分享::Share",
+        "zh": "分享",
+        "pinyin": "fēn xiǎng",
+        "en": "Share",
+        "box": [
+          29.0,
+          92.7,
+          8.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "cafe-12",
+        "key": "打车::Get a taxi",
+        "zh": "打车",
+        "pinyin": "dǎ chē",
+        "en": "Get a taxi",
+        "box": [
+          40.0,
+          92.7,
+          8.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "cafe-13",
+        "key": "导航::Start navigation",
+        "zh": "导航",
+        "pinyin": "dǎo háng",
+        "en": "Start navigation",
+        "box": [
+          56.0,
+          90.7,
+          11.0,
+          3.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "cafe-14",
+        "key": "路线::Routes",
+        "zh": "路线",
+        "pinyin": "lù xiàn",
+        "en": "Routes",
+        "box": [
+          78.0,
+          90.7,
+          11.0,
+          3.0
+        ],
+        "note": "",
+        "action": true
+      }
+    ]
+  },
+  {
+    "id": "reviews",
+    "file": "Screenshot_2026-12-08-09-36-52-58_ca6ee20236ea15ad01663c6ea4ca0bdb.jpg",
+    "app": "Amap",
+    "title": "Read the reviews",
+    "description": "Filter reviews and understand common tags.",
+    "regions": [
+      {
+        "id": "reviews-0",
+        "key": "全部::All",
+        "zh": "全部",
+        "pinyin": "quán bù",
+        "en": "All",
+        "box": [
+          15.0,
+          6.7,
+          10.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "reviews-1",
+        "key": "带图::With photos",
+        "zh": "带图",
+        "pinyin": "dài tú",
+        "en": "With photos",
+        "box": [
+          29.0,
+          6.7,
+          10.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "reviews-2",
+        "key": "最新::Newest",
+        "zh": "最新",
+        "pinyin": "zuì xīn",
+        "en": "Newest",
+        "box": [
+          50.0,
+          6.7,
+          10.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "reviews-3",
+        "key": "精选::Featured",
+        "zh": "精选",
+        "pinyin": "jīng xuǎn",
+        "en": "Featured",
+        "box": [
+          65.0,
+          6.7,
+          10.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "reviews-4",
+        "key": "好评::Positive reviews",
+        "zh": "好评",
+        "pinyin": "hǎo píng",
+        "en": "Positive reviews",
+        "box": [
+          85.0,
+          6.7,
+          10.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "reviews-5",
+        "key": "本地人评价::Reviews by locals",
+        "zh": "本地人评价",
+        "pinyin": "běn dì rén píng jià",
+        "en": "Reviews by locals",
+        "box": [
+          6.0,
+          12.5,
+          18.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "reviews-6",
+        "key": "周末人多::Busy on weekends",
+        "zh": "周末人多",
+        "pinyin": "zhōu mò rén duō",
+        "en": "Busy on weekends",
+        "box": [
+          42.0,
+          17.0,
+          15.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "reviews-7",
+        "key": "宠物友好可带狗::Pet friendly; dogs welcome",
+        "zh": "宠物友好可带狗",
+        "pinyin": "chǒng wù yǒu hǎo kě dài gǒu",
+        "en": "Pet friendly; dogs welcome",
+        "box": [
+          6.0,
+          21.6,
+          24.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "reviews-8",
+        "key": "饮品味道好::Drinks taste good",
+        "zh": "饮品味道好",
+        "pinyin": "yǐn pǐn wèi dào hǎo",
+        "en": "Drinks taste good",
+        "box": [
+          38.0,
+          21.6,
+          19.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "reviews-9",
+        "key": "现场拍摄::Photos taken on site",
+        "zh": "现场拍摄",
+        "pinyin": "xiàn chǎng pāi shè",
+        "en": "Photos taken on site",
+        "box": [
+          41.0,
+          33.8,
+          14.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "reviews-10",
+        "key": "全文::Full text",
+        "zh": "全文",
+        "pinyin": "quán wén",
+        "en": "Full text",
+        "box": [
+          83.0,
+          47.4,
+          8.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "reviews-11",
+        "key": "写真实评价帮助更多人::Write an honest review to help others",
+        "zh": "写真实评价帮助更多人",
+        "pinyin": "xiě zhēn shí píng jià bāng zhù gèng duō rén",
+        "en": "Write an honest review to help others",
+        "box": [
+          29.0,
+          91.2,
+          47.0,
+          2.8
+        ],
+        "note": "",
+        "action": true
+      }
+    ]
+  },
+  {
+    "id": "transit",
+    "file": "Screenshot_2026-12-08-09-37-06-98_ca6ee20236ea15ad01663c6ea4ca0bdb.jpg",
+    "app": "Amap",
+    "title": "Choose a route",
+    "description": "Compare public transport and travel preferences.",
+    "regions": [
+      {
+        "id": "transit-0",
+        "key": "我的位置::My location",
+        "zh": "我的位置",
+        "pinyin": "wǒ de wèi zhì",
+        "en": "My location",
+        "box": [
+          18.0,
+          6.9,
+          20.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "transit-1",
+        "key": "公共交通::Public transport",
+        "zh": "公共交通",
+        "pinyin": "gōng gòng jiāo tōng",
+        "en": "Public transport",
+        "box": [
+          13.0,
+          15.4,
+          17.0,
+          2.4
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "transit-2",
+        "key": "打车::Get a taxi",
+        "zh": "打车",
+        "pinyin": "dǎ chē",
+        "en": "Get a taxi",
+        "box": [
+          43.0,
+          15.4,
+          10.0,
+          2.4
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "transit-3",
+        "key": "顺风车::Carpool",
+        "zh": "顺风车",
+        "pinyin": "shùn fēng chē",
+        "en": "Carpool",
+        "box": [
+          63.0,
+          15.4,
+          15.0,
+          2.4
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "transit-4",
+        "key": "现在出发::Leave now",
+        "zh": "现在出发",
+        "pinyin": "xiàn zài chū fā",
+        "en": "Leave now",
+        "box": [
+          9.0,
+          22.0,
+          16.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "transit-5",
+        "key": "偏好::Preferences",
+        "zh": "偏好",
+        "pinyin": "piān hào",
+        "en": "Preferences",
+        "box": [
+          40.0,
+          22.0,
+          8.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "transit-6",
+        "key": "高德推荐::Recommended by Amap",
+        "zh": "高德推荐",
+        "pinyin": "gāo dé tuī jiàn",
+        "en": "Recommended by Amap",
+        "box": [
+          63.0,
+          22.0,
+          17.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "transit-7",
+        "key": "综合最优::Best overall",
+        "zh": "综合最优",
+        "pinyin": "zōng hé zuì yōu",
+        "en": "Best overall",
+        "box": [
+          24.0,
+          28.0,
+          17.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "transit-8",
+        "key": "步行::Walking",
+        "zh": "步行",
+        "pinyin": "bù xíng",
+        "en": "Walking",
+        "box": [
+          6.0,
+          31.8,
+          8.0,
+          2.1
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "transit-9",
+        "key": "即将进站::Arriving at the station soon",
+        "zh": "即将进站",
+        "pinyin": "jí jiāng jìn zhàn",
+        "en": "Arriving at the station soon",
+        "box": [
+          65.0,
+          40.6,
+          16.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "transit-10",
+        "key": "最佳备选::Best alternative",
+        "zh": "最佳备选",
+        "pinyin": "zuì jiā bèi xuǎn",
+        "en": "Best alternative",
+        "box": [
+          25.0,
+          48.7,
+          18.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "transit-11",
+        "key": "费用少::Lower cost",
+        "zh": "费用少",
+        "pinyin": "fèi yòng shǎo",
+        "en": "Lower cost",
+        "box": [
+          25.0,
+          69.4,
+          12.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "transit-12",
+        "key": "等待首站发车::Waiting to depart the first stop",
+        "zh": "等待首站发车",
+        "pinyin": "děng dài shǒu zhàn fā chē",
+        "en": "Waiting to depart the first stop",
+        "box": [
+          66.0,
+          81.9,
+          23.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "transit-13",
+        "key": "帮我查查天气::Check the weather for me",
+        "zh": "帮我查查天气",
+        "pinyin": "bāng wǒ chá cha tiān qì",
+        "en": "Check the weather for me",
+        "box": [
+          16.0,
+          91.5,
+          30.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      }
+    ]
+  },
+  {
+    "id": "discover",
+    "file": "Screenshot_2026-12-08-09-37-23-82_3682dd3b48a02e39bdbe15157844c420.jpg",
+    "app": "Dianping",
+    "title": "Discover nearby",
+    "description": "Search, browse categories, and explore the city.",
+    "regions": [
+      {
+        "id": "discover-0",
+        "key": "关注::Following",
+        "zh": "关注",
+        "pinyin": "guān zhù",
+        "en": "Following",
+        "box": [
+          3.0,
+          6.2,
+          10.0,
+          2.4
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-1",
+        "key": "附近::Nearby",
+        "zh": "附近",
+        "pinyin": "fù jìn",
+        "en": "Nearby",
+        "box": [
+          32.0,
+          6.2,
+          10.0,
+          2.4
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-2",
+        "key": "热点::Trending",
+        "zh": "热点",
+        "pinyin": "rè diǎn",
+        "en": "Trending",
+        "box": [
+          45.0,
+          6.2,
+          10.0,
+          2.4
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-3",
+        "key": "搜索::Search",
+        "zh": "搜索",
+        "pinyin": "sōu suǒ",
+        "en": "Search",
+        "box": [
+          85.0,
+          11.0,
+          9.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-4",
+        "key": "甜点::Desserts",
+        "zh": "甜点",
+        "pinyin": "tián diǎn",
+        "en": "Desserts",
+        "box": [
+          14.0,
+          11.0,
+          9.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-5",
+        "key": "美食::Food & dining",
+        "zh": "美食",
+        "pinyin": "měi shí",
+        "en": "Food & dining",
+        "box": [
+          7.0,
+          21.2,
+          8.0,
+          2.1
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-6",
+        "key": "休闲玩乐::Leisure & entertainment",
+        "zh": "休闲玩乐",
+        "pinyin": "xiū xián wán lè",
+        "en": "Leisure & entertainment",
+        "box": [
+          23.0,
+          21.2,
+          15.0,
+          2.1
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-7",
+        "key": "酒店民宿::Hotels & guesthouses",
+        "zh": "酒店民宿",
+        "pinyin": "jiǔ diàn mín sù",
+        "en": "Hotels & guesthouses",
+        "box": [
+          43.0,
+          21.2,
+          15.0,
+          2.1
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-8",
+        "key": "景点游玩::Attractions & sightseeing",
+        "zh": "景点游玩",
+        "pinyin": "jǐng diǎn yóu wán",
+        "en": "Attractions & sightseeing",
+        "box": [
+          62.0,
+          21.2,
+          15.0,
+          2.1
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-9",
+        "key": "医学美容::Medical beauty treatments",
+        "zh": "医学美容",
+        "pinyin": "yī xué měi róng",
+        "en": "Medical beauty treatments",
+        "box": [
+          4.0,
+          29.7,
+          15.0,
+          2.1
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-10",
+        "key": "特价团::Special group deals",
+        "zh": "特价团",
+        "pinyin": "tè jià tuán",
+        "en": "Special group deals",
+        "box": [
+          25.0,
+          29.7,
+          11.0,
+          2.1
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-11",
+        "key": "按摩足疗::Massage & foot treatments",
+        "zh": "按摩足疗",
+        "pinyin": "àn mó zú liáo",
+        "en": "Massage & foot treatments",
+        "box": [
+          43.0,
+          29.7,
+          15.0,
+          2.1
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-12",
+        "key": "丽人美发::Beauty & hair salons",
+        "zh": "丽人美发",
+        "pinyin": "lì rén měi fà",
+        "en": "Beauty & hair salons",
+        "box": [
+          62.0,
+          29.7,
+          15.0,
+          2.1
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-13",
+        "key": "电影演出::Movies & performances",
+        "zh": "电影演出",
+        "pinyin": "diàn yǐng yǎn chū",
+        "en": "Movies & performances",
+        "box": [
+          82.0,
+          29.7,
+          15.0,
+          2.1
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-14",
+        "key": "免费试::Try for free",
+        "zh": "免费试",
+        "pinyin": "miǎn fèi shì",
+        "en": "Try for free",
+        "box": [
+          53.0,
+          34.9,
+          11.0,
+          2.1
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-15",
+        "key": "首页::Home",
+        "zh": "首页",
+        "pinyin": "shǒu yè",
+        "en": "Home",
+        "box": [
+          6.0,
+          94.0,
+          10.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-16",
+        "key": "地图::Map",
+        "zh": "地图",
+        "pinyin": "dì tú",
+        "en": "Map",
+        "box": [
+          25.0,
+          94.0,
+          10.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-17",
+        "key": "打卡::Check in",
+        "zh": "打卡",
+        "pinyin": "dǎ kǎ",
+        "en": "Check in",
+        "box": [
+          45.0,
+          94.0,
+          11.0,
+          2.5
+        ],
+        "note": "Record your visit to a place.",
+        "action": true
+      },
+      {
+        "id": "discover-18",
+        "key": "消息::Messages",
+        "zh": "消息",
+        "pinyin": "xiāo xi",
+        "en": "Messages",
+        "box": [
+          65.0,
+          94.0,
+          10.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "discover-19",
+        "key": "我的::My account",
+        "zh": "我的",
+        "pinyin": "wǒ de",
+        "en": "My account",
+        "box": [
+          84.0,
+          94.0,
+          10.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      }
+    ]
+  },
+  {
+    "id": "profile",
+    "file": "Screenshot_2026-12-08-09-37-32-74_3682dd3b48a02e39bdbe15157844c420.jpg",
+    "app": "Dianping",
+    "title": "Your account",
+    "description": "Orders, favorites, and your personal profile.",
+    "regions": [
+      {
+        "id": "profile-0",
+        "key": "设置背景::Set background",
+        "zh": "设置背景",
+        "pinyin": "shè zhì bèi jǐng",
+        "en": "Set background",
+        "box": [
+          57.0,
+          6.8,
+          14.0,
+          2.1
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-1",
+        "key": "编辑资料::Edit profile",
+        "zh": "编辑资料",
+        "pinyin": "biān jí zī liào",
+        "en": "Edit profile",
+        "box": [
+          78.0,
+          19.8,
+          15.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-2",
+        "key": "粉丝::Followers",
+        "zh": "粉丝",
+        "pinyin": "fěn sī",
+        "en": "Followers",
+        "box": [
+          10.0,
+          30.8,
+          8.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-3",
+        "key": "关注::Following",
+        "zh": "关注",
+        "pinyin": "guān zhù",
+        "en": "Following",
+        "box": [
+          25.0,
+          30.8,
+          8.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-4",
+        "key": "获赞::Likes received",
+        "zh": "获赞",
+        "pinyin": "huò zàn",
+        "en": "Likes received",
+        "box": [
+          40.0,
+          30.8,
+          8.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-5",
+        "key": "我的足迹::Places I have visited",
+        "zh": "我的足迹",
+        "pinyin": "wǒ de zú jì",
+        "en": "Places I have visited",
+        "box": [
+          9.0,
+          34.8,
+          17.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-6",
+        "key": "打卡::Check in",
+        "zh": "打卡",
+        "pinyin": "dǎ kǎ",
+        "en": "Check in",
+        "box": [
+          42.0,
+          34.8,
+          8.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-7",
+        "key": "口味档案::Taste profile",
+        "zh": "口味档案",
+        "pinyin": "kǒu wèi dàng àn",
+        "en": "Taste profile",
+        "box": [
+          69.0,
+          34.8,
+          16.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-8",
+        "key": "订单::Orders",
+        "zh": "订单",
+        "pinyin": "dìng dān",
+        "en": "Orders",
+        "box": [
+          12.0,
+          50.8,
+          9.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-9",
+        "key": "收藏::Favorites",
+        "zh": "收藏",
+        "pinyin": "shōu cáng",
+        "en": "Favorites",
+        "box": [
+          28.0,
+          50.8,
+          9.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-10",
+        "key": "待评价::Awaiting review",
+        "zh": "待评价",
+        "pinyin": "dài píng jià",
+        "en": "Awaiting review",
+        "box": [
+          44.0,
+          50.8,
+          12.0,
+          2.0
+        ],
+        "note": "Places or purchases you have not reviewed yet.",
+        "action": true
+      },
+      {
+        "id": "profile-11",
+        "key": "最近浏览::Recently viewed",
+        "zh": "最近浏览",
+        "pinyin": "zuì jìn liú lǎn",
+        "en": "Recently viewed",
+        "box": [
+          62.0,
+          50.8,
+          16.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-12",
+        "key": "卡券::Cards & coupons",
+        "zh": "卡券",
+        "pinyin": "kǎ quàn",
+        "en": "Cards & coupons",
+        "box": [
+          83.0,
+          50.8,
+          10.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-13",
+        "key": "发笔记::Publish a post",
+        "zh": "发笔记",
+        "pinyin": "fā bǐ jì",
+        "en": "Publish a post",
+        "box": [
+          80.0,
+          59.0,
+          12.0,
+          2.3
+        ],
+        "note": "笔记 literally means notes; here it means a social post.",
+        "action": true
+      },
+      {
+        "id": "profile-14",
+        "key": "动态::Activity feed",
+        "zh": "动态",
+        "pinyin": "dòng tài",
+        "en": "Activity feed",
+        "box": [
+          5.0,
+          66.4,
+          10.0,
+          2.6
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-15",
+        "key": "笔记::Posts",
+        "zh": "笔记",
+        "pinyin": "bǐ jì",
+        "en": "Posts",
+        "box": [
+          23.0,
+          66.4,
+          10.0,
+          2.6
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-16",
+        "key": "评价::Reviews",
+        "zh": "评价",
+        "pinyin": "píng jià",
+        "en": "Reviews",
+        "box": [
+          41.0,
+          66.4,
+          10.0,
+          2.6
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-17",
+        "key": "相册::Photo album",
+        "zh": "相册",
+        "pinyin": "xiàng cè",
+        "en": "Photo album",
+        "box": [
+          72.0,
+          66.8,
+          8.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-18",
+        "key": "搜索::Search",
+        "zh": "搜索",
+        "pinyin": "sōu suǒ",
+        "en": "Search",
+        "box": [
+          87.0,
+          66.8,
+          9.0,
+          2.0
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "profile-19",
+        "key": "去评价::Write a review",
+        "zh": "去评价",
+        "pinyin": "qù píng jià",
+        "en": "Write a review",
+        "box": [
+          78.0,
+          73.4,
+          13.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      }
+    ]
+  },
+  {
+    "id": "location",
+    "file": "Screenshot_2026-12-08-09-37-54-83_3682dd3b48a02e39bdbe15157844c420.jpg",
+    "app": "Dianping",
+    "title": "Narrow the location",
+    "description": "Choose an area and browse nearby businesses.",
+    "regions": [
+      {
+        "id": "location-0",
+        "key": "全部::All",
+        "zh": "全部",
+        "pinyin": "quán bù",
+        "en": "All",
+        "box": [
+          4.0,
+          12.0,
+          10.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "location-1",
+        "key": "商户::Businesses",
+        "zh": "商户",
+        "pinyin": "shāng hù",
+        "en": "Businesses",
+        "box": [
+          21.0,
+          12.0,
+          10.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "location-2",
+        "key": "团购::Group-buy deals",
+        "zh": "团购",
+        "pinyin": "tuán gòu",
+        "en": "Group-buy deals",
+        "box": [
+          37.0,
+          12.0,
+          10.0,
+          2.5
+        ],
+        "note": "Discount packages purchased through the app; often usable individually.",
+        "action": true
+      },
+      {
+        "id": "location-3",
+        "key": "外卖::Delivery",
+        "zh": "外卖",
+        "pinyin": "wài mài",
+        "en": "Delivery",
+        "box": [
+          54.0,
+          12.0,
+          10.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "location-4",
+        "key": "全城::Whole city",
+        "zh": "全城",
+        "pinyin": "quán chéng",
+        "en": "Whole city",
+        "box": [
+          10.0,
+          19.0,
+          9.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "location-5",
+        "key": "排序::Sort",
+        "zh": "排序",
+        "pinyin": "pái xù",
+        "en": "Sort",
+        "box": [
+          28.0,
+          19.0,
+          9.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "location-6",
+        "key": "上榜商家::Ranked businesses",
+        "zh": "上榜商家",
+        "pinyin": "shàng bǎng shāng jiā",
+        "en": "Ranked businesses",
+        "box": [
+          45.0,
+          19.0,
+          15.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "location-7",
+        "key": "附近咖啡店::Nearby coffee shops",
+        "zh": "附近咖啡店",
+        "pinyin": "fù jìn kā fēi diàn",
+        "en": "Nearby coffee shops",
+        "box": [
+          66.0,
+          19.0,
+          18.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "location-8",
+        "key": "指定地点::Choose a location",
+        "zh": "指定地点",
+        "pinyin": "zhǐ dìng dì diǎn",
+        "en": "Choose a location",
+        "box": [
+          78.0,
+          25.3,
+          17.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "location-9",
+        "key": "热门::Popular",
+        "zh": "热门",
+        "pinyin": "rè mén",
+        "en": "Popular",
+        "box": [
+          5.0,
+          30.5,
+          9.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "location-10",
+        "key": "我的附近::Near me",
+        "zh": "我的附近",
+        "pinyin": "wǒ de fù jìn",
+        "en": "Near me",
+        "box": [
+          29.0,
+          30.5,
+          16.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "location-11",
+        "key": "商区::Commercial areas",
+        "zh": "商区",
+        "pinyin": "shāng qū",
+        "en": "Commercial areas",
+        "box": [
+          5.0,
+          35.6,
+          10.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "location-12",
+        "key": "行政区::Administrative districts",
+        "zh": "行政区",
+        "pinyin": "xíng zhèng qū",
+        "en": "Administrative districts",
+        "box": [
+          5.0,
+          40.7,
+          15.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "location-13",
+        "key": "地铁::Metro",
+        "zh": "地铁",
+        "pinyin": "dì tiě",
+        "en": "Metro",
+        "box": [
+          5.0,
+          45.6,
+          10.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "location-14",
+        "key": "商场::Shopping malls",
+        "zh": "商场",
+        "pinyin": "shāng chǎng",
+        "en": "Shopping malls",
+        "box": [
+          5.0,
+          50.6,
+          10.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      }
+    ]
+  },
+  {
+    "id": "sort",
+    "file": "Screenshot_2026-12-08-09-37-57-63_3682dd3b48a02e39bdbe15157844c420.jpg",
+    "app": "Dianping",
+    "title": "Sort the results",
+    "description": "A useful set of phrases you will see everywhere.",
+    "regions": [
+      {
+        "id": "sort-0",
+        "key": "智能排序::Smart sorting",
+        "zh": "智能排序",
+        "pinyin": "zhì néng pái xù",
+        "en": "Smart sorting",
+        "box": [
+          5.0,
+          24.7,
+          17.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "sort-1",
+        "key": "距离优先::Nearest first",
+        "zh": "距离优先",
+        "pinyin": "jù lí yōu xiān",
+        "en": "Nearest first",
+        "box": [
+          5.0,
+          30.0,
+          17.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "sort-2",
+        "key": "人气优先::Most popular first",
+        "zh": "人气优先",
+        "pinyin": "rén qì yōu xiān",
+        "en": "Most popular first",
+        "box": [
+          5.0,
+          35.0,
+          17.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "sort-3",
+        "key": "好评优先::Best reviewed first",
+        "zh": "好评优先",
+        "pinyin": "hǎo píng yōu xiān",
+        "en": "Best reviewed first",
+        "box": [
+          5.0,
+          40.0,
+          17.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "sort-4",
+        "key": "低价优先::Lowest price first",
+        "zh": "低价优先",
+        "pinyin": "dī jià yōu xiān",
+        "en": "Lowest price first",
+        "box": [
+          5.0,
+          45.1,
+          17.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "sort-5",
+        "key": "高价优先::Highest price first",
+        "zh": "高价优先",
+        "pinyin": "gāo jià yōu xiān",
+        "en": "Highest price first",
+        "box": [
+          5.0,
+          50.2,
+          17.0,
+          2.5
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "sort-6",
+        "key": "查看更多::View more",
+        "zh": "查看更多",
+        "pinyin": "chá kàn gèng duō",
+        "en": "View more",
+        "box": [
+          80.0,
+          72.7,
+          15.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      }
+    ]
+  },
+  {
+    "id": "filters",
+    "file": "Screenshot_2026-12-08-09-38-08-48_3682dd3b48a02e39bdbe15157844c420.jpg",
+    "app": "Dianping",
+    "title": "Refine your search",
+    "description": "Ratings, facilities, and useful filter controls.",
+    "regions": [
+      {
+        "id": "filters-0",
+        "key": "户外露台::Outdoor terrace",
+        "zh": "户外露台",
+        "pinyin": "hù wài lù tái",
+        "en": "Outdoor terrace",
+        "box": [
+          65.0,
+          19.0,
+          16.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "filters-1",
+        "key": "商户品质::Business quality",
+        "zh": "商户品质",
+        "pinyin": "shāng hù pǐn zhì",
+        "en": "Business quality",
+        "box": [
+          4.0,
+          24.7,
+          16.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "filters-2",
+        "key": "商户评分::Business rating",
+        "zh": "商户评分",
+        "pinyin": "shāng hù píng fēn",
+        "en": "Business rating",
+        "box": [
+          4.0,
+          29.5,
+          16.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "filters-3",
+        "key": "收录年限::Years listed",
+        "zh": "收录年限",
+        "pinyin": "shōu lù nián xiàn",
+        "en": "Years listed",
+        "box": [
+          4.0,
+          34.6,
+          16.0,
+          2.3
+        ],
+        "note": "How long a business has been listed on the platform.",
+        "action": true
+      },
+      {
+        "id": "filters-4",
+        "key": "优惠::Special offers",
+        "zh": "优惠",
+        "pinyin": "yōu huì",
+        "en": "Special offers",
+        "box": [
+          4.0,
+          39.7,
+          9.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "filters-5",
+        "key": "服务::Services",
+        "zh": "服务",
+        "pinyin": "fú wù",
+        "en": "Services",
+        "box": [
+          4.0,
+          44.8,
+          9.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "filters-6",
+        "key": "营业时间::Opening hours",
+        "zh": "营业时间",
+        "pinyin": "yíng yè shí jiān",
+        "en": "Opening hours",
+        "box": [
+          4.0,
+          49.8,
+          16.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "filters-7",
+        "key": "排队桌数::Number of parties waiting",
+        "zh": "排队桌数",
+        "pinyin": "pái duì zhuō shù",
+        "en": "Number of parties waiting",
+        "box": [
+          4.0,
+          54.9,
+          16.0,
+          2.3
+        ],
+        "note": "桌 counts dining parties or tables in the queue.",
+        "action": true
+      },
+      {
+        "id": "filters-8",
+        "key": "价格区间::Price range",
+        "zh": "价格区间",
+        "pinyin": "jià gé qū jiān",
+        "en": "Price range",
+        "box": [
+          4.0,
+          59.9,
+          16.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "filters-9",
+        "key": "设施::Facilities",
+        "zh": "设施",
+        "pinyin": "shè shī",
+        "en": "Facilities",
+        "box": [
+          4.0,
+          64.9,
+          9.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "filters-10",
+        "key": "用餐场景::Dining occasion",
+        "zh": "用餐场景",
+        "pinyin": "yòng cān chǎng jǐng",
+        "en": "Dining occasion",
+        "box": [
+          4.0,
+          70.0,
+          16.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "filters-11",
+        "key": "当地人推荐::Recommended by locals",
+        "zh": "当地人推荐",
+        "pinyin": "dāng dì rén tuī jiàn",
+        "en": "Recommended by locals",
+        "box": [
+          30.0,
+          35.6,
+          18.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "filters-12",
+        "key": "上榜餐厅::Ranked restaurants",
+        "zh": "上榜餐厅",
+        "pinyin": "shàng bǎng cān tīng",
+        "en": "Ranked restaurants",
+        "box": [
+          55.0,
+          35.6,
+          14.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "filters-13",
+        "key": "连锁商户::Chain businesses",
+        "zh": "连锁商户",
+        "pinyin": "lián suǒ shāng hù",
+        "en": "Chain businesses",
+        "box": [
+          78.0,
+          35.6,
+          15.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "filters-14",
+        "key": "重置::Reset",
+        "zh": "重置",
+        "pinyin": "chóng zhì",
+        "en": "Reset",
+        "box": [
+          21.0,
+          77.4,
+          11.0,
+          2.6
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "filters-15",
+        "key": "确定::Confirm",
+        "zh": "确定",
+        "pinyin": "què dìng",
+        "en": "Confirm",
+        "box": [
+          69.0,
+          77.4,
+          11.0,
+          2.6
+        ],
+        "note": "",
+        "action": true
+      }
+    ]
+  },
+  {
+    "id": "services",
+    "file": "Screenshot_2026-12-08-09-38-19-64_3682dd3b48a02e39bdbe15157844c420.jpg",
+    "app": "Dianping",
+    "title": "Dining services",
+    "description": "Book a table, join a queue, and check opening hours.",
+    "regions": [
+      {
+        "id": "services-0",
+        "key": "神券商家::Special-coupon businesses",
+        "zh": "神券商家",
+        "pinyin": "shén quàn shāng jiā",
+        "en": "Special-coupon businesses",
+        "box": [
+          31.0,
+          28.0,
+          16.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "services-1",
+        "key": "买单::Pay the bill",
+        "zh": "买单",
+        "pinyin": "mǎi dān",
+        "en": "Pay the bill",
+        "box": [
+          59.0,
+          28.0,
+          8.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "services-2",
+        "key": "团购::Group-buy deals",
+        "zh": "团购",
+        "pinyin": "tuán gòu",
+        "en": "Group-buy deals",
+        "box": [
+          82.0,
+          28.0,
+          9.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "services-3",
+        "key": "促销::Promotions",
+        "zh": "促销",
+        "pinyin": "cù xiāo",
+        "en": "Promotions",
+        "box": [
+          35.0,
+          34.0,
+          8.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "services-4",
+        "key": "在线订座::Reserve a table online",
+        "zh": "在线订座",
+        "pinyin": "zài xiàn dìng zuò",
+        "en": "Reserve a table online",
+        "box": [
+          31.0,
+          45.9,
+          16.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "services-5",
+        "key": "在线排队::Join the queue online",
+        "zh": "在线排队",
+        "pinyin": "zài xiàn pái duì",
+        "en": "Join the queue online",
+        "box": [
+          54.0,
+          45.9,
+          16.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "services-6",
+        "key": "可外卖::Delivery available",
+        "zh": "可外卖",
+        "pinyin": "kě wài mài",
+        "en": "Delivery available",
+        "box": [
+          80.0,
+          45.9,
+          12.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "services-7",
+        "key": "24小时营业::Open 24 hours",
+        "zh": "24小时营业",
+        "pinyin": "èr shí sì xiǎo shí yíng yè",
+        "en": "Open 24 hours",
+        "box": [
+          30.0,
+          68.7,
+          19.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "services-8",
+        "key": "营业中::Open now",
+        "zh": "营业中",
+        "pinyin": "yíng yè zhōng",
+        "en": "Open now",
+        "box": [
+          57.0,
+          68.7,
+          13.0,
+          2.3
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "services-9",
+        "key": "更多::More",
+        "zh": "更多",
+        "pinyin": "gèng duō",
+        "en": "More",
+        "box": [
+          4.0,
+          70.8,
+          9.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "services-10",
+        "key": "重置::Reset",
+        "zh": "重置",
+        "pinyin": "chóng zhì",
+        "en": "Reset",
+        "box": [
+          21.0,
+          77.4,
+          11.0,
+          2.6
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "services-11",
+        "key": "确定::Confirm",
+        "zh": "确定",
+        "pinyin": "què dìng",
+        "en": "Confirm",
+        "box": [
+          69.0,
+          77.4,
+          11.0,
+          2.6
+        ],
+        "note": "",
+        "action": true
+      }
+    ]
+  },
+  {
+    "id": "facilities",
+    "file": "Screenshot_2026-12-08-09-38-23-88_3682dd3b48a02e39bdbe15157844c420.jpg",
+    "app": "Dianping",
+    "title": "Find the right table",
+    "description": "Queue lengths, budgets, and restaurant facilities.",
+    "regions": [
+      {
+        "id": "facilities-0",
+        "key": "当前不排队::No queue right now",
+        "zh": "当前不排队",
+        "pinyin": "dāng qián bù pái duì",
+        "en": "No queue right now",
+        "box": [
+          30.0,
+          30.1,
+          18.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "facilities-1",
+        "key": "排队5桌内::At most 5 parties waiting",
+        "zh": "排队5桌内",
+        "pinyin": "pái duì wǔ zhuō nèi",
+        "en": "At most 5 parties waiting",
+        "box": [
+          54.0,
+          30.1,
+          17.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "facilities-2",
+        "key": "排队10桌内::At most 10 parties waiting",
+        "zh": "排队10桌内",
+        "pinyin": "pái duì shí zhuō nèi",
+        "en": "At most 10 parties waiting",
+        "box": [
+          76.0,
+          30.1,
+          20.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "facilities-3",
+        "key": "排队20桌内::At most 20 parties waiting",
+        "zh": "排队20桌内",
+        "pinyin": "pái duì èr shí zhuō nèi",
+        "en": "At most 20 parties waiting",
+        "box": [
+          29.0,
+          36.1,
+          20.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "facilities-4",
+        "key": "50以下::50 yuan or less",
+        "zh": "50以下",
+        "pinyin": "wǔ shí yǐ xià",
+        "en": "50 yuan or less",
+        "box": [
+          33.0,
+          46.8,
+          13.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "facilities-5",
+        "key": "300以上::300 yuan or more",
+        "zh": "300以上",
+        "pinyin": "sān bǎi yǐ shàng",
+        "en": "300 yuan or more",
+        "box": [
+          56.0,
+          52.8,
+          14.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "facilities-6",
+        "key": "有大桌::Large tables available",
+        "zh": "有大桌",
+        "pinyin": "yǒu dà zhuō",
+        "en": "Large tables available",
+        "box": [
+          34.0,
+          63.7,
+          12.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "facilities-7",
+        "key": "有包厢::Private rooms available",
+        "zh": "有包厢",
+        "pinyin": "yǒu bāo xiāng",
+        "en": "Private rooms available",
+        "box": [
+          57.0,
+          63.7,
+          12.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "facilities-8",
+        "key": "双人包厢::Private room for two",
+        "zh": "双人包厢",
+        "pinyin": "shuāng rén bāo xiāng",
+        "en": "Private room for two",
+        "box": [
+          79.0,
+          63.7,
+          15.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "facilities-9",
+        "key": "可停车::Parking available",
+        "zh": "可停车",
+        "pinyin": "kě tíng chē",
+        "en": "Parking available",
+        "box": [
+          57.0,
+          69.7,
+          12.0,
+          2.2
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "facilities-10",
+        "key": "重置::Reset",
+        "zh": "重置",
+        "pinyin": "chóng zhì",
+        "en": "Reset",
+        "box": [
+          21.0,
+          77.4,
+          11.0,
+          2.6
+        ],
+        "note": "",
+        "action": true
+      },
+      {
+        "id": "facilities-11",
+        "key": "确定::Confirm",
+        "zh": "确定",
+        "pinyin": "què dìng",
+        "en": "Confirm",
+        "box": [
+          69.0,
+          77.4,
+          11.0,
+          2.6
+        ],
+        "note": "",
+        "action": true
+      }
+    ]
+  }
+]
