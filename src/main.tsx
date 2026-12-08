@@ -8,7 +8,7 @@ import './style.css';
 const screens = data as Screen[];
 const screenIds = new Set(screens.map(s => s.id));
 const apps = [...new Set(screens.map(s => s.app))];
-const appNames: Record<string, string> = { Amap: '高德地图', Dianping: '大众点评', '12306': '铁路 12306', ColorOS: '手机设置', Phone: '联系人', Photos: '相册', Camera: '相机', Taobao: '淘宝', Meituan: '美团', Douyin: '抖音', 'China Mobile': '中国移动', Ctrip: '携程', Didi: '滴滴出行', Doubao: '豆包', Xiaoyuzhou: '小宇宙', Dingdong: '叮咚买菜' };
+const appNames: Record<string, string> = { Amap: '高德地图', Dianping: '大众点评', '12306': '铁路 12306', ColorOS: '手机设置', Phone: '联系人', Photos: '相册', Camera: '相机', Taobao: '淘宝', Meituan: '美团', Xiaohongshu: '小红书', 'China Mobile': '中国移动', Ctrip: '携程', Didi: '滴滴出行', Doubao: '豆包', Xiaoyuzhou: '小宇宙', Dingdong: '叮咚买菜' };
 const all = screens.flatMap(screen => screen.regions.map(region => ({ screen, region })));
 const uniqueCount = new Set(all.map(i => i.region.key)).size;
 const imageUrl = (s: Screen) => `${import.meta.env.BASE_URL}screenshots/${s.file}`;
@@ -26,7 +26,7 @@ function App() {
   const [page, setPage] = useState<'explore'|'practice'|'progress'>('explore');
   const [screenId, setScreenId] = useState('sort');
   const screen = screens.find(s => s.id === screenId)!;
-  const [selected, setSelected] = useState<Region>(screen.regions[0]);
+  const [selected, setSelected] = useState<Region>(screen.regions.find(r=>r.category==='interface') ?? screen.regions[0]);
   const [search,setSearch] = useState('');
   const [reviewCategory,setReviewCategory] = useState<Category|'all'>('interface');
   const [practiceCategory,setPracticeCategory] = useState<Category|'everyday'|'all'>('everyday');
@@ -60,7 +60,7 @@ function App() {
   const pool = all.filter(i => scope === 'all' || i.screen.app === scope || i.screen.id === scope);
   const orderedScreen = screens.find(s => s.id === scope) ?? screens[0];
   const practicePool = pool.filter(i => practiceCategory === 'all' || (practiceCategory === 'everyday' ? i.region.category !== 'detail' : i.region.category === practiceCategory));
-  const available = mode === 'ordered' ? orderedScreen.regions.filter(r => !orderedHighPriority || r.category !== 'detail').length : new Set(eligible(practicePool,progress,filter).map(i => i.region.key)).size;
+  const available = mode === 'ordered' ? makeOrderedSession(orderedScreen, orderedHighPriority).length : new Set(eligible(practicePool,progress,filter).map(i => i.region.key)).size;
   const reviewRegions = screen.regions.filter(r => reviewCategory === 'all' || r.category === reviewCategory);
   const searchedReviewRegions = reviewRegions.filter(r => `${r.zh} ${r.pinyin} ${r.en}`.toLowerCase().includes(search.toLowerCase()));
   useEffect(() => { try { localStorage.setItem(STORAGE,JSON.stringify(progress)); setStorageError(false); } catch { setStorageError(true); } },[progress]);
@@ -78,7 +78,7 @@ function App() {
       requestAnimationFrame(() => revealTarget('.hotspot.active'));
     }
   },[page,current,mode,finished]);
-  function chooseScreen(id:string) { const next=screens.find(s=>s.id===id)!; setScreenId(id); setSelected(next.regions[0]); setSearch(''); setZoom(false); }
+  function chooseScreen(id:string) { const next=screens.find(s=>s.id===id)!; setScreenId(id); setSelected(next.regions.find(r=>reviewCategory==='all'||r.category===reviewCategory) ?? next.regions[0]); setSearch(''); setZoom(false); }
   function selectRegion(r:Region, fromList=false) {
     setSelected(r);
     if (fromList) requestAnimationFrame(()=>revealTarget(`[data-region="${r.id}"]`));
@@ -128,7 +128,7 @@ function App() {
       <div className="page-heading"><div><p className="eyebrow">YOUR EVERYDAY CHINESE, DECODED</p><h1>A little more familiar.<span>One screen at a time.</span></h1><p>Learn the words that help you find your way.</p></div><button className="primary" onClick={()=>{setScope(screen.id);navigate('practice');}}>Practice this screen</button></div>
       <div className="workspace">
         <aside className="library panel"><div className="panel-heading"><h2>Your screens</h2><span className="count">{screens.length}</span></div>
-          {apps.map(app=><section key={app}><h3 className="group-label">{appNames[app] ?? app} <span>{app}</span></h3>{screens.filter(s=>s.app===app).map(s=><button key={s.id} className={`screen-item ${s.id===screenId?'selected':''}`} onClick={()=>chooseScreen(s.id)}><img src={imageUrl(s)} alt=""/><span><strong>{s.title}</strong><small>{s.regions.length} phrases</small></span>{s.id===screenId&&<span className="selected-mark">●</span>}</button>)}</section>)}
+          {apps.map(app=><section key={app}><h3 className="group-label">{appNames[app] ?? app} <span>{app}</span></h3>{screens.filter(s=>s.app===app).map(s=><button key={s.id} data-screen-id={s.id} className={`screen-item ${s.id===screenId?'selected':''}`} onClick={()=>chooseScreen(s.id)}><img src={imageUrl(s)} alt=""/><span><strong>{s.title}</strong><small>{s.regions.length} phrases</small></span>{s.id===screenId&&<span className="selected-mark">●</span>}</button>)}</section>)}
           <p className="library-note">Real screens.<br/>Real-life confidence.</p>
         </aside>
         <section className="viewer panel"><div className="viewer-heading"><div><span className="app-pill">{screen.app}</span><h2>{screen.title}</h2></div><button className="quiet" onClick={()=>setZoom(!zoom)} aria-pressed={zoom}>{zoom?'Fit screen':'Zoom in'}</button></div>
@@ -146,7 +146,7 @@ function App() {
       <div className="page-heading"><div><p className="eyebrow">A SMALL PRACTICE, A USEFUL SKILL</p><h1>Make yourself at home.</h1><p>Build confidence with the interfaces you actually use.</p></div></div>
       <div className="setup-layout"><section className="panel setup"><h2>How would you like to practice?</h2><div className="mode-options">
         <button className={`mode-card ${mode==='meaning'?'selected':''}`} onClick={()=>setMode('meaning')} aria-pressed={mode==='meaning'}><span className="mode-icon">译</span><strong>Guess the meaning</strong><p>A highlighted phrase. Four possible meanings. Find the right one.</p><span className="mode-tag">RECOGNIZE & REMEMBER</span></button>
-        <button className={`mode-card ${mode==='ordered'?'selected':''}`} onClick={()=>{setMode('ordered');if(!screens.some(s=>s.id===scope))setScope(screens.find(s=>s.app===scope)?.id??screens[0].id);}} aria-pressed={mode==='ordered'}><span className="mode-icon">↘</span><strong>Study one screen in order</strong><p>Choose one screenshot and answer every question from top to bottom, left to right.</p><span className="mode-tag">ONE SCREEN · EVERY PHRASE</span></button>
+        <button className={`mode-card ${mode==='ordered'?'selected':''}`} onClick={()=>{setMode('ordered');if(!screens.some(s=>s.id===scope))setScope(screens.find(s=>s.app===scope)?.id??screens[0].id);}} aria-pressed={mode==='ordered'}><span className="mode-icon">↘</span><strong>Study one screen in order</strong><p>Review each distinct phrase once, from top to bottom and left to right.</p><span className="mode-tag">ONE SCREEN · EVERY PHRASE</span></button>
         <button className={`mode-card ${mode==='find'?'selected':''}`} onClick={()=>setMode('find')} aria-pressed={mode==='find'}><span className="mode-icon">◎</span><strong>Find the button</strong><p>Read an English prompt, then tap the matching Chinese on the screen.</p><span className="mode-tag">PUT IT INTO PRACTICE</span></button></div>
         <div className="settings-grid"><label>{mode==='ordered'?'Choose screenshot':'Practice from'}<select value={scope} onChange={e=>setScope(e.target.value)}>{mode!=='ordered'&&<><option value="all">All screenshots</option><optgroup label="Apps">{apps.map(app=><option key={app} value={app}>{appNames[app] ?? app} ({app})</option>)}</optgroup></>}<optgroup label="Screenshots">{screens.map(s=>{const vocabularyCount=new Set(s.regions.map(r=>r.key)).size;const correctlyGuessed=new Set(s.regions.filter(r=>screenReviews[s.id]?.includes(r.key)).map(r=>r.key)).size;return <option key={s.id} value={s.id}>{s.app} · {s.title}{mode==='ordered'?` — ${correctlyGuessed}/${vocabularyCount} guessed correctly`:''}</option>;})}</optgroup></select></label>
         {mode==='ordered'&&<label className="toggle settings-toggle"><input type="checkbox" checked={orderedHighPriority} onChange={e=>setOrderedHighPriority(e.target.checked)}/> Higher priority phrases only</label>}

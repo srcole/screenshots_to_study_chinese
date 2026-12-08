@@ -20,10 +20,28 @@ export function makeSession(items: Item[], progress: Progress, filter: Filter, c
   return [...unique.values()].map(item => ({item, rank: -Math.log(Math.max(Math.random(), .000001)) / ((progress[item.region.key]?.misses && progress[item.region.key].streak < 2) ? 3 : 1)})).sort((a,b) => a.rank - b.rank).slice(0, count).map(x => x.item);
 }
 export function makeOrderedSession(screen: Screen, higherPriorityOnly = false): Item[] {
-  return screen.regions
+  const regions = screen.regions
     .filter(region => !higherPriorityOnly || region.category !== 'detail')
-    .sort((a, b) => a.box[1] - b.box[1] || a.box[0] - b.box[0])
-    .map(region => ({screen, region}));
+    .sort((a, b) => a.box[1] - b.box[1] || a.box[0] - b.box[0]);
+  // Small differences in font height or annotation position should not reverse
+  // the left-to-right order of labels on the same line.
+  const rows: Region[][] = [];
+  for (const region of regions) {
+    const row = rows.find(row => {
+      const first = row[0];
+      return Math.abs(region.box[1] + region.box[3] / 2 - first.box[1] - first.box[3] / 2)
+        <= Math.min(region.box[3], first.box[3]) / 2;
+    });
+    if (row) row.push(region); else rows.push([region]);
+  }
+  const seen = new Set<string>();
+  return rows.flatMap(row => row.sort((a, b) => a.box[0] - b.box[0]))
+    .filter(region => {
+      // Keep every occurrence in Explore, but quiz each vocabulary item once.
+      if (seen.has(region.key)) return false;
+      seen.add(region.key);
+      return true;
+    }).map(region => ({screen, region}));
 }
 export function recordAnswer(progress: Progress, key: string, correct: boolean): Progress {
   const old = progress[key] ?? {seen:0, correct:0, misses:0, streak:0, last:0};
