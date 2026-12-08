@@ -1,6 +1,6 @@
 # Screenwise — Chinese in context
 
-Learn practical Chinese from screenshots of the apps you use. The starter collection contains 11 Amap and Dianping screens with 157 hand-curated phrase annotations.
+Learn practical Chinese from screenshots of the apps you use. The starter collection contains 11 Amap and Dianping screens with 372 hand-curated text regions across 335 distinct Chinese-English entries.
 
 ## Run locally
 
@@ -26,7 +26,7 @@ npm run preview
 - **Find the button:** tap the Chinese phrase matching an English prompt. Outlined regions are the possible answers; scroll or zoom when necessary.
 - **My progress:** see practiced phrases, accuracy, and phrases to revisit. A phrase becomes familiar after two consecutive correct answers. A later mistake returns it to the revisit pool.
 
-Practice sessions support app/screenshot selection, 5/10/20 questions, pinyin hints, and filters for unseen phrases or previous mistakes. Sessions contain unique phrases and may be shorter than requested if the selected pool is small. Mistakes are weighted more heavily in future sessions. Session results offer immediate retries.
+Practice sessions support app/screenshot selection, phrase-category selection, 5/10/20 questions, pinyin hints, and filters for unseen phrases or previous mistakes. Everyday interface and app phrases are the default; names and changing details are available by choice. Sessions contain unique phrases and may be shorter than requested if the selected pool is small. Mistakes are weighted more heavily in future sessions. Session results offer immediate retries.
 
 Progress is stored only in this browser under `screenwise-progress-v1`. It is not synced between devices. There are no accounts, API keys, or runtime external services. Clearing browser data removes progress. This is a curated starter collection; automatic screenshot import and OCR are not implemented.
 
@@ -40,11 +40,11 @@ Vite uses relative asset paths, so the app works under the repository subpath or
 
 ## Content and annotations
 
-`src/data.json` contains each screenshot and its regions. Each region has Chinese text, tone-marked pinyin, a contextual English translation, an optional note, and a bounding box `[left, top, width, height]` expressed as percentages of the full image. Phrase progress is shared by the combination of Chinese text and contextual translation, rather than the position of an occurrence.
+`src/data.json` contains each screenshot and its regions. Each region has Chinese text, tone-marked pinyin, contextual English, an optional note, a category, a confidence marker, and a bounding box `[left, top, width, height]` expressed as percentages of the full image. Phrase progress is shared by the combination of Chinese text and contextual translation, rather than the position of an occurrence.
 
 The collection focuses on interface language rather than proper names, addresses, user posts, or every word visible in a screenshot. Translations describe the interface context; for example, 我的 means “My account” in a navigation bar. Content is manually curated and can be corrected directly in the JSON.
 
-To add a screen, place a JPG in `public/screenshots/` and add its metadata and regions to `src/data.json`. The optional `scripts/create-data.py` reproduces the initial annotations from the original input files; rerunning it overwrites the JSON, so update it too if maintaining the generated dataset.
+To add a screen, place a JPG in `public/screenshots/` and add its metadata and regions to `src/data.json` using the checklist in [CATALOGUING.md](CATALOGUING.md).
 
 ## Verification
 

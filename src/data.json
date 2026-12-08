@@ -19,7 +19,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "map-1",
@@ -34,7 +36,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "map-2",
@@ -49,7 +53,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "map-3",
@@ -64,7 +70,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "map-4",
@@ -79,7 +87,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "map-5",
@@ -94,7 +104,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "map-6",
@@ -109,7 +121,9 @@
           2.3
         ],
         "note": "A ride with a driver already heading in your direction.",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "map-7",
@@ -124,7 +138,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "map-8",
@@ -139,7 +155,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "map-9",
@@ -154,7 +172,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "map-10",
@@ -169,7 +189,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "map-11",
@@ -184,7 +206,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "map-12",
@@ -199,7 +223,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "map-13",
@@ -214,7 +240,264 @@
           2.0
         ],
         "note": "Literally “mine”; a common label for your account area.",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "map-extra-14",
+        "key": "自己的位置::My location",
+        "zh": "自己的位置",
+        "pinyin": "zì jǐ de wèi zhì",
+        "en": "My location",
+        "box": [
+          43.0,
+          31.0,
+          18.0,
+          3.0
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "map-extra-15",
+        "key": "海潮望月城::Haichao Wangyue residential complex",
+        "zh": "海潮望月城",
+        "pinyin": "hǎi cháo wàng yuè chéng",
+        "en": "Haichao Wangyue residential complex",
+        "box": [
+          22.0,
+          7.0,
+          19.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "map-extra-16",
+        "key": "江明月朗园::Jiangming Yuelang residential complex",
+        "zh": "江明月朗园",
+        "pinyin": "jiāng míng yuè lǎng yuán",
+        "en": "Jiangming Yuelang residential complex",
+        "box": [
+          60.0,
+          7.0,
+          20.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "map-extra-17",
+        "key": "杭州1958::Hangzhou 1958",
+        "zh": "杭州1958",
+        "pinyin": "háng zhōu yī jiǔ wǔ bā",
+        "en": "Hangzhou 1958",
+        "box": [
+          34.0,
+          14.0,
+          17.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "map-extra-18",
+        "key": "去蝴蝶剧场（小百花…::Go to Butterfly Theater (Xiaobaihua…",
+        "zh": "去蝴蝶剧场（小百花…",
+        "pinyin": "qù hú dié jù chǎng (xiǎo bǎi huā yuè jù chǎng)",
+        "en": "Go to Butterfly Theater (Xiaobaihua…",
+        "box": [
+          30.0,
+          26.0,
+          35.0,
+          2.2
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "partial"
+      },
+      {
+        "id": "map-extra-19",
+        "key": "37分钟::37 minutes",
+        "zh": "37分钟",
+        "pinyin": "sān shí qī fēn zhōng",
+        "en": "37 minutes",
+        "box": [
+          32.0,
+          28.0,
+          8.0,
+          1.8
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "map-extra-20",
+        "key": "大通桥东::Datongqiao East",
+        "zh": "大通桥东",
+        "pinyin": "dà tōng qiáo dōng",
+        "en": "Datongqiao East",
+        "box": [
+          50.0,
+          43.0,
+          14.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "map-extra-21",
+        "key": "71路::Route 71",
+        "zh": "71路",
+        "pinyin": "qī shí yī lù",
+        "en": "Route 71",
+        "box": [
+          50.0,
+          45.0,
+          5.0,
+          1.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "map-extra-22",
+        "key": "6分钟·4站::6 minutes · 4 stops",
+        "zh": "6分钟·4站",
+        "pinyin": "liù fēn zhōng · sì zhàn",
+        "en": "6 minutes · 4 stops",
+        "box": [
+          50.0,
+          47.0,
+          13.0,
+          1.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "map-extra-23",
+        "key": "9℃::9°C",
+        "zh": "9℃",
+        "pinyin": "líng dǔ jiǔ",
+        "en": "9°C",
+        "box": [
+          8.0,
+          52.0,
+          5.0,
+          1.8
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "map-extra-24",
+        "key": "高德地图::Amap",
+        "zh": "高德地图",
+        "pinyin": "gāo dé dì tú",
+        "en": "Amap",
+        "box": [
+          20.0,
+          52.0,
+          14.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "map-extra-25",
+        "key": "杭州市::Hangzhou City",
+        "zh": "杭州市",
+        "pinyin": "háng zhōu shì",
+        "en": "Hangzhou City",
+        "box": [
+          9.0,
+          97.0,
+          12.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "map-extra-26",
+        "key": "3分钟上车::Pickup in 3 minutes",
+        "zh": "3分钟上车",
+        "pinyin": "sān fēn zhōng shàng chē",
+        "en": "Pickup in 3 minutes",
+        "box": [
+          8.0,
+          84.0,
+          16.0,
+          2.0
+        ],
+        "note": "上车 here means the driver will pick you up in about three minutes.",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "map-extra-27",
+        "key": "购套餐优惠63元::Save ¥63 with a package deal",
+        "zh": "购套餐优惠63元",
+        "pinyin": "gòu tào cān yōu huì liù shí sān yuán",
+        "en": "Save ¥63 with a package deal",
+        "box": [
+          24.0,
+          84.0,
+          23.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "map-extra-28",
+        "key": "4号线::Metro Line 4",
+        "zh": "4号线",
+        "pinyin": "sì hào xiàn",
+        "en": "Metro Line 4",
+        "box": [
+          85.0,
+          51.0,
+          8.0,
+          1.5
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
       }
     ]
   },
@@ -238,7 +521,9 @@
           2.0
         ],
         "note": "已 marks an action that has already happened.",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "cafe-1",
@@ -253,7 +538,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "cafe-2",
@@ -268,7 +555,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "cafe-3",
@@ -283,7 +572,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "cafe-4",
@@ -298,7 +589,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "cafe-5",
@@ -313,7 +606,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "cafe-6",
@@ -328,7 +623,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "cafe-7",
@@ -343,7 +640,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "cafe-8",
@@ -358,7 +657,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
       },
       {
         "id": "cafe-9",
@@ -373,7 +674,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "cafe-10",
@@ -388,7 +691,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "cafe-11",
@@ -403,7 +708,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "cafe-12",
@@ -418,7 +725,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "cafe-13",
@@ -433,7 +742,9 @@
           3.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "cafe-14",
@@ -448,7 +759,536 @@
           3.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-15",
+        "key": "精选笔记::Featured posts",
+        "zh": "精选笔记",
+        "pinyin": "jīng xuǎn bǐ jì",
+        "en": "Featured posts",
+        "box": [
+          5.0,
+          12.0,
+          10.0,
+          5.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-16",
+        "key": "太阳好的时候，来这里真的很舒服::When the sun is out, it’s really comfortable here",
+        "zh": "太阳好的时候，来这里真的很舒服",
+        "pinyin": "tài yáng hǎo de shí hou, lái zhè lǐ zhēn de hěn shū fu",
+        "en": "When the sun is out, it’s really comfortable here",
+        "box": [
+          2.0,
+          23.0,
+          59.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-17",
+        "key": "达人笔记::Creator post",
+        "zh": "达人笔记",
+        "pinyin": "dá rén bǐ jì",
+        "en": "Creator post",
+        "box": [
+          58.0,
+          26.0,
+          16.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-18",
+        "key": "照片(84)::Photos (84)",
+        "zh": "照片(84)",
+        "pinyin": "zhào piàn (bā shí sì)",
+        "en": "Photos (84)",
+        "box": [
+          77.0,
+          26.0,
+          15.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-19",
+        "key": "Double Go（朝晖公园店）::Double Go (Chaohui Park branch)",
+        "zh": "Double Go（朝晖公园店）",
+        "pinyin": "Double Go (cháo huī gōng yuán diàn)",
+        "en": "Double Go (Chaohui Park branch)",
+        "box": [
+          4.0,
+          30.0,
+          49.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-20",
+        "key": "超棒::Excellent",
+        "zh": "超棒",
+        "pinyin": "chāo bàng",
+        "en": "Excellent",
+        "box": [
+          11.0,
+          35.0,
+          8.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-21",
+        "key": "25评价::25 reviews",
+        "zh": "25评价",
+        "pinyin": "èr shí wǔ píng jià",
+        "en": "25 reviews",
+        "box": [
+          20.0,
+          35.0,
+          10.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-22",
+        "key": "¥46/人::¥46 per person",
+        "zh": "¥46/人",
+        "pinyin": "sì shí liù yuán měi rén",
+        "en": "¥46 per person",
+        "box": [
+          34.0,
+          35.0,
+          11.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-23",
+        "key": "咖啡::Coffee",
+        "zh": "咖啡",
+        "pinyin": "kā fēi",
+        "en": "Coffee",
+        "box": [
+          49.0,
+          35.0,
+          8.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-24",
+        "key": "收录1年::Listed for 1 year",
+        "zh": "收录1年",
+        "pinyin": "shōu lù yī nián",
+        "en": "Listed for 1 year",
+        "box": [
+          4.0,
+          38.0,
+          13.0,
+          2.0
+        ],
+        "note": "收录 means the platform has listed or featured the business for this long.",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-25",
+        "key": "办公咖啡厅::Work-friendly café",
+        "zh": "办公咖啡厅",
+        "pinyin": "bàn gōng kā fēi tīng",
+        "en": "Work-friendly café",
+        "box": [
+          19.0,
+          38.0,
+          20.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-26",
+        "key": "出片咖啡厅::Photogenic café",
+        "zh": "出片咖啡厅",
+        "pinyin": "chū piàn kā fēi tīng",
+        "en": "Photogenic café",
+        "box": [
+          5.0,
+          41.0,
+          19.0,
+          2.0
+        ],
+        "note": "A place that looks good in photos.",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-27",
+        "key": "驾车7.8公里::7.8 km by car",
+        "zh": "驾车7.8公里",
+        "pinyin": "jià chē qī diǎn bā gōng lǐ",
+        "en": "7.8 km by car",
+        "box": [
+          4.0,
+          49.0,
+          18.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-28",
+        "key": "26分钟::26 minutes",
+        "zh": "26分钟",
+        "pinyin": "èr shí liù fēn zhōng",
+        "en": "26 minutes",
+        "box": [
+          22.0,
+          49.0,
+          10.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-29",
+        "key": "拱墅区朝晖街道上塘路169号::No. 169 Shangtang Road, Chaohui Subdistrict, Gongshu District",
+        "zh": "拱墅区朝晖街道上塘路169号",
+        "pinyin": "gǒng shù qū cháo huī jiē dào shàng táng lù yī bǎi liù shí jiǔ hào",
+        "en": "No. 169 Shangtang Road, Chaohui Subdistrict, Gongshu District",
+        "box": [
+          36.0,
+          49.0,
+          36.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-30",
+        "key": "网友推荐菜::Dishes recommended by users",
+        "zh": "网友推荐菜",
+        "pinyin": "wǎng yǒu tuī jiàn cài",
+        "en": "Dishes recommended by users",
+        "box": [
+          4.0,
+          57.0,
+          23.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-31",
+        "key": "海盐焦糖拿铁::Sea-salt caramel latte",
+        "zh": "海盐焦糖拿铁",
+        "pinyin": "hǎi yán jiāo táng ná tiě",
+        "en": "Sea-salt caramel latte",
+        "box": [
+          27.0,
+          65.0,
+          22.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-32",
+        "key": "568人多次品鉴::Tasted/reviewed by 568 people multiple times",
+        "zh": "568人多次品鉴",
+        "pinyin": "wǔ bǎi liù shí bā rén duō cì pǐn jiàn",
+        "en": "Tasted/reviewed by 568 people multiple times (label is truncated)",
+        "box": [
+          27.0,
+          68.0,
+          19.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "partial"
+      },
+      {
+        "id": "cafe-extra-33",
+        "key": "¥34::¥34",
+        "zh": "¥34",
+        "pinyin": "sān shí sì yuán",
+        "en": "¥34",
+        "box": [
+          27.0,
+          70.0,
+          7.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-34",
+        "key": "soe澳白::Soe flat white",
+        "zh": "soe澳白",
+        "pinyin": "Soe ào bái",
+        "en": "Soe flat white",
+        "box": [
+          74.0,
+          65.0,
+          15.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-35",
+        "key": "504人多次品鉴::Tasted/reviewed by 504 people multiple times",
+        "zh": "504人多次品鉴",
+        "pinyin": "wǔ bǎi líng sì rén duō cì pǐn jiàn",
+        "en": "Tasted/reviewed by 504 people multiple times (label is truncated)",
+        "box": [
+          74.0,
+          68.0,
+          18.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "partial"
+      },
+      {
+        "id": "cafe-extra-36",
+        "key": "¥35::¥35",
+        "zh": "¥35",
+        "pinyin": "sān shí wǔ yuán",
+        "en": "¥35",
+        "box": [
+          74.0,
+          70.0,
+          7.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-37",
+        "key": "茉莉美式::Jasmine Americano",
+        "zh": "茉莉美式",
+        "pinyin": "mò lì měi shì",
+        "en": "Jasmine Americano",
+        "box": [
+          27.0,
+          77.0,
+          15.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-38",
+        "key": "430人多次品鉴::Tasted/reviewed by 430 people multiple times",
+        "zh": "430人多次品鉴",
+        "pinyin": "sì bǎi sān shí rén duō cì pǐn jiàn",
+        "en": "Tasted/reviewed by 430 people multiple times (label is truncated)",
+        "box": [
+          27.0,
+          80.0,
+          20.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "partial"
+      },
+      {
+        "id": "cafe-extra-39",
+        "key": "¥32::¥32",
+        "zh": "¥32",
+        "pinyin": "sān shí èr yuán",
+        "en": "¥32",
+        "box": [
+          27.0,
+          82.0,
+          7.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-40",
+        "key": "伯爵焦糖巴斯克::Earl Grey caramel Basque cheesecake",
+        "zh": "伯爵焦糖巴斯克",
+        "pinyin": "bó jué jiāo táng bā sī kè",
+        "en": "Earl Grey caramel Basque cheesecake",
+        "box": [
+          74.0,
+          77.0,
+          18.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-41",
+        "key": "412人多次品鉴::Tasted/reviewed by 412 people multiple times",
+        "zh": "412人多次品鉴",
+        "pinyin": "sì bǎi yī shí èr rén duō cì pǐn jiàn",
+        "en": "Tasted/reviewed by 412 people multiple times (label is truncated)",
+        "box": [
+          74.0,
+          80.0,
+          18.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "partial"
+      },
+      {
+        "id": "cafe-extra-42",
+        "key": "巧克力蛋糕::Chocolate cake",
+        "zh": "巧克力蛋糕",
+        "pinyin": "qiǎo kè lì dàn gāo",
+        "en": "Chocolate cake",
+        "box": [
+          27.0,
+          88.0,
+          16.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-43",
+        "key": "248人多次品鉴::Tasted/reviewed by 248 people multiple times",
+        "zh": "248人多次品鉴",
+        "pinyin": "èr bǎi sì shí bā rén duō cì pǐn jiàn",
+        "en": "Tasted/reviewed by 248 people multiple times (label is truncated)",
+        "box": [
+          27.0,
+          91.0,
+          20.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "partial"
+      },
+      {
+        "id": "cafe-extra-44",
+        "key": "路线::Route",
+        "zh": "路线",
+        "pinyin": "lù xiàn",
+        "en": "Route",
+        "box": [
+          77.0,
+          92.0,
+          11.0,
+          3.0
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "cafe-extra-45",
+        "key": "相似服务推荐::Similar services recommended",
+        "zh": "相似服务推荐",
+        "pinyin": "xiāng sì fú wù tuī jiàn",
+        "en": "Similar services recommended",
+        "box": [
+          4.0,
+          98.0,
+          24.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       }
     ]
   },
@@ -472,7 +1312,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "reviews-1",
@@ -487,7 +1329,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "reviews-2",
@@ -502,7 +1346,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "reviews-3",
@@ -517,7 +1363,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "reviews-4",
@@ -532,7 +1380,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "reviews-5",
@@ -547,7 +1397,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "reviews-6",
@@ -562,7 +1414,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "reviews-7",
@@ -577,7 +1431,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "reviews-8",
@@ -592,7 +1448,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "reviews-9",
@@ -607,7 +1465,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "reviews-10",
@@ -622,7 +1482,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "reviews-11",
@@ -637,7 +1499,485 @@
           2.8
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-12",
+        "key": "带图(20)::With photos (20)",
+        "zh": "带图(20)",
+        "pinyin": "dài tú (èr shí)",
+        "en": "With photos (20)",
+        "box": [
+          28.0,
+          6.5,
+          16.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-13",
+        "key": "精选(11)::Featured (11)",
+        "zh": "精选(11)",
+        "pinyin": "jīng xuǎn (shí yī)",
+        "en": "Featured (11)",
+        "box": [
+          65.0,
+          6.5,
+          17.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-14",
+        "key": "好评(2)::Positive reviews (2)",
+        "zh": "好评(2)",
+        "pinyin": "hǎo píng (èr)",
+        "en": "Positive reviews (2)",
+        "box": [
+          84.0,
+          6.5,
+          14.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-15",
+        "key": "本地人评价20::Reviews by locals (20)",
+        "zh": "本地人评价20",
+        "pinyin": "běn dì rén píng jià èr shí",
+        "en": "Reviews by locals (20)",
+        "box": [
+          4.0,
+          12.0,
+          27.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-16",
+        "key": "开心果巴斯克好吃1::Pistachio Basque cheesecake is tasty (1)",
+        "zh": "开心果巴斯克好吃1",
+        "pinyin": "kāi xīn guǒ bā sī kè hǎo chī yī",
+        "en": "Pistachio Basque cheesecake is tasty (1)",
+        "box": [
+          34.0,
+          12.0,
+          32.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-17",
+        "key": "山林拼配风味独特2::The forest blend has a distinctive flavor (2)",
+        "zh": "山林拼配风味独特2",
+        "pinyin": "shān lín pīn pèi fēng wèi dú tè èr",
+        "en": "The forest blend has a distinctive flavor (2)",
+        "box": [
+          4.0,
+          17.0,
+          36.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-18",
+        "key": "周末人多2::Busy on weekends (2)",
+        "zh": "周末人多2",
+        "pinyin": "zhōu mò rén duō èr",
+        "en": "Busy on weekends (2)",
+        "box": [
+          40.0,
+          17.0,
+          20.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-19",
+        "key": "后院氛围感拉满2::The back courtyard has a great atmosphere (2)",
+        "zh": "后院氛围感拉满2",
+        "pinyin": "hòu yuàn fēn wéi gǎn lā mǎn èr",
+        "en": "The back courtyard has a great atmosphere (2)",
+        "box": [
+          61.0,
+          17.0,
+          33.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-20",
+        "key": "饮品味道好6::Drinks taste good (6)",
+        "zh": "饮品味道好6",
+        "pinyin": "yǐn pǐn wèi dào hǎo liù",
+        "en": "Drinks taste good (6)",
+        "box": [
+          36.0,
+          22.0,
+          20.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-21",
+        "key": "导航/现场评价21::Directions / on-site reviews (21)",
+        "zh": "导航/现场评价21",
+        "pinyin": "dǎo háng / xiàn chǎng píng jià èr shí yī",
+        "en": "Directions / on-site reviews (21)",
+        "box": [
+          61.0,
+          22.0,
+          33.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-22",
+        "key": "文俊尼::Wen Junni (reviewer name)",
+        "zh": "文俊尼",
+        "pinyin": "wén jùn ní",
+        "en": "Wen Junni (reviewer name)",
+        "box": [
+          16.0,
+          29.0,
+          12.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-23",
+        "key": "Lv.7 高德达人::Level 7 Amap contributor",
+        "zh": "Lv.7 高德达人",
+        "pinyin": "Lv.7 gāo dé dá rén",
+        "en": "Level 7 Amap contributor",
+        "box": [
+          29.0,
+          29.0,
+          22.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-24",
+        "key": "2026-06-05 高德地图::June 5, 2026 · Amap",
+        "zh": "2026-06-05 高德地图",
+        "pinyin": "èr líng èr liù nián liù yuè wǔ rì gāo dé dì tú",
+        "en": "June 5, 2026 · Amap",
+        "box": [
+          16.0,
+          32.0,
+          32.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-25",
+        "key": "4.5 很棒::4.5, excellent",
+        "zh": "4.5 很棒",
+        "pinyin": "sì diǎn wǔ hěn bàng",
+        "en": "4.5, excellent",
+        "box": [
+          26.0,
+          36.0,
+          15.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-26",
+        "key": "现场拍摄::Taken on site",
+        "zh": "现场拍摄",
+        "pinyin": "xiàn chǎng pāi shè",
+        "en": "Taken on site",
+        "box": [
+          41.0,
+          36.0,
+          16.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-27",
+        "key": "位置面积::Location and size",
+        "zh": "位置面积",
+        "pinyin": "wèi zhì miàn jī",
+        "en": "Location and size",
+        "box": [
+          7.0,
+          39.0,
+          17.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-28",
+        "key": "从朝晖文化公园入口进去::Enter through the Chaohui Cultural Park entrance",
+        "zh": "从朝晖文化公园入口进去",
+        "pinyin": "cóng cháo huī wén huà gōng yuán rù kǒu jìn qù",
+        "en": "Enter through the Chaohui Cultural Park entrance",
+        "box": [
+          30.0,
+          39.0,
+          60.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-29",
+        "key": "走一点左转就看到了::Walk a little and turn left; you’ll see it",
+        "zh": "走一点左转就看到了",
+        "pinyin": "zǒu yī diǎn zuǒ zhuǎn jiù kàn dào le",
+        "en": "Walk a little and turn left; you’ll see it",
+        "box": [
+          4.0,
+          43.0,
+          82.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-30",
+        "key": "很好找，是三入式庭院咖啡馆::Easy to find; it’s a three-section courtyard café",
+        "zh": "很好找，是三入式庭院咖啡馆",
+        "pinyin": "hěn hǎo zhǎo, shì sān rù shì tíng yuàn kā fēi guǎn",
+        "en": "Easy to find; it’s a three-section courtyard café",
+        "box": [
+          4.0,
+          47.0,
+          88.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-31",
+        "key": "整体位置管够，前后都有小院子::Plenty of space, with small courtyards at the front and back",
+        "zh": "整体位置管够，前后都有小院子",
+        "pinyin": "zhěng tǐ wèi zhì guǎn gòu, qián hòu dōu yǒu xiǎo yuàn zi",
+        "en": "Plenty of space, with small courtyards at the front and back",
+        "box": [
+          4.0,
+          51.0,
+          88.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-32",
+        "key": "天气凉快点带狗狗去玩很舒服::It’s lovely to bring the dog when the weather is cooler",
+        "zh": "天气凉快点带狗狗去玩很舒服",
+        "pinyin": "tiān qì liáng kuai diǎn dài gǒu gou qù wán hěn shū fu",
+        "en": "It’s lovely to bring the dog when the weather is cooler",
+        "box": [
+          4.0,
+          55.0,
+          88.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-33",
+        "key": "因为公园里也可以遛狗::You can walk dogs in the park too",
+        "zh": "因为公园里也可以遛狗",
+        "pinyin": "yīn wèi gōng yuán lǐ yě kě yǐ liù gǒu",
+        "en": "You can walk dogs in the park too",
+        "box": [
+          4.0,
+          59.0,
+          55.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-34",
+        "key": "咖啡口味::Coffee flavor",
+        "zh": "咖啡口味",
+        "pinyin": "kā fēi kǒu wèi",
+        "en": "Coffee flavor",
+        "box": [
+          67.0,
+          59.0,
+          21.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-35",
+        "key": "我点的算是特调dirty::I ordered what’s basically a specialty dirty coffee",
+        "zh": "我点的算是特调dirty",
+        "pinyin": "wǒ diǎn de suàn shì tè tiáo dirty",
+        "en": "I ordered what’s basically a specialty dirty coffee",
+        "box": [
+          4.0,
+          63.0,
+          68.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-36",
+        "key": "个人觉得非常好喝::I personally think it’s delicious",
+        "zh": "个人觉得非常好喝",
+        "pinyin": "gè rén jué de fēi cháng hǎo hē",
+        "en": "I personally think it’s delicious",
+        "box": [
+          4.0,
+          67.0,
+          60.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-37",
+        "key": "写写真评价帮助更多人::Write an honest review to help more people",
+        "zh": "写写真评价帮助更多人",
+        "pinyin": "xiě zhēn shí píng jià bāng zhù gèng duō rén",
+        "en": "Write an honest review to help more people",
+        "box": [
+          25.0,
+          93.0,
+          52.0,
+          3.0
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-38",
+        "key": "得好券::Get a coupon",
+        "zh": "得好券",
+        "pinyin": "dé hǎo quàn",
+        "en": "Claim a review coupon",
+        "box": [
+          83.0,
+          91.0,
+          11.0,
+          2.0
+        ],
+        "note": "Promotional badge; exact campaign wording is app specific.",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "reviews-extra-39",
+        "key": "您的评价将参与榜单计算::Your review will count toward the rankings",
+        "zh": "您的评价将参与榜单计算",
+        "pinyin": "nín de píng jià jiāng cān yù bǎng dān jì suàn",
+        "en": "Your review will count toward the rankings",
+        "box": [
+          34.0,
+          98.0,
+          36.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       }
     ]
   },
@@ -661,7 +2001,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "transit-1",
@@ -676,7 +2018,9 @@
           2.4
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "transit-2",
@@ -691,7 +2035,9 @@
           2.4
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "transit-3",
@@ -706,7 +2052,9 @@
           2.4
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "transit-4",
@@ -721,7 +2069,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "transit-5",
@@ -736,7 +2086,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "transit-6",
@@ -751,7 +2103,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "transit-7",
@@ -766,7 +2120,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "transit-8",
@@ -781,7 +2137,9 @@
           2.1
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "transit-9",
@@ -796,7 +2154,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "transit-10",
@@ -811,7 +2171,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "transit-11",
@@ -826,7 +2188,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "transit-12",
@@ -841,7 +2205,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "transit-13",
@@ -856,7 +2222,332 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-14",
+        "key": "Double Go（朝晖公园店）::Double Go (Chaohui Park branch)",
+        "zh": "Double Go（朝晖公园店）",
+        "pinyin": "Double Go (cháo huī gōng yuán diàn)",
+        "en": "Double Go (Chaohui Park branch)",
+        "box": [
+          19.0,
+          10.0,
+          43.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-15",
+        "key": "地铁优先::Prefer metro",
+        "zh": "地铁优先",
+        "pinyin": "dì tiě yōu xiān",
+        "en": "Prefer metro",
+        "box": [
+          83.0,
+          21.0,
+          17.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-16",
+        "key": "41分钟::41 minutes",
+        "zh": "41分钟",
+        "pinyin": "sì shí yī fēn zhōng",
+        "en": "41 minutes",
+        "box": [
+          5.0,
+          27.0,
+          17.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-17",
+        "key": "步行1.4公里::Walk 1.4 km",
+        "zh": "步行1.4公里",
+        "pinyin": "bù xíng yī diǎn sì gōng lǐ",
+        "en": "Walk 1.4 km",
+        "box": [
+          5.0,
+          31.0,
+          18.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-18",
+        "key": "6站::6 stops",
+        "zh": "6站",
+        "pinyin": "liù zhàn",
+        "en": "6 stops",
+        "box": [
+          25.0,
+          31.0,
+          6.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-19",
+        "key": "¥3::¥3",
+        "zh": "¥3",
+        "pinyin": "sān yuán",
+        "en": "¥3",
+        "box": [
+          34.0,
+          31.0,
+          4.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-20",
+        "key": "婺江路（D口）进站::Enter at Wujiang Road, Exit D",
+        "zh": "婺江路（D口）进站",
+        "pinyin": "wù jiāng lù (D kǒu) jìn zhàn",
+        "en": "Enter at Wujiang Road, Exit D",
+        "box": [
+          43.0,
+          31.0,
+          35.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-21",
+        "key": "9分钟::9 minutes",
+        "zh": "9分钟",
+        "pinyin": "jiǔ fēn zhōng",
+        "en": "9 minutes",
+        "box": [
+          6.0,
+          34.0,
+          10.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-22",
+        "key": "1号线::Line 1",
+        "zh": "1号线",
+        "pinyin": "yī hào xiàn",
+        "en": "Line 1",
+        "box": [
+          23.0,
+          34.0,
+          13.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-23",
+        "key": "16分钟::16 minutes",
+        "zh": "16分钟",
+        "pinyin": "shí liù fēn zhōng",
+        "en": "16 minutes",
+        "box": [
+          39.0,
+          34.0,
+          11.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-24",
+        "key": "1号线（萧山国际机场方向）::Line 1 (toward Xiaoshan International Airport)",
+        "zh": "1号线（萧山国际机场方向）",
+        "pinyin": "yī hào xiàn (xiāo shān guó jì jī chǎng fāng xiàng)",
+        "en": "Line 1 (toward Xiaoshan International Airport)",
+        "box": [
+          6.0,
+          39.0,
+          48.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-25",
+        "key": "34分钟::34 minutes",
+        "zh": "34分钟",
+        "pinyin": "sān shí sì fēn zhōng",
+        "en": "34 minutes",
+        "box": [
+          5.0,
+          47.0,
+          17.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-26",
+        "key": "步行775米::Walk 775 m",
+        "zh": "步行775米",
+        "pinyin": "bù xíng qī bǎi qī shí wǔ mǐ",
+        "en": "Walk 775 m",
+        "box": [
+          5.0,
+          51.0,
+          18.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-27",
+        "key": "骑行652米::Cycle 652 m",
+        "zh": "骑行652米",
+        "pinyin": "qí xíng liù bǎi wǔ shí èr mǐ",
+        "en": "Cycle 652 m",
+        "box": [
+          39.0,
+          55.0,
+          20.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-28",
+        "key": "56分钟::56 minutes",
+        "zh": "56分钟",
+        "pinyin": "wǔ shí liù fēn zhōng",
+        "en": "56 minutes",
+        "box": [
+          5.0,
+          68.0,
+          17.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-29",
+        "key": "步行723米::Walk 723 m",
+        "zh": "步行723米",
+        "pinyin": "bù xíng qī bǎi èr shí sān mǐ",
+        "en": "Walk 723 m",
+        "box": [
+          5.0,
+          72.0,
+          18.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-30",
+        "key": "15站::15 stops",
+        "zh": "15站",
+        "pinyin": "shí wǔ zhàn",
+        "en": "15 stops",
+        "box": [
+          25.0,
+          72.0,
+          7.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-31",
+        "key": "三多园北上车::Board at Sanduoyuan North",
+        "zh": "三多园北上车",
+        "pinyin": "sān duō yuán běi shàng chē",
+        "en": "Board at Sanduoyuan North",
+        "box": [
+          45.0,
+          72.0,
+          25.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "transit-extra-32",
+        "key": "等待首班发车::Waiting for the first bus to depart",
+        "zh": "等待首班发车",
+        "pinyin": "děng dài shǒu bān fā chē",
+        "en": "Waiting for the first bus to depart",
+        "box": [
+          67.0,
+          82.0,
+          26.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       }
     ]
   },
@@ -880,7 +2571,9 @@
           2.4
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "discover-1",
@@ -895,7 +2588,9 @@
           2.4
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "discover-2",
@@ -910,7 +2605,9 @@
           2.4
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "discover-3",
@@ -925,7 +2622,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "discover-4",
@@ -940,7 +2639,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "discover-5",
@@ -955,7 +2656,9 @@
           2.1
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "discover-6",
@@ -970,7 +2673,9 @@
           2.1
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "discover-7",
@@ -985,7 +2690,9 @@
           2.1
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "discover-8",
@@ -1000,7 +2707,9 @@
           2.1
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "discover-9",
@@ -1015,7 +2724,9 @@
           2.1
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "discover-10",
@@ -1030,7 +2741,9 @@
           2.1
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "discover-11",
@@ -1045,7 +2758,9 @@
           2.1
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "discover-12",
@@ -1060,7 +2775,9 @@
           2.1
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "discover-13",
@@ -1075,7 +2792,9 @@
           2.1
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "discover-14",
@@ -1090,7 +2809,9 @@
           2.1
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "discover-15",
@@ -1105,7 +2826,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "discover-16",
@@ -1120,7 +2843,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "discover-17",
@@ -1135,7 +2860,9 @@
           2.5
         ],
         "note": "Record your visit to a place.",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "discover-18",
@@ -1150,7 +2877,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "discover-19",
@@ -1165,7 +2894,366 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-20",
+        "key": "杭州::Hangzhou",
+        "zh": "杭州",
+        "pinyin": "háng zhōu",
+        "en": "Hangzhou",
+        "box": [
+          16.0,
+          6.0,
+          12.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-21",
+        "key": "美食::Food and dining",
+        "zh": "美食",
+        "pinyin": "měi shí",
+        "en": "Food and dining",
+        "box": [
+          6.0,
+          21.0,
+          9.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-22",
+        "key": "休闲玩乐::Leisure and entertainment",
+        "zh": "休闲玩乐",
+        "pinyin": "xiū xián wán lè",
+        "en": "Leisure and entertainment",
+        "box": [
+          22.0,
+          21.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-23",
+        "key": "酒店民宿::Hotels and guesthouses",
+        "zh": "酒店民宿",
+        "pinyin": "jiǔ diàn mín sù",
+        "en": "Hotels and guesthouses",
+        "box": [
+          43.0,
+          21.0,
+          16.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-24",
+        "key": "景点游玩::Attractions and sightseeing",
+        "zh": "景点游玩",
+        "pinyin": "jǐng diǎn yóu wán",
+        "en": "Attractions and sightseeing",
+        "box": [
+          61.0,
+          21.0,
+          16.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-25",
+        "key": "美团外卖::Meituan delivery",
+        "zh": "美团外卖",
+        "pinyin": "měi tuán wài mài",
+        "en": "Meituan delivery",
+        "box": [
+          82.0,
+          21.0,
+          13.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-26",
+        "key": "医学美容::Medical beauty",
+        "zh": "医学美容",
+        "pinyin": "yī xué měi róng",
+        "en": "Medical beauty",
+        "box": [
+          4.0,
+          30.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-27",
+        "key": "按摩足疗::Massage and foot treatments",
+        "zh": "按摩足疗",
+        "pinyin": "àn mó zú liáo",
+        "en": "Massage and foot treatments",
+        "box": [
+          43.0,
+          30.0,
+          16.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-28",
+        "key": "丽人美发::Beauty and hair salons",
+        "zh": "丽人美发",
+        "pinyin": "lì rén měi fà",
+        "en": "Beauty and hair salons",
+        "box": [
+          62.0,
+          30.0,
+          16.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-29",
+        "key": "电影演出::Movies and performances",
+        "zh": "电影演出",
+        "pinyin": "diàn yǐng yǎn chū",
+        "en": "Movies and performances",
+        "box": [
+          82.0,
+          30.0,
+          14.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-30",
+        "key": "点评榜单::Dianping rankings",
+        "zh": "点评榜单",
+        "pinyin": "diǎn píng bǎng dān",
+        "en": "Dianping rankings",
+        "box": [
+          4.0,
+          35.0,
+          13.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-31",
+        "key": "吃喝玩乐指南::Guide to eating, drinking, and entertainment",
+        "zh": "吃喝玩乐指南",
+        "pinyin": "chī hē wán lè zhǐ nán",
+        "en": "Guide to eating, drinking, and entertainment",
+        "box": [
+          17.0,
+          35.0,
+          24.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-32",
+        "key": "3万个活动在线::30,000 activities available",
+        "zh": "3万个活动在线",
+        "pinyin": "sān wàn gè huó dòng zài xiàn",
+        "en": "30,000 activities available",
+        "box": [
+          64.0,
+          35.0,
+          21.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-33",
+        "key": "好评榜第3名::No. 3 in positive reviews",
+        "zh": "好评榜第3名",
+        "pinyin": "hǎo píng bǎng dì sān míng",
+        "en": "No. 3 in positive reviews",
+        "box": [
+          17.0,
+          43.0,
+          18.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-34",
+        "key": "琉璃兽::Liulishou (business name)",
+        "zh": "琉璃兽",
+        "pinyin": "liú lí shòu",
+        "en": "Liulishou (business name)",
+        "box": [
+          60.0,
+          43.0,
+          15.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-35",
+        "key": "双人套餐::Set meal for two",
+        "zh": "双人套餐",
+        "pinyin": "shuāng rén tào cān",
+        "en": "Set meal for two",
+        "box": [
+          72.0,
+          43.0,
+          14.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-36",
+        "key": "盛大开业::Grand opening",
+        "zh": "盛大开业",
+        "pinyin": "shèng dà kāi yè",
+        "en": "Grand opening",
+        "box": [
+          58.0,
+          40.0,
+          12.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-37",
+        "key": "居然领到了免费拿铁::I actually got a free latte",
+        "zh": "居然领到了免费拿铁",
+        "pinyin": "jū rán lǐng dào le miǎn fèi ná tiě",
+        "en": "I actually got a free latte",
+        "box": [
+          4.0,
+          78.0,
+          43.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-38",
+        "key": "杭州你不宣传这里你糊涂啊::Hangzhou, you’re missing a trick by not promoting this place!",
+        "zh": "杭州你不宣传这里你糊涂啊",
+        "pinyin": "háng zhōu nǐ bù xuān chuán zhè lǐ nǐ hú tu ā",
+        "en": "Hangzhou, you’re missing a trick by not promoting this place!",
+        "box": [
+          50.0,
+          78.0,
+          48.0,
+          5.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-39",
+        "key": "免费::Free",
+        "zh": "免费",
+        "pinyin": "miǎn fèi",
+        "en": "Free",
+        "box": [
+          32.0,
+          78.0,
+          8.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "discover-extra-40",
+        "key": "37::37 unread messages",
+        "zh": "37",
+        "pinyin": "sān shí qī",
+        "en": "37 unread messages",
+        "box": [
+          72.0,
+          92.0,
+          5.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
       }
     ]
   },
@@ -1189,7 +3277,9 @@
           2.1
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-1",
@@ -1204,7 +3294,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-2",
@@ -1219,7 +3311,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-3",
@@ -1234,7 +3328,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-4",
@@ -1249,7 +3345,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-5",
@@ -1264,7 +3362,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-6",
@@ -1279,7 +3379,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "profile-7",
@@ -1294,7 +3396,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "profile-8",
@@ -1309,7 +3413,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-9",
@@ -1324,7 +3430,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-10",
@@ -1339,7 +3447,9 @@
           2.0
         ],
         "note": "Places or purchases you have not reviewed yet.",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-11",
@@ -1354,7 +3464,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-12",
@@ -1369,7 +3481,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-13",
@@ -1384,7 +3498,9 @@
           2.3
         ],
         "note": "笔记 literally means notes; here it means a social post.",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-14",
@@ -1399,7 +3515,9 @@
           2.6
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-15",
@@ -1414,7 +3532,9 @@
           2.6
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-16",
@@ -1429,7 +3549,9 @@
           2.6
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-17",
@@ -1444,7 +3566,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-18",
@@ -1459,7 +3583,9 @@
           2.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "profile-19",
@@ -1474,7 +3600,485 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-20",
+        "key": "点此查看更多功能入口::Tap here to see more features",
+        "zh": "点此查看更多功能入口",
+        "pinyin": "diǎn cǐ chá kàn gèng duō gōng néng rù kǒu",
+        "en": "Tap here to see more features",
+        "box": [
+          55.0,
+          10.0,
+          38.0,
+          3.0
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-21",
+        "key": "冷四狗Scott::Lengsigou Scott (username)",
+        "zh": "冷四狗Scott",
+        "pinyin": "lěng sì gǒu Scott",
+        "en": "Lengsigou Scott (username)",
+        "box": [
+          24.0,
+          15.0,
+          31.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-22",
+        "key": "浙江省::Zhejiang Province",
+        "zh": "浙江省",
+        "pinyin": "zhè jiāng shěng",
+        "en": "Zhejiang Province",
+        "box": [
+          28.0,
+          18.0,
+          10.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-23",
+        "key": "添加简介让大家更好地认识你::Add a bio so people can get to know you",
+        "zh": "添加简介让大家更好地认识你",
+        "pinyin": "tiān jiā jiǎn jiè ràng dà jiā gèng hǎo de rèn shi nǐ",
+        "en": "Add a bio so people can get to know you",
+        "box": [
+          4.0,
+          24.0,
+          45.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-24",
+        "key": "黄金会员::Gold member",
+        "zh": "黄金会员",
+        "pinyin": "huáng jīn huì yuán",
+        "en": "Gold member",
+        "box": [
+          48.0,
+          29.0,
+          18.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-25",
+        "key": "我的足迹::Places I’ve visited",
+        "zh": "我的足迹",
+        "pinyin": "wǒ de zú jì",
+        "en": "Places I’ve visited",
+        "box": [
+          8.0,
+          35.0,
+          17.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-26",
+        "key": "去过国家::Countries visited",
+        "zh": "去过国家",
+        "pinyin": "qù guò guó jiā",
+        "en": "Countries visited",
+        "box": [
+          8.0,
+          40.0,
+          14.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-27",
+        "key": "去过城市::Cities visited",
+        "zh": "去过城市",
+        "pinyin": "qù guò chéng shì",
+        "en": "Cities visited",
+        "box": [
+          22.0,
+          40.0,
+          13.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-28",
+        "key": "累计打卡::Total check-ins",
+        "zh": "累计打卡",
+        "pinyin": "lěi jì dǎ kǎ",
+        "en": "Total check-ins",
+        "box": [
+          43.0,
+          43.0,
+          14.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-29",
+        "key": "累计用餐::Meals logged",
+        "zh": "累计用餐",
+        "pinyin": "lěi jì yòng cān",
+        "en": "Meals logged",
+        "box": [
+          68.0,
+          43.0,
+          13.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-30",
+        "key": "解锁菜系::Cuisines unlocked",
+        "zh": "解锁菜系",
+        "pinyin": "jiě suǒ cài xì",
+        "en": "Cuisines unlocked",
+        "box": [
+          82.0,
+          43.0,
+          15.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-31",
+        "key": "卡券::Coupons",
+        "zh": "卡券",
+        "pinyin": "kǎ quàn",
+        "en": "Coupons",
+        "box": [
+          82.0,
+          51.0,
+          10.0,
+          3.0
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-32",
+        "key": "领神券::Claim a special coupon",
+        "zh": "领神券",
+        "pinyin": "lǐng shén quàn",
+        "en": "Claim a special coupon",
+        "box": [
+          84.0,
+          49.0,
+          13.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-33",
+        "key": "相册::Album",
+        "zh": "相册",
+        "pinyin": "xiàng cè",
+        "en": "Album",
+        "box": [
+          68.0,
+          68.0,
+          10.0,
+          2.0
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-34",
+        "key": "芽庄咖啡 YaZhuang Coffee::Yazhuang Coffee",
+        "zh": "芽庄咖啡 YaZhuang Coffee",
+        "pinyin": "yá zhuāng kā fēi",
+        "en": "Yazhuang Coffee",
+        "box": [
+          18.0,
+          73.0,
+          33.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-35",
+        "key": "2026-12-07买单::Paid bill on Dec 7, 2026",
+        "zh": "2026-12-07买单",
+        "pinyin": "èr líng èr liù nián shí èr yuè qī rì mǎi dān",
+        "en": "Paid bill on Dec 7, 2026",
+        "box": [
+          18.0,
+          76.0,
+          24.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-36",
+        "key": "Lv1::Level one",
+        "zh": "Lv1",
+        "pinyin": "Lv1",
+        "en": "Level one",
+        "box": [
+          11,
+          29,
+          9,
+          2
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-37",
+        "key": "9枚勋章::9 badges",
+        "zh": "9枚勋章",
+        "pinyin": "jiǔ méi xūn zhāng",
+        "en": "9 badges",
+        "box": [
+          24,
+          29,
+          12,
+          2
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-38",
+        "key": "0 粉丝::0 followers",
+        "zh": "0 粉丝",
+        "pinyin": "líng fěn sī",
+        "en": "0 followers",
+        "box": [
+          7,
+          31,
+          9,
+          2
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-39",
+        "key": "0 关注::0 following",
+        "zh": "0 关注",
+        "pinyin": "líng guān zhù",
+        "en": "0 following",
+        "box": [
+          23,
+          31,
+          9,
+          2
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-40",
+        "key": "0 获赞::0 likes received",
+        "zh": "0 获赞",
+        "pinyin": "líng huò zàn",
+        "en": "0 likes received",
+        "box": [
+          38,
+          31,
+          9,
+          2
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-41",
+        "key": "1 去过国家::1 country visited",
+        "zh": "1 去过国家",
+        "pinyin": "yī qù guò guó jiā",
+        "en": "1 country visited",
+        "box": [
+          8,
+          40,
+          14,
+          2
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-42",
+        "key": "2 去过城市::2 cities visited",
+        "zh": "2 去过城市",
+        "pinyin": "èr qù guò chéng shì",
+        "en": "2 cities visited",
+        "box": [
+          22,
+          40,
+          14,
+          2
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-43",
+        "key": "6 累计打卡::6 total check-ins",
+        "zh": "6 累计打卡",
+        "pinyin": "liù lěi jì dǎ kǎ",
+        "en": "6 total check-ins",
+        "box": [
+          42,
+          43,
+          15,
+          2
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-44",
+        "key": "28 累计用餐::28 meals logged",
+        "zh": "28 累计用餐",
+        "pinyin": "èr shí bā lěi jì yòng cān",
+        "en": "28 meals logged",
+        "box": [
+          68,
+          43,
+          15,
+          2
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-45",
+        "key": "7 解锁菜系::7 cuisines unlocked",
+        "zh": "7 解锁菜系",
+        "pinyin": "qī jiě suǒ cài xì",
+        "en": "7 cuisines unlocked",
+        "box": [
+          82,
+          43,
+          15,
+          2
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-46",
+        "key": "发布你的第一篇笔记::Publish your first post",
+        "zh": "发布你的第一篇笔记",
+        "pinyin": "fā bù nǐ de dì yī piān bǐ jì",
+        "en": "Publish your first post",
+        "box": [
+          4,
+          59,
+          44,
+          3
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "profile-extra-47",
+        "key": "2026-12-07买单::Bill paid on Dec 7, 2026",
+        "zh": "2026-12-07买单",
+        "pinyin": "èr líng èr liù nián shí èr yuè qī rì mǎi dān",
+        "en": "Bill paid on Dec 7, 2026",
+        "box": [
+          18,
+          76,
+          25,
+          2
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
       }
     ]
   },
@@ -1498,7 +4102,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "location-1",
@@ -1513,7 +4119,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "location-2",
@@ -1528,7 +4136,9 @@
           2.5
         ],
         "note": "Discount packages purchased through the app; often usable individually.",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "location-3",
@@ -1543,7 +4153,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "location-4",
@@ -1558,7 +4170,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "location-5",
@@ -1573,7 +4187,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "location-6",
@@ -1588,7 +4204,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "location-7",
@@ -1603,7 +4221,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "location-8",
@@ -1618,7 +4238,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "location-9",
@@ -1633,7 +4255,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "location-10",
@@ -1648,7 +4272,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "location-11",
@@ -1663,7 +4289,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "location-12",
@@ -1678,7 +4306,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "location-13",
@@ -1693,7 +4323,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "location-14",
@@ -1708,7 +4340,315 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-15",
+        "key": "咖啡::Coffee",
+        "zh": "咖啡",
+        "pinyin": "kā fēi",
+        "en": "Coffee",
+        "box": [
+          14.0,
+          6.0,
+          9.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-16",
+        "key": "秋涛发展大厦::Qiutao Development Building",
+        "zh": "秋涛发展大厦",
+        "pinyin": "qiū tāo fā zhǎn dà shà",
+        "en": "Qiutao Development Building",
+        "box": [
+          6.0,
+          25.0,
+          29.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-17",
+        "key": "商区::Commercial area",
+        "zh": "商区",
+        "pinyin": "shāng qū",
+        "en": "Commercial area",
+        "box": [
+          4.0,
+          36.0,
+          12.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-18",
+        "key": "行政区::Administrative district",
+        "zh": "行政区",
+        "pinyin": "xíng zhèng qū",
+        "en": "Administrative district",
+        "box": [
+          4.0,
+          41.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-19",
+        "key": "商场::Shopping mall",
+        "zh": "商场",
+        "pinyin": "shāng chǎng",
+        "en": "Shopping mall",
+        "box": [
+          4.0,
+          51.0,
+          10.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-20",
+        "key": "附近::Nearby",
+        "zh": "附近",
+        "pinyin": "fù jìn",
+        "en": "Nearby",
+        "box": [
+          29.0,
+          37.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-21",
+        "key": "智能范围::Smart radius",
+        "zh": "智能范围",
+        "pinyin": "zhì néng fàn wéi",
+        "en": "Smart radius",
+        "box": [
+          32.0,
+          39.0,
+          12.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-22",
+        "key": "500m::500 meters",
+        "zh": "500m",
+        "pinyin": "wǔ bǎi mǐ",
+        "en": "500 meters",
+        "box": [
+          52.0,
+          37.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-23",
+        "key": "1km::1 kilometer",
+        "zh": "1km",
+        "pinyin": "yī gōng lǐ",
+        "en": "1 kilometer",
+        "box": [
+          76.0,
+          37.0,
+          13.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-24",
+        "key": "3km::3 kilometers",
+        "zh": "3km",
+        "pinyin": "sān gōng lǐ",
+        "en": "3 kilometers",
+        "box": [
+          32.0,
+          43.0,
+          13.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-25",
+        "key": "5km::5 kilometers",
+        "zh": "5km",
+        "pinyin": "wǔ gōng lǐ",
+        "en": "5 kilometers",
+        "box": [
+          53.0,
+          43.0,
+          13.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-26",
+        "key": "热门商区/地标::Popular commercial areas / landmarks",
+        "zh": "热门商区/地标",
+        "pinyin": "rè mén shāng qū / dì biāo",
+        "en": "Popular commercial areas / landmarks",
+        "box": [
+          29.0,
+          49.0,
+          25.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-27",
+        "key": "星光大道::Starlight Avenue",
+        "zh": "星光大道",
+        "pinyin": "xīng guāng dà dào",
+        "en": "Starlight Avenue",
+        "box": [
+          29.0,
+          53.0,
+          18.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-28",
+        "key": "湖滨商圈::Hubin shopping district",
+        "zh": "湖滨商圈",
+        "pinyin": "hú bīn shāng quān",
+        "en": "Hubin shopping district",
+        "box": [
+          29.0,
+          59.0,
+          18.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-29",
+        "key": "武林广场::Wulin Square",
+        "zh": "武林广场",
+        "pinyin": "wǔ lín guǎng chǎng",
+        "en": "Wulin Square",
+        "box": [
+          29.0,
+          64.0,
+          18.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-30",
+        "key": "西湖北线/黄龙::North West Lake / Huanglong",
+        "zh": "西湖北线/黄龙",
+        "pinyin": "xī hú běi xiàn / huáng lóng",
+        "en": "North West Lake / Huanglong",
+        "box": [
+          29.0,
+          69.0,
+          25.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-31",
+        "key": "城东::East city",
+        "zh": "城东",
+        "pinyin": "chéng dōng",
+        "en": "East city",
+        "box": [
+          29.0,
+          75.0,
+          12.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "location-extra-32",
+        "key": "龙井/虎跑::Longjing / Hupao",
+        "zh": "龙井/虎跑",
+        "pinyin": "lóng jǐng / hǔ páo",
+        "en": "Longjing / Hupao",
+        "box": [
+          29.0,
+          80.0,
+          20.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
       }
     ]
   },
@@ -1732,7 +4672,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "sort-1",
@@ -1747,7 +4689,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "sort-2",
@@ -1762,7 +4706,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "sort-3",
@@ -1777,7 +4723,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "sort-4",
@@ -1792,7 +4740,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "sort-5",
@@ -1807,7 +4757,9 @@
           2.5
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "sort-6",
@@ -1822,7 +4774,196 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "sort-extra-7",
+        "key": "汽车南站美食口味榜第9名::No. 9 on South Bus Station food flavor ranking",
+        "zh": "汽车南站美食口味榜第9名",
+        "pinyin": "qì chē nán zhàn měi shí kǒu wèi bǎng dì jiǔ míng",
+        "en": "No. 9 on South Bus Station food flavor ranking",
+        "box": [
+          35.0,
+          68.0,
+          33.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "sort-extra-8",
+        "key": "有固定烟区::Has a designated smoking area",
+        "zh": "有固定烟区",
+        "pinyin": "yǒu gù dìng yān qū",
+        "en": "Has a designated smoking area",
+        "box": [
+          73.0,
+          68.0,
+          21.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "sort-extra-9",
+        "key": "4.0::4.0 rating",
+        "zh": "4.0",
+        "pinyin": "sì diǎn líng",
+        "en": "4.0 rating",
+        "box": [
+          36.0,
+          77.0,
+          6.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "sort-extra-10",
+        "key": "18条::18 reviews",
+        "zh": "18条",
+        "pinyin": "shí bā tiáo",
+        "en": "18 reviews",
+        "box": [
+          43.0,
+          77.0,
+          7.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "sort-extra-11",
+        "key": "17:00休息::Closes at 5:00 p.m.",
+        "zh": "17:00休息",
+        "pinyin": "shí qī diǎn xiū xi",
+        "en": "Closes at 5:00 p.m.",
+        "box": [
+          74.0,
+          77.0,
+          14.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "sort-extra-12",
+        "key": "咖啡::Coffee",
+        "zh": "咖啡",
+        "pinyin": "kā fēi",
+        "en": "Coffee",
+        "box": [
+          31.0,
+          81.0,
+          8.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "sort-extra-13",
+        "key": "汽车南站::South Bus Station",
+        "zh": "汽车南站",
+        "pinyin": "qì chē nán zhàn",
+        "en": "South Bus Station",
+        "box": [
+          41.0,
+          81.0,
+          15.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "sort-extra-14",
+        "key": "166m::166 meters",
+        "zh": "166m",
+        "pinyin": "yī bǎi liù shí liù mǐ",
+        "en": "166 meters",
+        "box": [
+          80.0,
+          81.0,
+          11.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "sort-extra-15",
+        "key": "80人收藏::Saved by 80 people",
+        "zh": "80人收藏",
+        "pinyin": "bā shí rén shōu cáng",
+        "en": "Saved by 80 people",
+        "box": [
+          31.0,
+          84.0,
+          18.0,
+          2.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "sort-extra-16",
+        "key": "“咖啡”相关内容::Related content for “coffee”",
+        "zh": "“咖啡”相关内容",
+        "pinyin": "“kā fēi” xiāng guān nèi róng",
+        "en": "Related content for “coffee”",
+        "box": [
+          4.0,
+          88.0,
+          27.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "sort-extra-17",
+        "key": "查看更多::See more",
+        "zh": "查看更多",
+        "pinyin": "chá kàn gèng duō",
+        "en": "See more",
+        "box": [
+          80.0,
+          88.0,
+          16.0,
+          3.0
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       }
     ]
   },
@@ -1846,7 +4987,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "filters-1",
@@ -1861,7 +5004,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "filters-2",
@@ -1876,7 +5021,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "filters-3",
@@ -1891,7 +5038,9 @@
           2.3
         ],
         "note": "How long a business has been listed on the platform.",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "filters-4",
@@ -1906,97 +5055,9 @@
           2.2
         ],
         "note": "",
-        "action": true
-      },
-      {
-        "id": "filters-5",
-        "key": "服务::Services",
-        "zh": "服务",
-        "pinyin": "fú wù",
-        "en": "Services",
-        "box": [
-          4.0,
-          44.8,
-          9.0,
-          2.2
-        ],
-        "note": "",
-        "action": true
-      },
-      {
-        "id": "filters-6",
-        "key": "营业时间::Opening hours",
-        "zh": "营业时间",
-        "pinyin": "yíng yè shí jiān",
-        "en": "Opening hours",
-        "box": [
-          4.0,
-          49.8,
-          16.0,
-          2.3
-        ],
-        "note": "",
-        "action": true
-      },
-      {
-        "id": "filters-7",
-        "key": "排队桌数::Number of parties waiting",
-        "zh": "排队桌数",
-        "pinyin": "pái duì zhuō shù",
-        "en": "Number of parties waiting",
-        "box": [
-          4.0,
-          54.9,
-          16.0,
-          2.3
-        ],
-        "note": "桌 counts dining parties or tables in the queue.",
-        "action": true
-      },
-      {
-        "id": "filters-8",
-        "key": "价格区间::Price range",
-        "zh": "价格区间",
-        "pinyin": "jià gé qū jiān",
-        "en": "Price range",
-        "box": [
-          4.0,
-          59.9,
-          16.0,
-          2.3
-        ],
-        "note": "",
-        "action": true
-      },
-      {
-        "id": "filters-9",
-        "key": "设施::Facilities",
-        "zh": "设施",
-        "pinyin": "shè shī",
-        "en": "Facilities",
-        "box": [
-          4.0,
-          64.9,
-          9.0,
-          2.3
-        ],
-        "note": "",
-        "action": true
-      },
-      {
-        "id": "filters-10",
-        "key": "用餐场景::Dining occasion",
-        "zh": "用餐场景",
-        "pinyin": "yòng cān chǎng jǐng",
-        "en": "Dining occasion",
-        "box": [
-          4.0,
-          70.0,
-          16.0,
-          2.3
-        ],
-        "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "filters-11",
@@ -2011,7 +5072,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "filters-12",
@@ -2026,7 +5089,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "filters-13",
@@ -2041,37 +5106,264 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
-        "id": "filters-14",
-        "key": "重置::Reset",
-        "zh": "重置",
-        "pinyin": "chóng zhì",
-        "en": "Reset",
+        "id": "filters-extra-8",
+        "key": "排序::Sort",
+        "zh": "排序",
+        "pinyin": "pái xù",
+        "en": "Sort",
         "box": [
-          21.0,
-          77.4,
-          11.0,
-          2.6
+          3.0,
+          6.0,
+          15.0,
+          3.0
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
-        "id": "filters-15",
-        "key": "确定::Confirm",
-        "zh": "确定",
-        "pinyin": "què dìng",
-        "en": "Confirm",
+        "id": "filters-extra-9",
+        "key": "上榜商家::Ranked businesses",
+        "zh": "上榜商家",
+        "pinyin": "shàng bǎng shāng jiā",
+        "en": "Ranked businesses",
         "box": [
-          69.0,
-          77.4,
-          11.0,
-          2.6
+          20.0,
+          6.0,
+          18.0,
+          3.0
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "filters-extra-10",
+        "key": "附近咖啡店::Nearby coffee shops",
+        "zh": "附近咖啡店",
+        "pinyin": "fù jìn kā fēi diàn",
+        "en": "Nearby coffee shops",
+        "box": [
+          39.0,
+          6.0,
+          19.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "filters-extra-11",
+        "key": "黑珍珠::Black Pearl dining guide",
+        "zh": "黑珍珠",
+        "pinyin": "hēi zhēn zhū",
+        "en": "Black Pearl dining guide",
+        "box": [
+          29.0,
+          19.0,
+          14.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "filters-extra-12",
+        "key": "必吃榜::Must-eat list",
+        "zh": "必吃榜",
+        "pinyin": "bì chī bǎng",
+        "en": "Must-eat list",
+        "box": [
+          52.0,
+          19.0,
+          14.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "filters-extra-13",
+        "key": "锋味宝藏榜::Chef Nicholas’s curated list",
+        "zh": "锋味宝藏榜",
+        "pinyin": "fēng wèi bǎo zàng bǎng",
+        "en": "Chef Nicholas’s curated list",
+        "box": [
+          76.0,
+          19.0,
+          20.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "filters-extra-14",
+        "key": "4.8-5分::4.8–5 rating",
+        "zh": "4.8-5分",
+        "pinyin": "sì diǎn bā dào wǔ fēn",
+        "en": "4.8–5 rating",
+        "box": [
+          29.0,
+          33.0,
+          16.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "filters-extra-15",
+        "key": "4.5-4.7分::4.5–4.7 rating",
+        "zh": "4.5-4.7分",
+        "pinyin": "sì diǎn wǔ dào sì diǎn qī fēn",
+        "en": "4.5–4.7 rating",
+        "box": [
+          52.0,
+          33.0,
+          17.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "filters-extra-16",
+        "key": "4.0-4.4分::4.0–4.4 rating",
+        "zh": "4.0-4.4分",
+        "pinyin": "sì diǎn líng dào sì diǎn sì fēn",
+        "en": "4.0–4.4 rating",
+        "box": [
+          76.0,
+          33.0,
+          17.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "filters-extra-17",
+        "key": "3.5-3.9分::3.5–3.9 rating",
+        "zh": "3.5-3.9分",
+        "pinyin": "sān diǎn wǔ dào sān diǎn jiǔ fēn",
+        "en": "3.5–3.9 rating",
+        "box": [
+          29.0,
+          39.0,
+          16.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "filters-extra-18",
+        "key": "十五年以上::15 years or more",
+        "zh": "十五年以上",
+        "pinyin": "shí wǔ nián yǐ shàng",
+        "en": "15 years or more",
+        "box": [
+          29.0,
+          50.0,
+          17.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "filters-extra-19",
+        "key": "十年以上::10 years or more",
+        "zh": "十年以上",
+        "pinyin": "shí nián yǐ shàng",
+        "en": "10 years or more",
+        "box": [
+          52.0,
+          50.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "filters-extra-20",
+        "key": "五年以上::5 years or more",
+        "zh": "五年以上",
+        "pinyin": "wǔ nián yǐ shàng",
+        "en": "5 years or more",
+        "box": [
+          76.0,
+          50.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "filters-extra-21",
+        "key": "优惠::Offers",
+        "zh": "优惠",
+        "pinyin": "yōu huì",
+        "en": "Offers",
+        "box": [
+          29.0,
+          56.0,
+          10.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "filters-extra-22",
+        "key": "安…::Clipped filter label (starts with “safe”)",
+        "zh": "安…",
+        "pinyin": "ān…",
+        "en": "Clipped filter label (starts with “safe”)",
+        "box": [
+          88,
+          6,
+          12,
+          3
+        ],
+        "note": "The label is cut off at the right edge; only 安 is legible.",
+        "action": false,
+        "category": "app",
+        "confidence": "partial"
       }
     ]
   },
@@ -2095,7 +5387,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "services-1",
@@ -2110,7 +5404,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "services-2",
@@ -2125,7 +5421,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "services-3",
@@ -2140,7 +5438,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "services-4",
@@ -2155,7 +5455,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "services-5",
@@ -2170,7 +5472,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "services-6",
@@ -2185,7 +5489,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       },
       {
         "id": "services-7",
@@ -2200,7 +5506,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "services-8",
@@ -2215,7 +5523,9 @@
           2.3
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "services-9",
@@ -2230,7 +5540,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "services-10",
@@ -2245,7 +5557,9 @@
           2.6
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "services-11",
@@ -2260,7 +5574,298 @@
           2.6
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-12",
+        "key": "服务::Services",
+        "zh": "服务",
+        "pinyin": "fú wù",
+        "en": "Services",
+        "box": [
+          4.0,
+          44.8,
+          9.0,
+          2.2
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-13",
+        "key": "营业时间::Opening hours",
+        "zh": "营业时间",
+        "pinyin": "yíng yè shí jiān",
+        "en": "Opening hours",
+        "box": [
+          4.0,
+          49.8,
+          16.0,
+          2.3
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-14",
+        "key": "神券商家::Businesses with special coupons",
+        "zh": "神券商家",
+        "pinyin": "shén quàn shāng jiā",
+        "en": "Businesses with special coupons",
+        "box": [
+          29.0,
+          29.0,
+          16.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-15",
+        "key": "买单::Pay the bill",
+        "zh": "买单",
+        "pinyin": "mǎi dān",
+        "en": "Pay the bill",
+        "box": [
+          52.0,
+          29.0,
+          10.0,
+          3.0
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-16",
+        "key": "团购::Group-buy deal",
+        "zh": "团购",
+        "pinyin": "tuán gòu",
+        "en": "Group-buy deal",
+        "box": [
+          76.0,
+          29.0,
+          10.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-17",
+        "key": "促销::Promotions",
+        "zh": "促销",
+        "pinyin": "cù xiāo",
+        "en": "Promotions",
+        "box": [
+          29.0,
+          34.0,
+          10.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-18",
+        "key": "在线订座::Reserve a table online",
+        "zh": "在线订座",
+        "pinyin": "zài xiàn dìng zuò",
+        "en": "Reserve a table online",
+        "box": [
+          29.0,
+          66.0,
+          17.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-19",
+        "key": "在线排队::Join the queue online",
+        "zh": "在线排队",
+        "pinyin": "zài xiàn pái duì",
+        "en": "Join the queue online",
+        "box": [
+          52.0,
+          66.0,
+          17.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-20",
+        "key": "可外卖::Delivery available",
+        "zh": "可外卖",
+        "pinyin": "kě wài mài",
+        "en": "Delivery available",
+        "box": [
+          76.0,
+          66.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-21",
+        "key": "0-5时::12 a.m.–5 a.m.",
+        "zh": "0-5时",
+        "pinyin": "líng dào wǔ shí",
+        "en": "12 a.m.–5 a.m.",
+        "box": [
+          29.0,
+          77.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-22",
+        "key": "5-10时::5–10 a.m.",
+        "zh": "5-10时",
+        "pinyin": "wǔ dào shí shí",
+        "en": "5–10 a.m.",
+        "box": [
+          52.0,
+          77.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-23",
+        "key": "10-14时::10 a.m.–2 p.m.",
+        "zh": "10-14时",
+        "pinyin": "shí dào shí sì shí",
+        "en": "10 a.m.–2 p.m.",
+        "box": [
+          76.0,
+          77.0,
+          16.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-24",
+        "key": "14-17时::2–5 p.m.",
+        "zh": "14-17时",
+        "pinyin": "shí sì dào shí qī shí",
+        "en": "2–5 p.m.",
+        "box": [
+          29.0,
+          83.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-25",
+        "key": "17-21时::5–9 p.m.",
+        "zh": "17-21时",
+        "pinyin": "shí qī dào èr shí yī shí",
+        "en": "5–9 p.m.",
+        "box": [
+          52.0,
+          83.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-26",
+        "key": "21-24时::9 p.m.–midnight",
+        "zh": "21-24时",
+        "pinyin": "èr shí yī dào èr shí sì shí",
+        "en": "9 p.m.–midnight",
+        "box": [
+          76.0,
+          83.0,
+          17.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-27",
+        "key": "24小时营业::Open 24 hours",
+        "zh": "24小时营业",
+        "pinyin": "èr shí sì xiǎo shí yíng yè",
+        "en": "Open 24 hours",
+        "box": [
+          29.0,
+          88.0,
+          19.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "services-extra-28",
+        "key": "营业中::Open now",
+        "zh": "营业中",
+        "pinyin": "yíng yè zhōng",
+        "en": "Open now",
+        "box": [
+          52.0,
+          88.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       }
     ]
   },
@@ -2284,7 +5889,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "facilities-1",
@@ -2299,7 +5906,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "facilities-2",
@@ -2314,7 +5923,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "facilities-3",
@@ -2329,7 +5940,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "facilities-4",
@@ -2344,7 +5957,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "facilities-5",
@@ -2359,7 +5974,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "facilities-6",
@@ -2374,7 +5991,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "facilities-7",
@@ -2389,7 +6008,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "facilities-8",
@@ -2404,7 +6025,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "facilities-9",
@@ -2419,7 +6042,9 @@
           2.2
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "facilities-10",
@@ -2434,7 +6059,9 @@
           2.6
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
       },
       {
         "id": "facilities-11",
@@ -2449,7 +6076,349 @@
           2.6
         ],
         "note": "",
-        "action": true
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-12",
+        "key": "排队桌数::Number of parties waiting",
+        "zh": "排队桌数",
+        "pinyin": "pái duì zhuō shù",
+        "en": "Number of parties waiting",
+        "box": [
+          4.0,
+          54.9,
+          16.0,
+          2.3
+        ],
+        "note": "桌 counts dining parties or tables in the queue.",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-13",
+        "key": "价格区间::Price range",
+        "zh": "价格区间",
+        "pinyin": "jià gé qū jiān",
+        "en": "Price range",
+        "box": [
+          4.0,
+          59.9,
+          16.0,
+          2.3
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-14",
+        "key": "设施::Facilities",
+        "zh": "设施",
+        "pinyin": "shè shī",
+        "en": "Facilities",
+        "box": [
+          4.0,
+          64.9,
+          9.0,
+          2.3
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-15",
+        "key": "用餐场景::Dining occasion",
+        "zh": "用餐场景",
+        "pinyin": "yòng cān chǎng jǐng",
+        "en": "Dining occasion",
+        "box": [
+          4.0,
+          70.0,
+          16.0,
+          2.3
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-16",
+        "key": "重置::Reset",
+        "zh": "重置",
+        "pinyin": "chóng zhì",
+        "en": "Reset",
+        "box": [
+          21.0,
+          77.4,
+          11.0,
+          2.6
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-17",
+        "key": "确定::Confirm",
+        "zh": "确定",
+        "pinyin": "què dìng",
+        "en": "Confirm",
+        "box": [
+          69.0,
+          77.4,
+          11.0,
+          2.6
+        ],
+        "note": "",
+        "action": true,
+        "category": "interface",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-18",
+        "key": "50以下::Under ¥50",
+        "zh": "50以下",
+        "pinyin": "wǔ shí yǐ xià",
+        "en": "Under ¥50",
+        "box": [
+          29.0,
+          24.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-19",
+        "key": "50-100::¥50–100",
+        "zh": "50-100",
+        "pinyin": "wǔ shí dào yì bǎi",
+        "en": "¥50–100",
+        "box": [
+          52.0,
+          24.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-20",
+        "key": "100-200::¥100–200",
+        "zh": "100-200",
+        "pinyin": "yì bǎi dào èr bǎi",
+        "en": "¥100–200",
+        "box": [
+          76.0,
+          24.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-21",
+        "key": "200-300::¥200–300",
+        "zh": "200-300",
+        "pinyin": "èr bǎi dào sān bǎi",
+        "en": "¥200–300",
+        "box": [
+          29.0,
+          30.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-22",
+        "key": "300以上::Over ¥300",
+        "zh": "300以上",
+        "pinyin": "sān bǎi yǐ shàng",
+        "en": "Over ¥300",
+        "box": [
+          52.0,
+          30.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "detail",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-23",
+        "key": "当前不排队::No queue right now",
+        "zh": "当前不排队",
+        "pinyin": "dāng qián bù pái duì",
+        "en": "No queue right now",
+        "box": [
+          29.0,
+          6.0,
+          20.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-24",
+        "key": "排队5桌内::5 or fewer parties waiting",
+        "zh": "排队5桌内",
+        "pinyin": "pái duì wǔ zhuō nèi",
+        "en": "5 or fewer parties waiting",
+        "box": [
+          52.0,
+          6.0,
+          19.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-25",
+        "key": "排队10桌内::10 or fewer parties waiting",
+        "zh": "排队10桌内",
+        "pinyin": "pái duì shí zhuō nèi",
+        "en": "10 or fewer parties waiting",
+        "box": [
+          76.0,
+          6.0,
+          19.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-26",
+        "key": "排队20桌内::20 or fewer parties waiting",
+        "zh": "排队20桌内",
+        "pinyin": "pái duì èr shí zhuō nèi",
+        "en": "20 or fewer parties waiting",
+        "box": [
+          29.0,
+          12.0,
+          20.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-27",
+        "key": "有大桌::Large tables available",
+        "zh": "有大桌",
+        "pinyin": "yǒu dà zhuō",
+        "en": "Large tables available",
+        "box": [
+          29.0,
+          24.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-28",
+        "key": "有包厢::Private room available",
+        "zh": "有包厢",
+        "pinyin": "yǒu bāo xiāng",
+        "en": "Private room available",
+        "box": [
+          52.0,
+          24.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-29",
+        "key": "双人包厢::Private room for two",
+        "zh": "双人包厢",
+        "pinyin": "shuāng rén bāo xiāng",
+        "en": "Private room for two",
+        "box": [
+          76.0,
+          24.0,
+          17.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-30",
+        "key": "20人以上包厢::Private room for 20+ people",
+        "zh": "20人以上包厢",
+        "pinyin": "èr shí rén yǐ shàng bāo xiāng",
+        "en": "Private room for 20+ people",
+        "box": [
+          29.0,
+          30.0,
+          18.0,
+          4.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
+      },
+      {
+        "id": "facilities-extra-31",
+        "key": "可停车::Parking available",
+        "zh": "可停车",
+        "pinyin": "kě tíng chē",
+        "en": "Parking available",
+        "box": [
+          52.0,
+          30.0,
+          15.0,
+          3.0
+        ],
+        "note": "",
+        "action": false,
+        "category": "app",
+        "confidence": "clear"
       }
     ]
   }

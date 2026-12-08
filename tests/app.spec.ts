@@ -9,7 +9,7 @@ test('Explore all screens, search phrases, select highlights, and zoom', async({
     await page.getByRole('button',{name:new RegExp(s.title+' .*phrases')}).click();
     await expect(page.locator('.screenshot img')).toHaveJSProperty('complete',true);
     await expect(page.locator('.screenshot img')).not.toHaveJSProperty('naturalWidth',0);
-    await expect(page.locator('.hotspot')).toHaveCount(s.regions.length);
+    await expect(page.locator('.hotspot')).toHaveCount(s.regions.filter(r=>r.category==='interface').length);
   }
   await page.getByRole('button',{name:/Sort the results .*phrases/}).click();
   await page.getByRole('textbox',{name:'Search phrases'}).fill('Nearest');

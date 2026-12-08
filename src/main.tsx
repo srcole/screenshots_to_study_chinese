@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import data from './data.json';
 import { choicesFor, eligible, makeSession, readProgress, recordAnswer } from './learning';
-import type { Filter, Item, Progress, Region, Screen } from './learning';
+import type { Category, Filter, Item, Progress, Region, Screen } from './learning';
 import './style.css';
 
 const screens = data as Screen[];
@@ -17,6 +17,8 @@ function App() {
   const screen = screens.find(s => s.id === screenId)!;
   const [selected, setSelected] = useState<Region>(screen.regions[0]);
   const [search,setSearch] = useState('');
+  const [reviewCategory,setReviewCategory] = useState<Category|'all'>('interface');
+  const [practiceCategory,setPracticeCategory] = useState<Category|'everyday'|'all'>('everyday');
   const [translations,setTranslations] = useState(true);
   const [zoom,setZoom] = useState(false);
   const [progress,setProgress] = useState<Progress>(load);
@@ -43,7 +45,10 @@ function App() {
   const attempts = Object.values(progress).reduce((n,p)=>n+p.seen,0);
   const correct = Object.values(progress).reduce((n,p)=>n+p.correct,0);
   const pool = all.filter(i => scope === 'all' || i.screen.app === scope || i.screen.id === scope);
-  const available = new Set(eligible(pool,progress,filter).map(i => i.region.key)).size;
+  const practicePool = pool.filter(i => practiceCategory === 'all' || (practiceCategory === 'everyday' ? i.region.category !== 'detail' : i.region.category === practiceCategory));
+  const available = new Set(eligible(practicePool,progress,filter).map(i => i.region.key)).size;
+  const reviewRegions = screen.regions.filter(r => reviewCategory === 'all' || r.category === reviewCategory);
+  const searchedReviewRegions = reviewRegions.filter(r => `${r.zh} ${r.pinyin} ${r.en}`.toLowerCase().includes(search.toLowerCase()));
   useEffect(() => { try { localStorage.setItem(STORAGE,JSON.stringify(progress)); setStorageError(false); } catch { setStorageError(true); } },[progress]);
   function revealTarget(selector:string) {
     const viewport=imageContainer.current;
@@ -64,7 +69,7 @@ function App() {
     if (fromList) requestAnimationFrame(()=>revealTarget(`[data-region="${r.id}"]`));
   }
   function start(items?:Item[]) {
-    const next=items ?? makeSession(pool,progress,filter,length);
+    const next=items ?? makeSession(practicePool,progress,filter,length);
     if (!next.length) return;
     setSession(next); setIndex(0); setAnswers([]); setAnswered(false); setPicked(null); setFinished(false); answerLock.current=false;
     setChoices(choicesFor(next[0],all)); setZoom(false);
@@ -80,11 +85,12 @@ function App() {
     if(imageContainer.current) imageContainer.current.scrollTop=0;
   }
   function navigate(nextPage: typeof page) { setPage(nextPage); setSession([]); setFinished(false);setZoom(false); }
-  function renderImage(s:Screen, game=false) {
+  function renderImage(s:Screen, game=false, gameRegions?:Region[]) {
+    const regions = game ? (gameRegions ?? s.regions) : s.regions.filter(r => reviewCategory === 'all' || r.category === reviewCategory);
     return <div className={`image-viewport ${zoom?'zoomed':''}`} ref={imageContainer}>
       <div className="screenshot" style={{width:zoom?'620px':undefined}}>
         <img src={imageUrl(s)} alt={`${s.app}: ${s.title} interface screenshot`} draggable={false}/>
-        {s.regions.map(r=> {
+        {regions.map(r=> {
           const active=game ? r.id===current?.region.id : r.id===selected.id;
           const show= !game || mode==='find' || active;
           if(!show) return null;
@@ -110,13 +116,13 @@ function App() {
           <p className="library-note">Real screens.<br/>Real-life confidence.</p>
         </aside>
         <section className="viewer panel"><div className="viewer-heading"><div><span className="app-pill">{screen.app}</span><h2>{screen.title}</h2></div><button className="quiet" onClick={()=>setZoom(!zoom)} aria-pressed={zoom}>{zoom?'Fit screen':'Zoom in'}</button></div>
-          {renderImage(screen)}<div className="viewer-footer"><span className="legend-square"/> Tap an outlined phrase to explore it</div>
+          <div className="review-filter"><label>Show <select aria-label="Phrase category" value={reviewCategory} onChange={e=>{const value=e.target.value as Category|'all';setReviewCategory(value);const next=screen.regions.find(r=>value==='all'||r.category===value);if(next)setSelected(next);}}><option value="interface">Everyday interface phrases</option><option value="app">App-specific phrases</option><option value="detail">Names, numbers & details</option><option value="all">All catalogued text</option></select></label><span>{reviewRegions.length} of {screen.regions.length} items</span></div>{renderImage(screen)}<div className="viewer-footer"><span className="legend-square"/> Tap an outlined phrase to explore it</div>
         </section>
-        <section className="phrases panel"><div className="panel-heading"><h2>In this screen</h2><span className="count">{screen.regions.length}</span></div>
+        <section className="phrases panel"><div className="panel-heading"><h2>In this screen</h2><span className="count">{reviewRegions.length}/{screen.regions.length}</span></div>
           <div className="phrase-detail" aria-live="polite"><span className="eyebrow">SELECTED PHRASE</span><h2 lang="zh-Hans">{selected.zh}</h2><p className="pinyin">{selected.pinyin}</p><p className="meaning">{selected.en}</p><p className="phrase-note">{selected.note || screen.description}</p></div>
           <label className="search"><span className="sr-only">Search phrases</span><input placeholder="Find a phrase…" value={search} onChange={e=>setSearch(e.target.value)}/><span aria-hidden="true">⌕</span></label>
           <label className="toggle"><input type="checkbox" checked={translations} onChange={e=>setTranslations(e.target.checked)}/> Show pinyin & meanings</label>
-          <div className="phrase-list">{screen.regions.filter(r=>`${r.zh} ${r.pinyin} ${r.en}`.toLowerCase().includes(search.toLowerCase())).map((r,i)=><button key={r.id} className={`phrase-row ${selected.id===r.id?'selected':''}`} onClick={()=>selectRegion(r,true)}><span className="row-number">{String(i+1).padStart(2,'0')}</span><span><strong lang="zh-Hans">{r.zh}</strong>{translations&&<><small className="pinyin">{r.pinyin}</small><small>{r.en}</small></>}</span>{progress[r.key]?.streak>=2&&<span className="learned" aria-label="Familiar">✓</span>}</button>)}{!screen.regions.some(r=>`${r.zh} ${r.pinyin} ${r.en}`.toLowerCase().includes(search.toLowerCase()))&&<p className="empty">No matching phrases. Try another word.</p>}</div>
+          <div className="phrase-list">{searchedReviewRegions.map((r,i)=><button key={r.id} className={`phrase-row ${selected.id===r.id?'selected':''}`} onClick={()=>selectRegion(r,true)}><span className="row-number">{String(i+1).padStart(2,'0')}</span><span><strong lang="zh-Hans">{r.zh}</strong>{translations&&<><small className="pinyin">{r.pinyin}</small><small>{r.en}</small></>}<small className={`category-label category-${r.category}`}>{r.category==='interface'?'Everyday interface':r.category==='app'?'App phrase':'Specific detail'}{r.confidence==='partial'?' · cropped':r.confidence==='uncertain'?' · uncertain':''}</small></span>{progress[r.key]?.streak>=2&&<span className="learned" aria-label="Familiar">✓</span>}</button>)}{searchedReviewRegions.length===0&&<p className="empty">No matching phrases. Try another word.</p>}</div>
         </section>
       </div>
     </>}
@@ -126,6 +132,7 @@ function App() {
         <button className={`mode-card ${mode==='meaning'?'selected':''}`} onClick={()=>setMode('meaning')} aria-pressed={mode==='meaning'}><span className="mode-icon">译</span><strong>Guess the meaning</strong><p>A highlighted phrase. Four possible meanings. Find the right one.</p><span className="mode-tag">RECOGNIZE & REMEMBER</span></button>
         <button className={`mode-card ${mode==='find'?'selected':''}`} onClick={()=>setMode('find')} aria-pressed={mode==='find'}><span className="mode-icon">◎</span><strong>Find the button</strong><p>Read an English prompt, then tap the matching Chinese on the screen.</p><span className="mode-tag">PUT IT INTO PRACTICE</span></button></div>
         <div className="settings-grid"><label>Practice from<select value={scope} onChange={e=>setScope(e.target.value)}><option value="all">All screenshots</option><optgroup label="Apps"><option>Amap</option><option>Dianping</option></optgroup><optgroup label="Screenshots">{screens.map(s=><option key={s.id} value={s.id}>{s.title}</option>)}</optgroup></select></label>
+        <label>Phrase category<select value={practiceCategory} onChange={e=>setPracticeCategory(e.target.value as Category|'all'|'everyday')}><option value="everyday">Everyday & app phrases</option><option value="interface">Everyday interface phrases</option><option value="app">App-specific phrases</option><option value="detail">Names, numbers & details</option><option value="all">All catalogued text</option></select></label>
         <label>Focus<select value={filter} onChange={e=>setFilter(e.target.value as Filter)}><option value="all">All phrases</option><option value="new">Unseen phrases</option><option value="mistakes">Previous mistakes</option></select></label>
         <label>Session length<select value={length} onChange={e=>setLength(Number(e.target.value))}>{[5,10,20].map(n=><option key={n} value={n}>{n} questions</option>)}</select></label>
         <label className="toggle settings-toggle"><input type="checkbox" checked={hints} onChange={e=>setHints(e.target.checked)}/> Pinyin hints</label></div>
@@ -134,7 +141,7 @@ function App() {
     </>}
     {page==='practice'&&session.length>0&&!finished&&current&&<>
       <div className="session-bar"><button className="quiet" onClick={()=>{setSession([]);setZoom(false);}}>End session</button><span>{mode==='meaning'?'Guess the meaning':'Find the button'}</span><strong>{index+1} / {session.length}</strong></div><progress value={index} max={session.length} aria-label="Session progress"/>
-      <div className="game-layout"><section className="viewer panel"><div className="viewer-heading"><div><span className="app-pill">{current.screen.app}</span><h2>{current.screen.title}</h2></div><button className="quiet" onClick={()=>setZoom(!zoom)}>{zoom?'Fit screen':'Zoom in'}</button></div>{renderImage(current.screen,true)}<div className="viewer-footer">{mode==='meaning'?'Look for the green highlight.':'Tap the Chinese phrase that matches the prompt.'}</div></section>
+      <div className="game-layout"><section className="viewer panel"><div className="viewer-heading"><div><span className="app-pill">{current.screen.app}</span><h2>{current.screen.title}</h2></div><button className="quiet" onClick={()=>setZoom(!zoom)}>{zoom?'Fit screen':'Zoom in'}</button></div>{renderImage(current.screen,true,mode==='find'?session.filter(i=>i.screen.id===current.screen.id).map(i=>i.region):[current.region])}<div className="viewer-footer">{mode==='meaning'?'Look for the green highlight.':'Tap the Chinese phrase that matches the prompt.'}</div></section>
       <section className="question-panel"><p className="eyebrow">QUESTION {index+1}</p><h1>{mode==='meaning'?'What does this mean?':'Find this on the screen.'}</h1><div className="question-phrase"><h2 lang={mode==='meaning'?'zh-Hans':'en'}>{mode==='meaning'?current.region.zh:current.region.en}</h2>{hints&&<p className="pinyin">{current.region.pinyin}</p>}</div>
         {mode==='meaning'?<div className="answers">{choices.map((choice,i)=><button key={choice} disabled={answered} className={`answer ${answered&&choice===current.region.en?'correct':''} ${answered&&picked===choice&&choice!==current.region.en?'incorrect':''}`} onClick={()=>answer(choice===current.region.en,choice)}><span>{String.fromCharCode(65+i)}</span>{choice}{answered&&choice===current.region.en&&<b>✓</b>}</button>)}</div>:<p className="find-help">The outlined areas are tappable. Scroll or zoom to see the whole screenshot.</p>}
         {!answered&&<button className="quiet skip" onClick={()=>answer(false,'skip')}>I don’t know yet</button>}

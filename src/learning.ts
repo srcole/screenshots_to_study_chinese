@@ -1,4 +1,5 @@
-export type Region = { id: string; key: string; zh: string; pinyin: string; en: string; box: number[]; note: string; action: boolean };
+export type Category = 'interface' | 'app' | 'detail';
+export type Region = { id: string; key: string; zh: string; pinyin: string; en: string; box: number[]; note: string; action: boolean; category: Category; confidence: 'clear' | 'partial' | 'uncertain' };
 export type Screen = { id: string; file: string; app: string; title: string; description: string; regions: Region[] };
 export type RecordEntry = { seen: number; correct: number; misses: number; streak: number; last: number };
 export type Progress = Record<string, RecordEntry>;
